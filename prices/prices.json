@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-27T13:16:18.537Z",
+ "updatedAt": "2026-11-29T12:50:55.629Z",
  "note": "Online prices, a reference only.",
  "shops": {
   "continente": {
@@ -1442,9 +1442,9 @@
      ]
     },
     "Plum": {
-     "unitPrice": 0.2,
+     "unitPrice": 0.24,
      "unit": "un",
-     "price": 2.49,
+     "price": 2.99,
      "oldPrice": null,
      "pack": null,
      "product": "Ameixa Preta / Vermelha Continente · Continente",
@@ -8394,9 +8394,9 @@
      ]
     },
     "Tomato paste": {
-     "unitPrice": 7.07,
+     "unitPrice": 6.36,
      "unit": "kg",
-     "price": 0.99,
+     "price": 0.89,
      "oldPrice": null,
      "pack": "emb. 140 gr",
      "product": "Tomate Concentrado Continente · Continente",
@@ -8404,7 +8404,7 @@
      "packs": [
       {
        "amount": 0.14,
-       "price": 0.99,
+       "price": 0.89,
        "oldPrice": null,
        "product": "Tomate Concentrado Continente · Continente",
        "loose": false
@@ -8419,9 +8419,9 @@
      ]
     },
     "Tomato sauce": {
-     "unitPrice": 1.89,
+     "unitPrice": 1.69,
      "unit": "kg",
-     "price": 1.89,
+     "price": 1.69,
      "oldPrice": null,
      "pack": "emb. 1 kg",
      "product": "Polpa de Tomate Continente · Continente",
@@ -8450,7 +8450,7 @@
       },
       {
        "amount": 1,
-       "price": 1.89,
+       "price": 1.69,
        "oldPrice": null,
        "product": "Polpa de Tomate Continente · Continente",
        "loose": false
@@ -8668,21 +8668,14 @@
      ]
     },
     "Honey": {
-     "unitPrice": 9.3,
+     "unitPrice": 6.18,
      "unit": "kg",
-     "price": 2.79,
+     "price": 3.09,
      "oldPrice": null,
-     "pack": "emb. 300 gr",
-     "product": "Mel de Flores 100% Português Continente Seleção · Continente Seleção",
-     "url": "https://www.continente.pt/produto/mel-de-flores-100--portugues-continente-selecao-7447290.html",
+     "pack": "emb. 500 gr",
+     "product": "Mel Flores Continente · Continente",
+     "url": "https://www.continente.pt/produto/mel-flores-continente-4728172.html",
      "packs": [
-      {
-       "amount": 0.25,
-       "price": 4.54,
-       "oldPrice": null,
-       "product": "Mel Prisca · Prisca",
-       "loose": false
-      },
       {
        "amount": 0.3,
        "price": 3.99,
@@ -8702,6 +8695,13 @@
        "price": 2.79,
        "oldPrice": null,
        "product": "Mel de Flores 100% Português Continente Seleção · Continente Seleção",
+       "loose": false
+      },
+      {
+       "amount": 0.5,
+       "price": 3.09,
+       "oldPrice": null,
+       "product": "Mel Flores Continente · Continente",
        "loose": false
       }
      ]
@@ -9300,7 +9300,7 @@
       },
       {
        "amount": 1,
-       "price": 23.99,
+       "price": 16.79,
        "oldPrice": null,
        "product": "Óleo Motor 5W30 Galp · Galp",
        "loose": false
@@ -9314,7 +9314,7 @@
       },
       {
        "amount": 5,
-       "price": 57.99,
+       "price": 37.99,
        "oldPrice": null,
        "product": "Óleo Motor 5W40 Galp · Galp",
        "loose": false
@@ -13423,45 +13423,6 @@
        "price": 3.99,
        "oldPrice": 4.99,
        "product": "Cereja Embalada · Honey",
-       "loose": true
-      }
-     ]
-    },
-    "Grapes": {
-     "unitPrice": 2.99,
-     "unit": "kg",
-     "price": 2.99,
-     "oldPrice": null,
-     "pack": "1 Kg",
-     "product": "Uvas Red Globe · Nossa Fruta e Legumes",
-     "url": "https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/frutas/uvas-kiwi-e-frutos-tropicais/uvas-red-globe-nossa-fruta-e-legumes-54346.html",
-     "packs": [
-      {
-       "amount": 0.4,
-       "price": 2.39,
-       "oldPrice": 2.79,
-       "product": "Uva Branca sem Grainha · Honey",
-       "loose": true
-      },
-      {
-       "amount": 0.4,
-       "price": 2.39,
-       "oldPrice": 2.79,
-       "product": "Uva Rosada sem Grainha · Honey",
-       "loose": true
-      },
-      {
-       "amount": 0.7,
-       "price": 4.49,
-       "oldPrice": null,
-       "product": "Uva Branca · Honey",
-       "loose": true
-      },
-      {
-       "amount": 1,
-       "price": 2.99,
-       "oldPrice": null,
-       "product": "Uvas Red Globe · Nossa Fruta e Legumes",
        "loose": true
       }
      ]
@@ -24649,7 +24610,7 @@
       },
       {
        "amount": 0.5,
-       "price": 1.59,
+       "price": 1.99,
        "oldPrice": null,
        "product": "COUSCOUS TIPIAK PLAIN 500G · TIPIAK",
        "loose": false
@@ -24727,7 +24688,7 @@
       },
       {
        "amount": 0.25,
-       "price": 2.29,
+       "price": 2.89,
        "oldPrice": null,
        "product": "QUINOA TIPIAK GOURMAND 250G · TIPIAK",
        "loose": false
@@ -25640,7 +25601,7 @@
      "packs": [
       {
        "amount": 0.2,
-       "price": 2.24,
+       "price": 2.99,
        "oldPrice": null,
        "product": "HUMMUS LA PIARA 200G · LA PIARA",
        "loose": false
@@ -27791,7 +27752,7 @@
      "oldPrice": null,
      "pack": null,
      "product": "ALCAPARRAS SECAS PONTI EM SAL 155G · PONTI",
-     "url": "https://www.auchan.pt/pt/alimentacao/mercearia/conservas/cogumelo-milho-ervilha-feijao-e-outros/alcaparras-secas-ponti-em-sal-155g/1078454.html",
+     "url": "https://www.auchan.pt/pt/alimentacao/mercearia/conservas/vegetais-secos/alcaparras-secas-ponti-em-sal-155g/1078454.html",
      "packs": [
       {
        "amount": 0.155,
