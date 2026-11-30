@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T12:50:55.629Z",
+ "updatedAt": "2026-11-30T14:36:54.715Z",
  "note": "Online prices, a reference only.",
  "shops": {
   "continente": {
@@ -539,6 +539,31 @@
        "price": 1.99,
        "oldPrice": null,
        "product": "Malagueta Vermelha Continente · Continente",
+       "loose": false
+      }
+     ]
+    },
+    "Broccoli": {
+     "unitPrice": 4.88,
+     "unit": "kg",
+     "price": 1.95,
+     "oldPrice": null,
+     "pack": "emb. 400 gr",
+     "product": "Brócolos Bonduelle · Bonduelle",
+     "url": "https://www.continente.pt/produto/brocolos-bonduelle-5383902.html",
+     "packs": [
+      {
+       "amount": 0.4,
+       "price": 1.95,
+       "oldPrice": null,
+       "product": "Brócolos Bonduelle · Bonduelle",
+       "loose": false
+      },
+      {
+       "amount": 0.533,
+       "price": 2.99,
+       "oldPrice": null,
+       "product": "Brócolos Iglo · Iglo",
        "loose": false
       }
      ]
@@ -1396,14 +1421,22 @@
      ]
     },
     "Peach": {
-     "unitPrice": 0.66,
-     "unit": "un",
-     "price": 2.99,
+     "unitPrice": 3.98,
+     "unit": "kg",
+     "price": 1.99,
      "oldPrice": null,
-     "pack": null,
-     "product": "Pêssego \"Roer\" Amarelo Continente · Continente",
-     "url": "https://www.continente.pt/produto/pessego-roer-amarelo-continente-2961532.html",
-     "packs": []
+     "pack": "emb. 500 gr",
+     "product": "Pêssego Vermelho Royal Continente · Continente",
+     "url": "https://www.continente.pt/produto/pessego-vermelho-royal-continente-7755511.html",
+     "packs": [
+      {
+       "amount": 0.5,
+       "price": 1.99,
+       "oldPrice": null,
+       "product": "Pêssego Vermelho Royal Continente · Continente",
+       "loose": false
+      }
+     ]
     },
     "Nectarine": {
      "unitPrice": 49.5,
@@ -1646,6 +1679,45 @@
        "price": 3.49,
        "oldPrice": null,
        "product": "Ameixa Seca Os Originais · Os Originais",
+       "loose": false
+      }
+     ]
+    },
+    "Dried figs": {
+     "unitPrice": 6.73,
+     "unit": "kg",
+     "price": 2.69,
+     "oldPrice": null,
+     "pack": "emb. 400 gr",
+     "product": "Figo Seco Continente · Continente",
+     "url": "https://www.continente.pt/produto/figo-seco-continente-8116819.html",
+     "packs": [
+      {
+       "amount": 0.2,
+       "price": 3.79,
+       "oldPrice": null,
+       "product": "Figo Seco Turco Continente · Continente",
+       "loose": false
+      },
+      {
+       "amount": 0.2,
+       "price": 2.99,
+       "oldPrice": null,
+       "product": "Figo Pingo de Mel Seco Biológico Jomavil · Jomavil",
+       "loose": false
+      },
+      {
+       "amount": 0.25,
+       "price": 4.49,
+       "oldPrice": null,
+       "product": "Figo Seco Os Originais · Os Originais",
+       "loose": false
+      },
+      {
+       "amount": 0.4,
+       "price": 2.69,
+       "oldPrice": null,
+       "product": "Figo Seco Continente · Continente",
        "loose": false
       }
      ]
@@ -2685,10 +2757,10 @@
        "loose": false
       },
       {
-       "amount": 0.2,
-       "price": 2.19,
+       "amount": 0.15,
+       "price": 2.29,
        "oldPrice": null,
-       "product": "Bacon Fumado Fatiado Continente · Continente",
+       "product": "Bacon Extra Fumado Fatiado Continente · Continente",
        "loose": false
       },
       {
@@ -2871,16 +2943,16 @@
      "packs": [
       {
        "amount": 0.6,
-       "price": 20.99,
+       "price": 17.99,
        "oldPrice": null,
-       "product": "Lombos de Bacalhau Seco Continente · Continente",
+       "product": "Postas de Bacalhau Seco Continente · Continente",
        "loose": false
       },
       {
        "amount": 0.6,
-       "price": 17.99,
+       "price": 20.99,
        "oldPrice": null,
-       "product": "Postas de Bacalhau Seco Continente · Continente",
+       "product": "Lombos de Bacalhau Seco Continente · Continente",
        "loose": false
       }
      ]
@@ -3168,14 +3240,14 @@
        "amount": 0.35,
        "price": 6.69,
        "oldPrice": null,
-       "product": "Delícia Pistácio e Manga",
+       "product": "Delícia Crocante de Coco",
        "loose": false
       },
       {
        "amount": 0.35,
        "price": 6.69,
        "oldPrice": null,
-       "product": "Delícia Crocante de Coco",
+       "product": "Delícia Pistácio e Manga",
        "loose": false
       }
      ]
@@ -3618,6 +3690,13 @@
        "price": 5.1,
        "oldPrice": null,
        "product": "Leite UHT Magro Continente · Continente",
+       "loose": false
+      },
+      {
+       "amount": 6,
+       "price": 5.94,
+       "oldPrice": null,
+       "product": "Leite UHT Magro Agros · Agros",
        "loose": false
       }
      ]
@@ -4664,17 +4743,17 @@
        "loose": false
       },
       {
-       "amount": 0.397,
-       "price": 1.45,
+       "amount": 0.387,
+       "price": 2.24,
        "oldPrice": null,
-       "product": "Leite Condensado Continente · Continente",
+       "product": "Leite Condensado Magro Nestlé · Nestlé",
        "loose": false
       },
       {
        "amount": 0.397,
        "price": 1.45,
        "oldPrice": null,
-       "product": "Leite Condensado Magro Continente · Continente",
+       "product": "Leite Condensado Continente · Continente",
        "loose": false
       },
       {
@@ -5918,10 +5997,10 @@
      "url": "https://www.continente.pt/produto/broa-de-milho-doce-7680684.html",
      "packs": [
       {
-       "amount": 0.35,
-       "price": 4.99,
+       "amount": 0.4,
+       "price": 1.99,
        "oldPrice": null,
-       "product": "Broas de Mel Chábom · Chábom",
+       "product": "Broa de Centeio Escura com Grãos Continente · Continente",
        "loose": false
       },
       {
@@ -5950,13 +6029,6 @@
      "url": "https://www.continente.pt/produto/cacete-de-rabanadas-continente-4198951.html",
      "packs": [
       {
-       "amount": 0.17,
-       "price": 0.99,
-       "oldPrice": null,
-       "product": "Baguete de Alho",
-       "loose": false
-      },
-      {
        "amount": 0.21,
        "price": 0.89,
        "oldPrice": null,
@@ -5975,6 +6047,13 @@
        "price": 1.25,
        "oldPrice": null,
        "product": "Cacete de Rabanadas Continente · Continente",
+       "loose": false
+      },
+      {
+       "amount": 0.45,
+       "price": 1.39,
+       "oldPrice": null,
+       "product": "Cacete de Rabanadas com Canela Continente · Continente",
        "loose": false
       }
      ]
@@ -12342,8 +12421,8 @@
        "loose": false
       },
       {
-       "amount": 4.95,
-       "price": 12.44,
+       "amount": 5,
+       "price": 9.95,
        "oldPrice": null,
        "product": "Cerveja com Álcool Sagres · Sagres",
        "loose": false
@@ -22889,6 +22968,24 @@
        "price": 0.79,
        "oldPrice": null,
        "product": "PERA ROCHA FRUBIS 20 G · FRUBIS",
+       "loose": false
+      }
+     ]
+    },
+    "Peach": {
+     "unitPrice": 3.65,
+     "unit": "kg",
+     "price": 3.14,
+     "oldPrice": null,
+     "pack": null,
+     "product": "PÊSSEGO FERBAR METADES 810 A 860G · FERBAR",
+     "url": "https://www.auchan.pt/pt/alimentacao/mercearia/conservas/fruta-em-conserva/pessego-ferbar-metades-810-a-860g/5637.html",
+     "packs": [
+      {
+       "amount": 0.86,
+       "price": 3.14,
+       "oldPrice": null,
+       "product": "PÊSSEGO FERBAR METADES 810 A 860G · FERBAR",
        "loose": false
       }
      ]
