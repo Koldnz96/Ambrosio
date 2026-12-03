@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T21:59:23.677Z",
+ "updatedAt": "2026-12-03T03:11:55.722Z",
  "note": "Online prices, a reference only.",
  "shops": {
   "continente": {
@@ -207,45 +207,6 @@
        "price": 1.29,
        "oldPrice": null,
        "product": "Alho Francês Cortado Continente · Continente",
-       "loose": false
-      }
-     ]
-    },
-    "Potato": {
-     "unitPrice": 1.14,
-     "unit": "kg",
-     "price": 5.69,
-     "oldPrice": null,
-     "pack": "emb. 5 kg",
-     "product": "Batata Branca Continente · Continente",
-     "url": "https://www.continente.pt/produto/batata-branca-continente-7577946.html",
-     "packs": [
-      {
-       "amount": 0.75,
-       "price": 1.89,
-       "oldPrice": null,
-       "product": "Batata Wedges Continente · Continente",
-       "loose": false
-      },
-      {
-       "amount": 1,
-       "price": 1.89,
-       "oldPrice": null,
-       "product": "Batata Palitos Continente · Continente",
-       "loose": false
-      },
-      {
-       "amount": 3,
-       "price": 3.99,
-       "oldPrice": null,
-       "product": "Batata Branca Continente · Continente",
-       "loose": false
-      },
-      {
-       "amount": 5,
-       "price": 5.69,
-       "oldPrice": null,
-       "product": "Batata Branca Continente · Continente",
        "loose": false
       }
      ]
@@ -1246,45 +1207,6 @@
      "url": "https://www.continente.pt/produto/toranja-continente-2076620.html",
      "packs": []
     },
-    "Blueberry": {
-     "unitPrice": 8.73,
-     "unit": "kg",
-     "price": 3.49,
-     "oldPrice": null,
-     "pack": "emb. 400 gr",
-     "product": "Mirtilos Continente · Continente",
-     "url": "https://www.continente.pt/produto/mirtilos-continente-8440878.html",
-     "packs": [
-      {
-       "amount": 0.2,
-       "price": 3.29,
-       "oldPrice": null,
-       "product": "Mirtilo Continente · Continente",
-       "loose": false
-      },
-      {
-       "amount": 0.3,
-       "price": 5.99,
-       "oldPrice": null,
-       "product": "Mirtilo Sekoya Continente · Continente",
-       "loose": false
-      },
-      {
-       "amount": 0.4,
-       "price": 3.49,
-       "oldPrice": null,
-       "product": "Mirtilos Continente · Continente",
-       "loose": false
-      },
-      {
-       "amount": 0.75,
-       "price": 12.99,
-       "oldPrice": null,
-       "product": "Mirtilo Continente · Continente",
-       "loose": false
-      }
-     ]
-    },
     "Raspberry": {
      "unitPrice": 8.98,
      "unit": "kg",
@@ -1503,31 +1425,6 @@
      "product": "Ananás dos Açores Biológico Continente Bio · Continente Bio",
      "url": "https://www.continente.pt/produto/ananas-dos-acores-biologico-continente-bio-7059245.html",
      "packs": []
-    },
-    "Mango": {
-     "unitPrice": 5.37,
-     "unit": "kg",
-     "price": 3.49,
-     "oldPrice": null,
-     "pack": "emb. 650 gr",
-     "product": "Manga Biológica Continente Bio · Continente Bio",
-     "url": "https://www.continente.pt/produto/manga-biologica-continente-bio-7371295.html",
-     "packs": [
-      {
-       "amount": 0.09,
-       "price": 1,
-       "oldPrice": null,
-       "product": "Manga Supreme · Supreme",
-       "loose": false
-      },
-      {
-       "amount": 0.65,
-       "price": 3.49,
-       "oldPrice": null,
-       "product": "Manga Biológica Continente Bio · Continente Bio",
-       "loose": false
-      }
-     ]
     },
     "Papaya": {
      "unitPrice": 2.98,
@@ -2689,6 +2586,13 @@
      "product": "Presunto Fatiado 7 Meses de Cura Continente · Continente",
      "url": "https://www.continente.pt/produto/presunto-fatiado-7-meses-de-cura-continente-7759749.html",
      "packs": [
+      {
+       "amount": 0.08,
+       "price": 4.79,
+       "oldPrice": null,
+       "product": "Presunto Parma DOP 16 Meses Continente Seleção · Continente Seleção",
+       "loose": false
+      },
       {
        "amount": 0.12,
        "price": 2.99,
@@ -3907,21 +3811,21 @@
       },
       {
        "amount": 0.64,
-       "price": 2.49,
+       "price": 2.29,
        "oldPrice": null,
        "product": "Kefir Natural Continente Equilíbrio  · Continente Equilíbrio",
        "loose": false
       },
       {
        "amount": 0.64,
-       "price": 2.49,
+       "price": 2.29,
        "oldPrice": null,
        "product": "Kefir Frutos Vermelhos Continente Equilíbrio  · Continente Equilíbrio",
        "loose": false
       },
       {
        "amount": 0.64,
-       "price": 2.49,
+       "price": 2.29,
        "oldPrice": null,
        "product": "Kefir Pêssego e Maracujá Continente Equilíbrio  · Continente Equilíbrio",
        "loose": false
@@ -6012,7 +5916,7 @@
       },
       {
        "amount": 0.42,
-       "price": 2.99,
+       "price": 2.39,
        "oldPrice": null,
        "product": "Pão Pita Proteíco",
        "loose": false
@@ -12472,7 +12376,7 @@
       },
       {
        "amount": 0.15,
-       "price": 1.59,
+       "price": 1.69,
        "oldPrice": null,
        "product": "Cebola a Granel · Nossa Fruta e Legumes",
        "loose": true
@@ -12608,17 +12512,17 @@
      ]
     },
     "Potato": {
-     "unitPrice": 1.14,
+     "unitPrice": 3.85,
      "unit": "kg",
-     "price": 5.69,
-     "oldPrice": null,
-     "pack": "5 Kg",
-     "product": "Batata Branca Embalada · Nossa Fruta e Legumes",
-     "url": "https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/batatas-cebolas-e-alhos/batata-branca-nossa-fruta-e-legumes-694769.html",
+     "price": 2.89,
+     "oldPrice": 3.89,
+     "pack": "0.75 Kg",
+     "product": "Batatas Mediterrâneas Congeladas · McCain",
+     "url": "https://www.pingodoce.pt/home/produtos/congelados/refeicoes-e-salgados/batatas-e-pure/batatas-mediterraneas-congeladas-mccain-644667.html",
      "packs": [
       {
        "amount": 0.25,
-       "price": 1.69,
+       "price": 1.79,
        "oldPrice": null,
        "product": "Batata Vermelha · Nossa Fruta e Legumes",
        "loose": true
@@ -12638,10 +12542,10 @@
        "loose": true
       },
       {
-       "amount": 5,
-       "price": 5.69,
-       "oldPrice": null,
-       "product": "Batata Branca Embalada · Nossa Fruta e Legumes",
+       "amount": 0.75,
+       "price": 2.89,
+       "oldPrice": 3.89,
+       "product": "Batatas Mediterrâneas Congeladas · McCain",
        "loose": true
       }
      ]
@@ -13207,45 +13111,6 @@
       }
      ]
     },
-    "Apple": {
-     "unitPrice": 9.95,
-     "unit": "kg",
-     "price": 1.99,
-     "oldPrice": null,
-     "pack": "0.2 Kg",
-     "product": "Maçã Granny Smith · Nossa Fruta e Legumes",
-     "url": "https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/frutas/fruta-da-epoca/maca-granny-smith-nossa-fruta-e-legumes-46452.html",
-     "packs": [
-      {
-       "amount": 0.16,
-       "price": 1.99,
-       "oldPrice": null,
-       "product": "Maçã Fuji · Nossa Fruta e Legumes",
-       "loose": true
-      },
-      {
-       "amount": 0.18,
-       "price": 2.39,
-       "oldPrice": null,
-       "product": "Maçã Reineta · Nossa Fruta e Legumes",
-       "loose": true
-      },
-      {
-       "amount": 0.2,
-       "price": 1.99,
-       "oldPrice": null,
-       "product": "Maçã Granny Smith · Nossa Fruta e Legumes",
-       "loose": true
-      },
-      {
-       "amount": 0.21,
-       "price": 2.99,
-       "oldPrice": null,
-       "product": "Maçã Pink Lady · Nossa Fruta e Legumes",
-       "loose": true
-      }
-     ]
-    },
     "Orange": {
      "unitPrice": 1.5,
      "unit": "kg",
@@ -13260,6 +13125,13 @@
        "price": 1.69,
        "oldPrice": null,
        "product": "Laranja · Nossa Fruta e Legumes",
+       "loose": true
+      },
+      {
+       "amount": 1.5,
+       "price": 2.49,
+       "oldPrice": null,
+       "product": "Laranja IGP Algarve Embalada · Os Nossos Frescos",
        "loose": true
       },
       {
@@ -13304,9 +13176,9 @@
      ]
     },
     "Strawberry": {
-     "unitPrice": 8.98,
+     "unitPrice": 11.98,
      "unit": "kg",
-     "price": 4.49,
+     "price": 5.99,
      "oldPrice": null,
      "pack": "0.5 Kg",
      "product": "Morango Embalado · Nossa Fruta e Legumes",
@@ -13314,7 +13186,7 @@
      "packs": [
       {
        "amount": 0.5,
-       "price": 4.49,
+       "price": 5.99,
        "oldPrice": null,
        "product": "Morango Embalado · Nossa Fruta e Legumes",
        "loose": true
@@ -13322,9 +13194,9 @@
      ]
     },
     "Blueberry": {
-     "unitPrice": 16.63,
+     "unitPrice": 19.63,
      "unit": "kg",
-     "price": 4.99,
+     "price": 5.89,
      "oldPrice": null,
      "pack": "0.3 Kg",
      "product": "Mirtilos Embalados · Os Nossos Frescos",
@@ -13332,7 +13204,7 @@
      "packs": [
       {
        "amount": 0.1,
-       "price": 1.99,
+       "price": 2.49,
        "oldPrice": null,
        "product": "Mirtilos Embalados · Beirabaga",
        "loose": true
@@ -13346,7 +13218,7 @@
       },
       {
        "amount": 0.3,
-       "price": 4.99,
+       "price": 5.89,
        "oldPrice": null,
        "product": "Mirtilos Embalados · Os Nossos Frescos",
        "loose": true
@@ -13371,7 +13243,7 @@
      "packs": [
       {
        "amount": 0.125,
-       "price": 2.49,
+       "price": 2.99,
        "oldPrice": null,
        "product": "Framboesa Driscoll's · Driscoll's",
        "loose": true
@@ -14282,9 +14154,9 @@
      ]
     },
     "Rabbit": {
-     "unitPrice": 5.35,
+     "unitPrice": 4.99,
      "unit": "kg",
-     "price": 7.49,
+     "price": 6.99,
      "oldPrice": null,
      "pack": "1.4 Kg",
      "product": "Coelho Inteiro · Nosso Talho",
@@ -14292,7 +14164,7 @@
      "packs": [
       {
        "amount": 1.4,
-       "price": 7.49,
+       "price": 6.99,
        "oldPrice": null,
        "product": "Coelho Inteiro · Nosso Talho",
        "loose": true
@@ -14979,9 +14851,9 @@
      ]
     },
     "Mackerel": {
-     "unitPrice": 19.52,
+     "unitPrice": 17.35,
      "unit": "kg",
-     "price": 4.49,
+     "price": 3.99,
      "oldPrice": null,
      "pack": "0.23 Kg",
      "product": "Cavala Fresca · Nossa Peixaria",
@@ -14989,7 +14861,7 @@
      "packs": [
       {
        "amount": 0.23,
-       "price": 4.49,
+       "price": 3.99,
        "oldPrice": null,
        "product": "Cavala Fresca · Nossa Peixaria",
        "loose": true
@@ -16412,14 +16284,14 @@
       },
       {
        "amount": 0.8,
-       "price": 17.49,
+       "price": 18.49,
        "oldPrice": null,
        "product": "Leite em Pó NAN 2 OptiPro · NAN",
        "loose": true
       },
       {
        "amount": 0.8,
-       "price": 17.49,
+       "price": 18.49,
        "oldPrice": null,
        "product": "Leite em Pó NAN 1 OptiPro · NAN",
        "loose": true
@@ -17133,7 +17005,7 @@
       },
       {
        "amount": 1,
-       "price": 2.39,
+       "price": 2.59,
        "oldPrice": null,
        "product": "Flocos de Aveia Finos · Salutem",
        "loose": true
@@ -21459,9 +21331,9 @@
      ]
     },
     "Pistachios": {
-     "unitPrice": 12.98,
+     "unitPrice": 19.98,
      "unit": "kg",
-     "price": 6.49,
+     "price": 9.99,
      "oldPrice": null,
      "pack": "0.5 Kg",
      "product": "Pistáchios Torrados com Sal · Pingo Doce",
@@ -21490,7 +21362,7 @@
       },
       {
        "amount": 0.5,
-       "price": 6.49,
+       "price": 9.99,
        "oldPrice": null,
        "product": "Pistáchios Torrados com Sal · Pingo Doce",
        "loose": true
@@ -22890,6 +22762,31 @@
        "price": 1.99,
        "oldPrice": null,
        "product": "GENGIBRE ROSA GOLDEN TURTLE 240G · GOLDEN TURTLE",
+       "loose": false
+      }
+     ]
+    },
+    "Apple": {
+     "unitPrice": 39.5,
+     "unit": "kg",
+     "price": 0.79,
+     "oldPrice": null,
+     "pack": null,
+     "product": "MAÇÃ VERMELHA FRUBIS 20 G · FRUBIS",
+     "url": "https://www.auchan.pt/pt/alimentacao/mercearia/batatas-fritas-e-aperitivos-snacks/aperitivos-snacks-e-pipocas/maca-vermelha-frubis-20-g/2610842.html",
+     "packs": [
+      {
+       "amount": 0.02,
+       "price": 0.79,
+       "oldPrice": null,
+       "product": "MAÇÃ VERMELHA FRUBIS 20 G · FRUBIS",
+       "loose": false
+      },
+      {
+       "amount": 0.02,
+       "price": 0.99,
+       "oldPrice": null,
+       "product": "MAÇÃ FRUBIS PINK LADY 20G · FRUBIS",
        "loose": false
       }
      ]
@@ -24732,6 +24629,45 @@
       }
      ]
     },
+    "Muesli": {
+     "unitPrice": 5.77,
+     "unit": "kg",
+     "price": 2.02,
+     "oldPrice": null,
+     "pack": null,
+     "product": "MUESLI SALUTEM 350G · SALUTEM",
+     "url": "https://www.auchan.pt/pt/alimentacao/mercearia/cereais-e-barras/corn-flakes-e-muesli/muesli-salutem-350g/3773938.html",
+     "packs": [
+      {
+       "amount": 0.2,
+       "price": 4.04,
+       "oldPrice": null,
+       "product": "MUESLI BIO HOLLE FR VERMELHOS 200G · HOLLE",
+       "loose": false
+      },
+      {
+       "amount": 0.35,
+       "price": 2.02,
+       "oldPrice": null,
+       "product": "MUESLI SALUTEM 350G · SALUTEM",
+       "loose": false
+      },
+      {
+       "amount": 0.375,
+       "price": 3.69,
+       "oldPrice": null,
+       "product": "MUESLI SEM GLÚTEN AUCHAN FRUTOS SECOS 375 G · AUCHAN",
+       "loose": false
+      },
+      {
+       "amount": 0.4,
+       "price": 5.39,
+       "oldPrice": null,
+       "product": "MUESLI SERRAMEL 400 G · SERRAMEL",
+       "loose": false
+      }
+     ]
+    },
     "Barley": {
      "unitPrice": 4.18,
      "unit": "kg",
@@ -24977,14 +24913,14 @@
       },
       {
        "amount": 0.45,
-       "price": 1.99,
+       "price": 2.49,
        "oldPrice": null,
        "product": "PAO BIMBO INTEGRAL SEM CÔDEA 450G · BIMBO",
        "loose": false
       },
       {
        "amount": 0.5,
-       "price": 2.39,
+       "price": 1.89,
        "oldPrice": null,
        "product": "PÃO BIMBO INTEGRAL 500G · BIMBO",
        "loose": false
@@ -25009,7 +24945,7 @@
      "packs": [
       {
        "amount": 0.275,
-       "price": 2.44,
+       "price": 3.49,
        "oldPrice": null,
        "product": "PÃO WASA CROCANTE ORIGINAL COM FARINHA CENTEIO 275G · WASA",
        "loose": false
@@ -26371,7 +26307,7 @@
       },
       {
        "amount": 0.02,
-       "price": 4.24,
+       "price": 3.99,
        "oldPrice": null,
        "product": "OREGÃOS ESSENTIA 20G · ESSENTIA",
        "loose": false
