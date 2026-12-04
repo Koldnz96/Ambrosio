@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T03:11:55.722Z",
+ "updatedAt": "2026-12-04T05:10:04.389Z",
  "note": "Online prices, a reference only.",
  "shops": {
   "continente": {
@@ -45,13 +45,13 @@
      ]
     },
     "Onion": {
-     "unitPrice": 0.8,
+     "unitPrice": 2.52,
      "unit": "kg",
-     "price": 1.59,
+     "price": 1.89,
      "oldPrice": null,
-     "pack": "emb. 2 kg",
-     "product": "Cebola Zero Desperdício Continente · Continente",
-     "url": "https://www.continente.pt/produto/cebola-zero-desperdicio-continente-3618608.html",
+     "pack": "emb. 750 gr",
+     "product": "Cebola Biológica Continente Bio · Continente Bio",
+     "url": "https://www.continente.pt/produto/cebola-biologica-continente-bio-7382396.html",
      "packs": [
       {
        "amount": 0.5,
@@ -72,13 +72,6 @@
        "price": 1.89,
        "oldPrice": null,
        "product": "Cebola Biológica Continente Bio · Continente Bio",
-       "loose": false
-      },
-      {
-       "amount": 2,
-       "price": 1.59,
-       "oldPrice": null,
-       "product": "Cebola Zero Desperdício Continente · Continente",
        "loose": false
       }
      ]
@@ -124,6 +117,13 @@
      "product": "Cebolinhas em Vinagre Continente · Continente",
      "url": "https://www.continente.pt/produto/cebolinhas-em-vinagre-continente-7621698.html",
      "packs": [
+      {
+       "amount": 0.008,
+       "price": 0.99,
+       "oldPrice": null,
+       "product": "Cebolinho Folha em Frasco Continente · Continente",
+       "loose": false
+      },
       {
        "amount": 0.02,
        "price": 0.99,
@@ -809,17 +809,17 @@
        "loose": false
       },
       {
-       "amount": 0.25,
-       "price": 4.69,
-       "oldPrice": null,
-       "product": "Espargos Finos IMG · IMG",
-       "loose": false
-      },
-      {
        "amount": 0.33,
        "price": 2.29,
        "oldPrice": null,
        "product": "Espargos Brancos Continente · Continente",
+       "loose": false
+      },
+      {
+       "amount": 0.33,
+       "price": 3.58,
+       "oldPrice": null,
+       "product": "Espargos Brancos Cimarrom · Cimarrom",
        "loose": false
       },
       {
@@ -1457,9 +1457,9 @@
      "packs": []
     },
     "Avocado": {
-     "unitPrice": 5.38,
+     "unitPrice": 3.98,
      "unit": "kg",
-     "price": 2.69,
+     "price": 1.99,
      "oldPrice": null,
      "pack": "emb. 500 gr",
      "product": "Abacate Hass Continente · Continente",
@@ -1481,7 +1481,7 @@
       },
       {
        "amount": 0.5,
-       "price": 2.69,
+       "price": 1.99,
        "oldPrice": null,
        "product": "Abacate Hass Continente · Continente",
        "loose": false
@@ -1777,22 +1777,14 @@
      ]
     },
     "Beef rump": {
-     "unitPrice": 99.96,
-     "unit": "kg",
-     "price": 26.99,
+     "unitPrice": 4.75,
+     "unit": "un",
+     "price": 18.99,
      "oldPrice": null,
-     "pack": "emb. 270 g (aprox.)",
-     "product": "Bife de Alcatra de Borrego Nipa · Nipa",
-     "url": "https://www.continente.pt/produto/bife-de-alcatra-de-borrego-nipa-8200006.html",
-     "packs": [
-      {
-       "amount": 0.27,
-       "price": 26.99,
-       "oldPrice": null,
-       "product": "Bife de Alcatra de Borrego Nipa · Nipa",
-       "loose": false
-      }
-     ]
+     "pack": null,
+     "product": "Bife de Alcatra de Novilho Fatiado no Balcão Angus · Angus",
+     "url": "https://www.continente.pt/produto/bife-de-alcatra-de-novilho-fatiado-no-balcao-angus-6870176.html",
+     "packs": []
     },
     "Beef shin": {
      "unitPrice": 8.39,
@@ -1940,9 +1932,9 @@
      ]
     },
     "Pork belly": {
-     "unitPrice": 4.89,
+     "unitPrice": 4.29,
      "unit": "kg",
-     "price": 4.89,
+     "price": 4.29,
      "oldPrice": null,
      "pack": "emb. 1 kg (aprox.)",
      "product": "Entremeada com Osso Continente · Continente",
@@ -1957,7 +1949,7 @@
       },
       {
        "amount": 1,
-       "price": 4.89,
+       "price": 4.29,
        "oldPrice": null,
        "product": "Entremeada com Osso Continente · Continente",
        "loose": false
@@ -2816,9 +2808,9 @@
      ]
     },
     "Sea bass": {
-     "unitPrice": 5,
+     "unitPrice": 4.5,
      "unit": "un",
-     "price": 9.99,
+     "price": 8.99,
      "oldPrice": null,
      "pack": null,
      "product": "Robalo Médio Fresco",
@@ -2860,13 +2852,6 @@
      "url": "https://www.continente.pt/produto/massa-de-pescada-com-molho-chimichurri-continente-equilibrio-8020938.html",
      "packs": [
       {
-       "amount": 0.21,
-       "price": 13.99,
-       "oldPrice": null,
-       "product": "Posta de Pescada do Chile nº5 Congelada Continente · Continente",
-       "loose": false
-      },
-      {
        "amount": 0.35,
        "price": 2.99,
        "oldPrice": null,
@@ -2885,6 +2870,13 @@
        "price": 4.09,
        "oldPrice": null,
        "product": "Lombos de Pescada do Cabo Ultracongelada Continente · Continente",
+       "loose": false
+      },
+      {
+       "amount": 1,
+       "price": 9.99,
+       "oldPrice": null,
+       "product": "Lombos de Pescada MSC Ultracongelada Pack Poupança Continente · Continente",
        "loose": false
       }
      ]
@@ -2925,22 +2917,14 @@
      "packs": []
     },
     "Swordfish": {
-     "unitPrice": 18.74,
-     "unit": "kg",
-     "price": 14.99,
+     "unitPrice": 3.8,
+     "unit": "un",
+     "price": 19.99,
      "oldPrice": null,
-     "pack": "emb. 800 gr",
-     "product": "Posta de Espadarte Congelado",
-     "url": "https://www.continente.pt/produto/posta-de-espadarte-congelado-8417819.html",
-     "packs": [
-      {
-       "amount": 0.8,
-       "price": 14.99,
-       "oldPrice": null,
-       "product": "Posta de Espadarte Congelado",
-       "loose": false
-      }
-     ]
+     "pack": null,
+     "product": "Posta de Espadarte Higienizada Congelada Continente · Continente",
+     "url": "https://www.continente.pt/produto/posta-de-espadarte-higienizada-congelada-continente-8486668.html",
+     "packs": []
     },
     "Monkfish": {
      "unitPrice": 28.82,
@@ -2963,7 +2947,7 @@
      "packs": []
     },
     "Turbot": {
-     "unitPrice": 4.8,
+     "unitPrice": 5.28,
      "unit": "un",
      "price": 23.99,
      "oldPrice": null,
@@ -2973,9 +2957,9 @@
      "packs": []
     },
     "Red mullet": {
-     "unitPrice": 4.08,
+     "unitPrice": 7.2,
      "unit": "un",
-     "price": 16.99,
+     "price": 29.99,
      "oldPrice": null,
      "pack": null,
      "product": "Salmonete Fresco",
@@ -3008,9 +2992,9 @@
      ]
     },
     "Surimi": {
-     "unitPrice": 5.16,
+     "unitPrice": 3.96,
      "unit": "kg",
-     "price": 1.29,
+     "price": 0.99,
      "oldPrice": null,
      "pack": "emb. 250 gr",
      "product": "Delícias do Mar Ultracongeladas Continente · Continente",
@@ -3018,7 +3002,7 @@
      "packs": [
       {
        "amount": 0.25,
-       "price": 1.29,
+       "price": 0.99,
        "oldPrice": null,
        "product": "Delícias do Mar Ultracongeladas Continente · Continente",
        "loose": false
@@ -3034,39 +3018,32 @@
        "amount": 0.35,
        "price": 6.69,
        "oldPrice": null,
-       "product": "Delícia Crocante de Coco",
+       "product": "Delícia Pistácio e Manga",
        "loose": false
       },
       {
        "amount": 0.35,
        "price": 6.69,
        "oldPrice": null,
-       "product": "Delícia Pistácio e Manga",
+       "product": "Delícia Crocante de Coco",
        "loose": false
       }
      ]
     },
     "Octopus": {
-     "unitPrice": 8,
+     "unitPrice": 17.32,
      "unit": "kg",
-     "price": 15.99,
+     "price": 12.99,
      "oldPrice": null,
      "pack": null,
-     "product": "Polvo Fresco (+ 2 kg)",
-     "url": "https://www.continente.pt/produto/polvo-fresco-2-kg-3027941.html",
+     "product": "Polvo Fresco (750 gr a 2 kg)",
+     "url": "https://www.continente.pt/produto/polvo-fresco-750-gr-a-2-kg-2148096.html",
      "packs": [
       {
        "amount": 0.75,
        "price": 12.99,
        "oldPrice": null,
        "product": "Polvo Fresco (750 gr a 2 kg)",
-       "loose": false
-      },
-      {
-       "amount": 2,
-       "price": 15.99,
-       "oldPrice": null,
-       "product": "Polvo Fresco (+ 2 kg)",
        "loose": false
       }
      ]
@@ -3282,9 +3259,9 @@
      ]
     },
     "Tiger prawns": {
-     "unitPrice": 2.16,
+     "unitPrice": 2,
      "unit": "un",
-     "price": 26.99,
+     "price": 24.99,
      "oldPrice": null,
      "pack": null,
      "product": "Camarão Tigre Selvagem Médio Congelado",
@@ -4091,7 +4068,7 @@
       },
       {
        "amount": 0.06,
-       "price": 2.49,
+       "price": 1.89,
        "oldPrice": null,
        "product": "Queijo Parmigiano Reggiano Ralado Parmareggio · Parmareggio",
        "loose": false
@@ -4822,7 +4799,7 @@
       },
       {
        "amount": 0.5,
-       "price": 1.7,
+       "price": 1.36,
        "oldPrice": null,
        "product": "Arroz Risotto Caçarola · Caçarola",
        "loose": false
@@ -7910,10 +7887,10 @@
        "loose": false
       },
       {
-       "amount": 0.1,
-       "price": 0.99,
+       "amount": 0.19,
+       "price": 1.46,
        "oldPrice": null,
-       "product": "Molho Piri-Piri Extra Continente · Continente",
+       "product": "Molho Piri-Piri Sacana Paladin · Paladin",
        "loose": false
       },
       {
@@ -9468,7 +9445,7 @@
       },
       {
        "amount": 1,
-       "price": 1.59,
+       "price": 0.99,
        "oldPrice": null,
        "product": "Farinha de Trigo para Bolos com Fermento Nacional · Nacional",
        "loose": false
@@ -11418,13 +11395,6 @@
      "url": "https://www.continente.pt/produto/sementes-de-canhamo-descascadas-biologicas-seara-5367307.html",
      "packs": [
       {
-       "amount": 0.1,
-       "price": 3.39,
-       "oldPrice": null,
-       "product": "Sementes de Cânhamo Biológico Shine · Shine",
-       "loose": false
-      },
-      {
        "amount": 0.15,
        "price": 4.69,
        "oldPrice": null,
@@ -12358,45 +12328,6 @@
       }
      ]
     },
-    "Onion": {
-     "unitPrice": 1.25,
-     "unit": "kg",
-     "price": 2.49,
-     "oldPrice": null,
-     "pack": "2 Kg",
-     "product": "Cebola Embalada · Os Nossos Frescos",
-     "url": "https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/batatas-cebolas-e-alhos/cebola-embalada-os-nossos-frescos-906515.html",
-     "packs": [
-      {
-       "amount": 0.072,
-       "price": 1.9,
-       "oldPrice": 2.54,
-       "product": "Tempero com Cebola e Pimentão · Knorr",
-       "loose": true
-      },
-      {
-       "amount": 0.15,
-       "price": 1.69,
-       "oldPrice": null,
-       "product": "Cebola a Granel · Nossa Fruta e Legumes",
-       "loose": true
-      },
-      {
-       "amount": 1.5,
-       "price": 2.69,
-       "oldPrice": null,
-       "product": "Cebola Nacional de Alcochete Embalada · Hortículas Saturnino",
-       "loose": true
-      },
-      {
-       "amount": 2,
-       "price": 2.49,
-       "oldPrice": null,
-       "product": "Cebola Embalada · Os Nossos Frescos",
-       "loose": true
-      }
-     ]
-    },
     "Red onion": {
      "unitPrice": 2.29,
      "unit": "kg",
@@ -13154,8 +13085,8 @@
      "packs": [
       {
        "amount": 0.17,
-       "price": 2.49,
-       "oldPrice": null,
+       "price": 1.99,
+       "oldPrice": 2.49,
        "product": "Limão · Nossa Fruta e Legumes",
        "loose": true
       },
@@ -13458,26 +13389,19 @@
      ]
     },
     "Persimmon": {
-     "unitPrice": 5.61,
+     "unitPrice": 13.11,
      "unit": "kg",
-     "price": 4.49,
-     "oldPrice": null,
-     "pack": "0.8 Kg",
-     "product": "Dióspiro Mole Embalado · Nossa Fruta e Legumes",
-     "url": "https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/frutas/fruta-da-epoca/diospiro-mole-embalado-nossa-fruta-e-legumes-495043.html",
+     "price": 2.49,
+     "oldPrice": 3.79,
+     "pack": "0.19 Kg",
+     "product": "Dióspiro Rijo Persimmon · Nossa Fruta e Legumes",
+     "url": "https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/frutas/fruta-da-epoca/diospiro-rijo-persimmon-nossa-fruta-e-legumes-31812.html",
      "packs": [
       {
        "amount": 0.19,
        "price": 2.49,
        "oldPrice": 3.79,
        "product": "Dióspiro Rijo Persimmon · Nossa Fruta e Legumes",
-       "loose": true
-      },
-      {
-       "amount": 0.8,
-       "price": 4.49,
-       "oldPrice": null,
-       "product": "Dióspiro Mole Embalado · Nossa Fruta e Legumes",
        "loose": true
       }
      ]
@@ -13693,18 +13617,18 @@
      ]
     },
     "Beef sirloin": {
-     "unitPrice": 53.3,
+     "unitPrice": 50.9,
      "unit": "kg",
-     "price": 15.99,
-     "oldPrice": 16.99,
+     "price": 15.27,
+     "oldPrice": 17.99,
      "pack": "0.3 Kg",
-     "product": "Bife da Vazia Europa · Nosso Talho",
-     "url": "https://www.pingodoce.pt/home/produtos/talho/vitela-vitelao-e-bovino/novilho-e-bovino/bife-da-vazia-europa-nosso-talho-665775.html",
+     "product": "Vazia de Vitelão · Nosso Talho",
+     "url": "https://www.pingodoce.pt/home/produtos/talho/vitela-vitelao-e-bovino/vitela-e-vitelao%E2%80%8B/vazia-de-vitelao-nosso-talho-721268.html",
      "packs": [
       {
        "amount": 0.3,
-       "price": 17.99,
-       "oldPrice": null,
+       "price": 15.27,
+       "oldPrice": 17.99,
        "product": "Vazia de Vitelão · Nosso Talho",
        "loose": true
       },
@@ -13713,24 +13637,6 @@
        "price": 15.99,
        "oldPrice": 16.99,
        "product": "Bife da Vazia Europa · Nosso Talho",
-       "loose": true
-      }
-     ]
-    },
-    "Beef liver": {
-     "unitPrice": 9.94,
-     "unit": "kg",
-     "price": 4.97,
-     "oldPrice": null,
-     "pack": "0.5 Kg",
-     "product": "Fígado de Bovino · Nosso Talho",
-     "url": "https://www.pingodoce.pt/home/produtos/talho/vitela-vitelao-e-bovino/novilho-e-bovino/figado-de-bovino-nosso-talho-171028.html",
-     "packs": [
-      {
-       "amount": 0.5,
-       "price": 4.97,
-       "oldPrice": null,
-       "product": "Fígado de Bovino · Nosso Talho",
        "loose": true
       }
      ]
@@ -13761,18 +13667,18 @@
      ]
     },
     "Veal": {
-     "unitPrice": 25.98,
+     "unitPrice": 22.06,
      "unit": "kg",
-     "price": 12.99,
-     "oldPrice": null,
+     "price": 11.03,
+     "oldPrice": 12.99,
      "pack": "0.5 Kg",
      "product": "Vitela para Cozer/Estufar · Nosso Talho",
      "url": "https://www.pingodoce.pt/home/produtos/talho/vitela-vitelao-e-bovino/vitela-e-vitelao%E2%80%8B/vitela-para-cozer%2Festufar-nosso-talho-250189.html",
      "packs": [
       {
        "amount": 0.5,
-       "price": 12.99,
-       "oldPrice": null,
+       "price": 11.03,
+       "oldPrice": 12.99,
        "product": "Vitela para Cozer/Estufar · Nosso Talho",
        "loose": true
       }
@@ -13932,8 +13838,8 @@
      "packs": [
       {
        "amount": 0.5,
-       "price": 6.49,
-       "oldPrice": null,
+       "price": 5.99,
+       "oldPrice": 6.49,
        "product": "Bife/Peito de Frango a granel · Nosso Talho",
        "loose": true
       },
@@ -14804,8 +14710,8 @@
      "packs": [
       {
        "amount": 0.35,
-       "price": 13.99,
-       "oldPrice": null,
+       "price": 11.99,
+       "oldPrice": 13.99,
        "product": "Posta de Pescada do Chile Ultracongelada a Granel · Pingo Doce",
        "loose": true
       },
@@ -14926,10 +14832,10 @@
      ]
     },
     "Octopus": {
-     "unitPrice": 12.49,
+     "unitPrice": 10.83,
      "unit": "kg",
-     "price": 14.99,
-     "oldPrice": null,
+     "price": 12.99,
+     "oldPrice": 15.99,
      "pack": "1.2 Kg",
      "product": "Polvo Fresco · Nossa Peixaria",
      "url": "https://www.pingodoce.pt/home/produtos/peixaria/polvo-lula-pota-e-choco/fresco/polvo-fresco-nossa-peixaria-570063.html",
@@ -14950,8 +14856,8 @@
       },
       {
        "amount": 1.2,
-       "price": 14.99,
-       "oldPrice": null,
+       "price": 12.99,
+       "oldPrice": 15.99,
        "product": "Polvo Fresco · Nossa Peixaria",
        "loose": true
       }
@@ -14997,10 +14903,10 @@
      ]
     },
     "Cuttlefish": {
-     "unitPrice": 14.43,
+     "unitPrice": 12.21,
      "unit": "kg",
-     "price": 12.99,
-     "oldPrice": null,
+     "price": 10.99,
+     "oldPrice": 12.99,
      "pack": "0.9 Kg",
      "product": "Choco Fresco · Nossa Peixaria",
      "url": "https://www.pingodoce.pt/home/produtos/peixaria/polvo-lula-pota-e-choco/fresco/choco-fresco-nossa-peixaria-570078.html",
@@ -15021,8 +14927,8 @@
       },
       {
        "amount": 0.9,
-       "price": 12.99,
-       "oldPrice": null,
+       "price": 10.99,
+       "oldPrice": 12.99,
        "product": "Choco Fresco · Nossa Peixaria",
        "loose": true
       }
@@ -15054,10 +14960,10 @@
      ]
     },
     "Clams": {
-     "unitPrice": 12.99,
+     "unitPrice": 10.99,
      "unit": "kg",
-     "price": 12.99,
-     "oldPrice": null,
+     "price": 10.99,
+     "oldPrice": 12.99,
      "pack": "1 Kg",
      "product": "Amêijoa Branca Grande Fresca Embalada · Nossa Peixaria",
      "url": "https://www.pingodoce.pt/home/produtos/peixaria/marisco/marisco-vivo-e-cozido/ameijoa-branca-grande-fresca-embalada-nossa-peixaria-893863.html",
@@ -15071,8 +14977,8 @@
       },
       {
        "amount": 1,
-       "price": 12.99,
-       "oldPrice": null,
+       "price": 10.99,
+       "oldPrice": 12.99,
        "product": "Amêijoa Branca Grande Fresca Embalada · Nossa Peixaria",
        "loose": true
       }
@@ -16778,6 +16684,13 @@
        "oldPrice": null,
        "product": "Massa Aletria com Canela  · Especial Pingo Doce",
        "loose": true
+      },
+      {
+       "amount": 0.5,
+       "price": 1.39,
+       "oldPrice": 1.85,
+       "product": "Massa Aletria · Milaneza",
+       "loose": true
       }
      ]
     },
@@ -17364,8 +17277,8 @@
       },
       {
        "amount": 0.3,
-       "price": 1.99,
-       "oldPrice": null,
+       "price": 1.89,
+       "oldPrice": 1.99,
        "product": "Broas de Milho Embaladas · Nossa Padaria",
        "loose": true
       },
@@ -17379,13 +17292,13 @@
      ]
     },
     "Baguette": {
-     "unitPrice": 2.36,
+     "unitPrice": 2.25,
      "unit": "kg",
-     "price": 0.59,
-     "oldPrice": null,
-     "pack": "0.25 Kg",
-     "product": "Cacete Galego · Nossa Padaria",
-     "url": "https://www.pingodoce.pt/home/produtos/padaria-e-pastelaria/pao-da-nossa-padaria/pao-familiar/cacete-galego-nossa-padaria-319873.html",
+     "price": 0.45,
+     "oldPrice": 0.49,
+     "pack": "0.2 Kg",
+     "product": "Baguete Francesa · Nossa Padaria",
+     "url": "https://www.pingodoce.pt/home/produtos/padaria-e-pastelaria/pao-da-nossa-padaria/pao-familiar/baguete-francesa-nossa-padaria-694536.html",
      "packs": [
       {
        "amount": 0.175,
@@ -17396,8 +17309,8 @@
       },
       {
        "amount": 0.2,
-       "price": 0.49,
-       "oldPrice": null,
+       "price": 0.45,
+       "oldPrice": 0.49,
        "product": "Baguete Francesa · Nossa Padaria",
        "loose": true
       },
@@ -19169,7 +19082,7 @@
        "amount": 0.14,
        "price": 1.99,
        "oldPrice": null,
-       "product": "Molho de Pesto Fresco · Rana",
+       "product": "Molho Fresco de Pesto · Rana",
        "loose": true
       },
       {
@@ -19744,10 +19657,10 @@
      ]
     },
     "Sunflower oil": {
-     "unitPrice": 2.14,
+     "unitPrice": 1.99,
      "unit": "l",
-     "price": 2.14,
-     "oldPrice": null,
+     "price": 1.99,
+     "oldPrice": 2.14,
      "pack": "1 L",
      "product": "Óleo de Girassol · Fula",
      "url": "https://www.pingodoce.pt/home/produtos/mercearia/azeite-oleo-e-vinagre/oleo/oleo-de-girassol-fula-767814.html",
@@ -19768,8 +19681,8 @@
       },
       {
        "amount": 1,
-       "price": 2.14,
-       "oldPrice": null,
+       "price": 1.99,
+       "oldPrice": 2.14,
        "product": "Óleo de Girassol · Fula",
        "loose": false
       }
@@ -19793,8 +19706,8 @@
       },
       {
        "amount": 1,
-       "price": 2.19,
-       "oldPrice": null,
+       "price": 1.99,
+       "oldPrice": 2.19,
        "product": "Óleo Alimentar · Fula",
        "loose": false
       },
@@ -19807,8 +19720,8 @@
       },
       {
        "amount": 3,
-       "price": 6.39,
-       "oldPrice": null,
+       "price": 5.99,
+       "oldPrice": 6.39,
        "product": "Óleo Alimentar · Fula",
        "loose": false
       }
@@ -21343,7 +21256,7 @@
        "amount": 0.12,
        "price": 3.99,
        "oldPrice": null,
-       "product": "Pistáchios Cobertos com Chocolate de Leite e Massa Kadayif · Especial Pingo Doce",
+       "product": "Pistáchio Cobertos com Chocolate Negro e Massa Kadayif · Especial Pingo Doce",
        "loose": true
       },
       {
@@ -22499,7 +22412,7 @@
       },
       {
        "amount": 0.55,
-       "price": 4.19,
+       "price": 2.99,
        "oldPrice": null,
        "product": "COUVE FERMENTADA POGREBOK 550G · POGREBOK",
        "loose": false
@@ -23592,6 +23505,31 @@
        "price": 1.49,
        "oldPrice": null,
        "product": "KEFIR LÍQUIDO AUCHAN MORANGO 500G · AUCHAN",
+       "loose": false
+      }
+     ]
+    },
+    "Cream cheese": {
+     "unitPrice": 9.27,
+     "unit": "kg",
+     "price": 1.39,
+     "oldPrice": null,
+     "pack": null,
+     "product": "QUEIJO SANTIAGO BARRAR LIGHT 150G · SANTIAGO",
+     "url": "https://www.auchan.pt/pt/alimentacao/produtos-lacteos/queijaria/queijo-frescomagrorequeijaomozzarella/queijo-santiago-barrar-light-150g/3199949.html",
+     "packs": [
+      {
+       "amount": 0.1,
+       "price": 1.84,
+       "oldPrice": null,
+       "product": "QUEIJO FUNDIDO QUERU PARA BARRAR LIGHT 100G · ERU",
+       "loose": false
+      },
+      {
+       "amount": 0.15,
+       "price": 1.39,
+       "oldPrice": null,
+       "product": "QUEIJO SANTIAGO BARRAR LIGHT 150G · SANTIAGO",
        "loose": false
       }
      ]
@@ -28042,7 +27980,7 @@
       },
       {
        "amount": 1,
-       "price": 2.7,
+       "price": 2.29,
        "oldPrice": null,
        "product": "ÓLEO ALIMENTAR GIRASSOL FULA 3 ÀS EQUILIBRIO 1L · FULA",
        "loose": false
@@ -28081,7 +28019,7 @@
       },
       {
        "amount": 1,
-       "price": 2.79,
+       "price": 2.19,
        "oldPrice": null,
        "product": "ÓLEO ALIMENTAR FULA 1L · FULA",
        "loose": false
@@ -28096,9 +28034,9 @@
      ]
     },
     "Corn oil": {
-     "unitPrice": 2.96,
+     "unitPrice": 2.19,
      "unit": "l",
-     "price": 2.96,
+     "price": 2.19,
      "oldPrice": null,
      "pack": null,
      "product": "ÓLEO ALIMENTAR FULA PURO MILHO 1L · FULA",
@@ -28106,7 +28044,7 @@
      "packs": [
       {
        "amount": 1,
-       "price": 2.96,
+       "price": 2.19,
        "oldPrice": null,
        "product": "ÓLEO ALIMENTAR FULA PURO MILHO 1L · FULA",
        "loose": false
