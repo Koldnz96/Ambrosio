@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T05:10:04.389Z",
+ "updatedAt": "2026-12-05T12:50:24.162Z",
  "note": "Online prices, a reference only.",
  "shops": {
   "continente": {
@@ -809,17 +809,17 @@
        "loose": false
       },
       {
-       "amount": 0.33,
-       "price": 2.29,
+       "amount": 0.25,
+       "price": 3.99,
        "oldPrice": null,
-       "product": "Espargos Brancos Continente · Continente",
+       "product": "Espargos Biológicos Continente Bio · Continente Bio",
        "loose": false
       },
       {
        "amount": 0.33,
-       "price": 3.58,
+       "price": 2.29,
        "oldPrice": null,
-       "product": "Espargos Brancos Cimarrom · Cimarrom",
+       "product": "Espargos Brancos Continente · Continente",
        "loose": false
       },
       {
@@ -1072,6 +1072,26 @@
        "loose": false
       }
      ]
+    },
+    "Apple": {
+     "unitPrice": 0.36,
+     "unit": "un",
+     "price": 1.79,
+     "oldPrice": null,
+     "pack": null,
+     "product": "Maçã Granny Smith Continente · Continente",
+     "url": "https://www.continente.pt/produto/maca-granny-smith-continente-7853373.html",
+     "packs": []
+    },
+    "Pear": {
+     "unitPrice": 0.4,
+     "unit": "un",
+     "price": 1.99,
+     "oldPrice": null,
+     "pack": null,
+     "product": "Pera Rocha DOP Oeste Continente · Continente",
+     "url": "https://www.continente.pt/produto/pera-rocha-dop-oeste-continente-7102076.html",
+     "packs": []
     },
     "Banana": {
      "unitPrice": 0.24,
@@ -1467,7 +1487,7 @@
      "packs": [
       {
        "amount": 0.3,
-       "price": 2.05,
+       "price": 2.09,
        "oldPrice": null,
        "product": "Abacate Biológico Continente Bio · Continente Bio",
        "loose": false
@@ -1719,7 +1739,7 @@
       },
       {
        "amount": 0.465,
-       "price": 6.59,
+       "price": 5.99,
        "oldPrice": null,
        "product": "Preparado de Carne Picada de Bovino Continente · Continente",
        "loose": false
@@ -2957,9 +2977,9 @@
      "packs": []
     },
     "Red mullet": {
-     "unitPrice": 7.2,
+     "unitPrice": 5.52,
      "unit": "un",
-     "price": 29.99,
+     "price": 22.99,
      "oldPrice": null,
      "pack": null,
      "product": "Salmonete Fresco",
@@ -3031,19 +3051,26 @@
      ]
     },
     "Octopus": {
-     "unitPrice": 17.32,
+     "unitPrice": 8,
      "unit": "kg",
-     "price": 12.99,
+     "price": 15.99,
      "oldPrice": null,
      "pack": null,
-     "product": "Polvo Fresco (750 gr a 2 kg)",
-     "url": "https://www.continente.pt/produto/polvo-fresco-750-gr-a-2-kg-2148096.html",
+     "product": "Polvo Fresco (+ 2 kg)",
+     "url": "https://www.continente.pt/produto/polvo-fresco-2-kg-3027941.html",
      "packs": [
       {
        "amount": 0.75,
        "price": 12.99,
        "oldPrice": null,
        "product": "Polvo Fresco (750 gr a 2 kg)",
+       "loose": false
+      },
+      {
+       "amount": 2,
+       "price": 15.99,
+       "oldPrice": null,
+       "product": "Polvo Fresco (+ 2 kg)",
        "loose": false
       }
      ]
@@ -9476,17 +9503,17 @@
        "loose": false
       },
       {
-       "amount": 0.5,
-       "price": 1.49,
-       "oldPrice": null,
-       "product": "Farinha Centeio Integral Seara · Seara",
-       "loose": false
-      },
-      {
        "amount": 1,
        "price": 0.89,
        "oldPrice": null,
        "product": "Farinha de Trigo Integral Continente Equilíbrio · Continente Equilíbrio",
+       "loose": false
+      },
+      {
+       "amount": 1,
+       "price": 1.99,
+       "oldPrice": null,
+       "product": "Farinha de Aveia Integral Continente Equilíbrio · Continente Equilíbrio",
        "loose": false
       },
       {
@@ -9588,21 +9615,14 @@
      ]
     },
     "Oat flour": {
-     "unitPrice": 2.79,
+     "unitPrice": 1.99,
      "unit": "kg",
-     "price": 2.79,
+     "price": 1.99,
      "oldPrice": null,
      "pack": "emb. 1 kg",
-     "product": "Farinha de Aveia Salutem · Salutem",
-     "url": "https://www.continente.pt/produto/farinha-de-aveia-salutem-7285787.html",
+     "product": "Farinha de Aveia Integral Continente Equilíbrio · Continente Equilíbrio",
+     "url": "https://www.continente.pt/produto/farinha-de-aveia-integral-continente-equilibrio-7117587.html",
      "packs": [
-      {
-       "amount": 0.25,
-       "price": 1.65,
-       "oldPrice": null,
-       "product": "Farinha de Aveia Origens Bio · Origens Bio",
-       "loose": false
-      },
       {
        "amount": 0.5,
        "price": 1.65,
@@ -9615,6 +9635,13 @@
        "price": 2.09,
        "oldPrice": null,
        "product": "Farinha de Aveia Seara · Seara",
+       "loose": false
+      },
+      {
+       "amount": 1,
+       "price": 1.99,
+       "oldPrice": null,
+       "product": "Farinha de Aveia Integral Continente Equilíbrio · Continente Equilíbrio",
        "loose": false
       },
       {
@@ -11394,6 +11421,13 @@
      "product": "Sementes de Cânhamo Descascadas Biológicas Seara · Seara",
      "url": "https://www.continente.pt/produto/sementes-de-canhamo-descascadas-biologicas-seara-5367307.html",
      "packs": [
+      {
+       "amount": 0.1,
+       "price": 3.39,
+       "oldPrice": null,
+       "product": "Sementes de Cânhamo Biológico Shine · Shine",
+       "loose": false
+      },
       {
        "amount": 0.15,
        "price": 4.69,
@@ -16935,17 +16969,17 @@
      "url": "https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/cereais-barras-e-bolsas-de-fruta/muesli-e-granola/muesli-crunchy-classico-pingo-doce-857044.html",
      "packs": [
       {
-       "amount": 0.4,
-       "price": 5.39,
-       "oldPrice": 5.99,
-       "product": "Muesli Proteico Chocolate · Prozis",
-       "loose": true
-      },
-      {
        "amount": 0.5,
        "price": 2.59,
        "oldPrice": null,
        "product": "Muesli Crunchy com Frutas · Pingo Doce",
+       "loose": true
+      },
+      {
+       "amount": 0.5,
+       "price": 2.09,
+       "oldPrice": null,
+       "product": "Muesli Crunchy com Frutos Secos · Pingo Doce",
        "loose": true
       },
       {
@@ -19079,13 +19113,6 @@
      "url": "https://www.pingodoce.pt/home/produtos/mercearia/temperos-e-molhos/outros-molhos-e-temperos/molho-pesto-pingo-doce-563519.html",
      "packs": [
       {
-       "amount": 0.14,
-       "price": 1.99,
-       "oldPrice": null,
-       "product": "Molho Fresco de Pesto · Rana",
-       "loose": true
-      },
-      {
        "amount": 0.19,
        "price": 1.59,
        "oldPrice": null,
@@ -19097,6 +19124,13 @@
        "price": 1.69,
        "oldPrice": null,
        "product": "Molho Pesto Alla Calabrese · Pingo Doce",
+       "loose": true
+      },
+      {
+       "amount": 0.19,
+       "price": 4.99,
+       "oldPrice": null,
+       "product": "Molho Pesto Alla Genovese · Barilla",
        "loose": true
       },
       {
@@ -21190,8 +21224,8 @@
      "packs": [
       {
        "amount": 0.115,
-       "price": 5.39,
-       "oldPrice": null,
+       "price": 3.99,
+       "oldPrice": 5.39,
        "product": "Nozes Cobertas de Chocolate de Leite · LaCasa",
        "loose": true
       },
@@ -22679,49 +22713,6 @@
       }
      ]
     },
-    "Apple": {
-     "unitPrice": 39.5,
-     "unit": "kg",
-     "price": 0.79,
-     "oldPrice": null,
-     "pack": null,
-     "product": "MAÇÃ VERMELHA FRUBIS 20 G · FRUBIS",
-     "url": "https://www.auchan.pt/pt/alimentacao/mercearia/batatas-fritas-e-aperitivos-snacks/aperitivos-snacks-e-pipocas/maca-vermelha-frubis-20-g/2610842.html",
-     "packs": [
-      {
-       "amount": 0.02,
-       "price": 0.79,
-       "oldPrice": null,
-       "product": "MAÇÃ VERMELHA FRUBIS 20 G · FRUBIS",
-       "loose": false
-      },
-      {
-       "amount": 0.02,
-       "price": 0.99,
-       "oldPrice": null,
-       "product": "MAÇÃ FRUBIS PINK LADY 20G · FRUBIS",
-       "loose": false
-      }
-     ]
-    },
-    "Pear": {
-     "unitPrice": 39.5,
-     "unit": "kg",
-     "price": 0.79,
-     "oldPrice": null,
-     "pack": null,
-     "product": "PERA ROCHA FRUBIS 20 G · FRUBIS",
-     "url": "https://www.auchan.pt/pt/alimentacao/mercearia/batatas-fritas-e-aperitivos-snacks/aperitivos-snacks-e-pipocas/pera-rocha-frubis-20-g/2610861.html",
-     "packs": [
-      {
-       "amount": 0.02,
-       "price": 0.79,
-       "oldPrice": null,
-       "product": "PERA ROCHA FRUBIS 20 G · FRUBIS",
-       "loose": false
-      }
-     ]
-    },
     "Peach": {
      "unitPrice": 3.65,
      "unit": "kg",
@@ -22754,13 +22745,6 @@
        "price": 4.39,
        "oldPrice": null,
        "product": "FIGOS SEMEAR EM VINHO DO PORTO 200G · SEMEAR",
-       "loose": false
-      },
-      {
-       "amount": 0.25,
-       "price": 5.99,
-       "oldPrice": null,
-       "product": "FIGO RECHEADO COM NOZ FRUSEL 250 G · FRUSEL",
        "loose": false
       }
      ]
@@ -23585,9 +23569,9 @@
      ]
     },
     "Ricotta": {
-     "unitPrice": 6.63,
+     "unitPrice": 8.97,
      "unit": "kg",
-     "price": 1.99,
+     "price": 2.69,
      "oldPrice": null,
      "pack": null,
      "product": "REQUEIJAO MOYA SEMYA LEITE VACA 15% 300G · MOYA SEMYA",
@@ -23609,7 +23593,7 @@
       },
       {
        "amount": 0.3,
-       "price": 1.99,
+       "price": 2.69,
        "oldPrice": null,
        "product": "REQUEIJAO MOYA SEMYA LEITE VACA 15% 300G · MOYA SEMYA",
        "loose": false
@@ -29355,14 +29339,28 @@
      ]
     },
     "Peanuts": {
-     "unitPrice": 4.78,
+     "unitPrice": 7.27,
      "unit": "kg",
-     "price": 2.39,
+     "price": 1.09,
      "oldPrice": null,
      "pack": null,
-     "product": "AMENDOIM AUCHAN COM SAL 500 G · AUCHAN",
-     "url": "https://www.auchan.pt/pt/alimentacao/mercearia/batatas-fritas-e-aperitivos-snacks/aperitivos-snacks-e-pipocas/amendoim-auchan-com-sal-500-g/3703559.html",
+     "product": "AMENDOIM FRITO AUCHAN COM MEL E SAL 150G · AUCHAN",
+     "url": "https://www.auchan.pt/pt/alimentacao/mercearia/batatas-fritas-e-aperitivos-snacks/aperitivos-snacks-e-pipocas/amendoim-frito-auchan-com-mel-e-sal-150g/4013528.html",
      "packs": [
+      {
+       "amount": 0.125,
+       "price": 1.65,
+       "oldPrice": null,
+       "product": "AMENDOINS COBERTOS AUCHAN SALGADOS 125 G · AUCHAN",
+       "loose": false
+      },
+      {
+       "amount": 0.15,
+       "price": 1.09,
+       "oldPrice": null,
+       "product": "AMENDOIM FRITO AUCHAN COM MEL E SAL 150G · AUCHAN",
+       "loose": false
+      },
       {
        "amount": 0.2,
        "price": 1.99,
@@ -29371,24 +29369,10 @@
        "loose": false
       },
       {
-       "amount": 0.2,
-       "price": 1.15,
-       "oldPrice": null,
-       "product": "AMENDOIM AUCHAN SEM SAL 200 G · AUCHAN",
-       "loose": false
-      },
-      {
        "amount": 0.25,
-       "price": 1.24,
+       "price": 2.49,
        "oldPrice": null,
-       "product": "AMENDOIM AUCHAN COM SAL 250 G · AUCHAN",
-       "loose": false
-      },
-      {
-       "amount": 0.5,
-       "price": 2.39,
-       "oldPrice": null,
-       "product": "AMENDOIM AUCHAN COM SAL 500 G · AUCHAN",
+       "product": "AMENDOIM AUCHAN COM CHOCOLATE PRETO 250 G · AUCHAN",
        "loose": false
       }
      ]
@@ -29421,31 +29405,6 @@
        "price": 4.49,
        "oldPrice": null,
        "product": "SEMENTES SAITAKU SÉSAMO BRANCAS 95 GR · SAITAKU",
-       "loose": false
-      }
-     ]
-    },
-    "Desiccated coconut": {
-     "unitPrice": 7.95,
-     "unit": "kg",
-     "price": 1.59,
-     "oldPrice": null,
-     "pack": null,
-     "product": "COCO AUCHAN RALADO 200G · AUCHAN",
-     "url": "https://www.auchan.pt/pt/alimentacao/mercearia/leite-condensado-e-preparado-para-bolos/cobertura-e-fruta-cristalizada/coco-auchan-ralado-200g/56491.html",
-     "packs": [
-      {
-       "amount": 0.1,
-       "price": 1.3,
-       "oldPrice": null,
-       "product": "CÔCO CIMARROM RALADO 100G · CIMARROM",
-       "loose": false
-      },
-      {
-       "amount": 0.2,
-       "price": 1.59,
-       "oldPrice": null,
-       "product": "COCO AUCHAN RALADO 200G · AUCHAN",
        "loose": false
       }
      ]
