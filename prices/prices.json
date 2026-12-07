@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T12:48:36.665Z",
+ "updatedAt": "2026-12-07T14:25:27.877Z",
  "note": "Online prices, a reference only.",
  "shops": {
   "continente": {
@@ -45,9 +45,9 @@
      ]
     },
     "Onion": {
-     "unitPrice": 2.52,
+     "unitPrice": 2.65,
      "unit": "kg",
-     "price": 1.89,
+     "price": 1.99,
      "oldPrice": null,
      "pack": "emb. 750 gr",
      "product": "Cebola Biológica Continente Bio · Continente Bio",
@@ -69,7 +69,7 @@
       },
       {
        "amount": 0.75,
-       "price": 1.89,
+       "price": 1.99,
        "oldPrice": null,
        "product": "Cebola Biológica Continente Bio · Continente Bio",
        "loose": false
@@ -157,10 +157,10 @@
      "url": "https://www.continente.pt/produto/alho-seco-continente-4599477.html",
      "packs": [
       {
-       "amount": 0.15,
-       "price": 1.49,
+       "amount": 0.25,
+       "price": 1.79,
        "oldPrice": null,
-       "product": "Alho Seco Biológico Continente Bio · Continente Bio",
+       "product": "Alho Seco Continente · Continente",
        "loose": false
       },
       {
@@ -261,7 +261,7 @@
       },
       {
        "amount": 0.5,
-       "price": 0.99,
+       "price": 1.09,
        "oldPrice": null,
        "product": "Cenoura Biológica Continente Bio · Continente Bio",
        "loose": false
@@ -406,7 +406,7 @@
      "packs": [
       {
        "amount": 0.5,
-       "price": 2.39,
+       "price": 2.59,
        "oldPrice": null,
        "product": "Curgete Biológica Continente Bio · Continente Bio",
        "loose": false
@@ -500,31 +500,6 @@
        "price": 1.99,
        "oldPrice": null,
        "product": "Malagueta Vermelha Continente · Continente",
-       "loose": false
-      }
-     ]
-    },
-    "Broccoli": {
-     "unitPrice": 6.48,
-     "unit": "kg",
-     "price": 2.59,
-     "oldPrice": null,
-     "pack": "emb. 400 gr",
-     "product": "Brócolos Bonduelle · Bonduelle",
-     "url": "https://www.continente.pt/produto/brocolos-bonduelle-5383902.html",
-     "packs": [
-      {
-       "amount": 0.4,
-       "price": 2.59,
-       "oldPrice": null,
-       "product": "Brócolos Bonduelle · Bonduelle",
-       "loose": false
-      },
-      {
-       "amount": 0.533,
-       "price": 3.99,
-       "oldPrice": null,
-       "product": "Brócolos Iglo · Iglo",
        "loose": false
       }
      ]
@@ -1427,14 +1402,36 @@
      "packs": []
     },
     "Kiwi": {
-     "unitPrice": 0.44,
-     "unit": "un",
-     "price": 3.99,
+     "unitPrice": 7.48,
+     "unit": "kg",
+     "price": 2.99,
      "oldPrice": null,
-     "pack": null,
-     "product": "Kiwi Continente · Continente",
-     "url": "https://www.continente.pt/produto/kiwi-continente-3725842.html",
-     "packs": []
+     "pack": "emb. 400 g",
+     "product": "Kiwi Amarelo Continente Bio · Continente Bio",
+     "url": "https://www.continente.pt/produto/kiwi-amarelo-continente-bio-9026624.html",
+     "packs": [
+      {
+       "amount": 0.4,
+       "price": 2.99,
+       "oldPrice": null,
+       "product": "Kiwi Amarelo Continente Bio · Continente Bio",
+       "loose": false
+      },
+      {
+       "amount": 0.4,
+       "price": 3.39,
+       "oldPrice": null,
+       "product": "Kiwi Biológico Continente Bio · Continente Bio",
+       "loose": false
+      },
+      {
+       "amount": 0.5,
+       "price": 3.99,
+       "oldPrice": null,
+       "product": "Kiwi Gold Zespri · Zespri",
+       "loose": false
+      }
+     ]
     },
     "Pineapple": {
      "unitPrice": 15.59,
@@ -1797,14 +1794,22 @@
      ]
     },
     "Beef rump": {
-     "unitPrice": 4.75,
-     "unit": "un",
-     "price": 18.99,
+     "unitPrice": 99.96,
+     "unit": "kg",
+     "price": 26.99,
      "oldPrice": null,
-     "pack": null,
-     "product": "Bife de Alcatra de Novilho Fatiado no Balcão Angus · Angus",
-     "url": "https://www.continente.pt/produto/bife-de-alcatra-de-novilho-fatiado-no-balcao-angus-6870176.html",
-     "packs": []
+     "pack": "emb. 270 g (aprox.)",
+     "product": "Bife de Alcatra de Borrego Nipa · Nipa",
+     "url": "https://www.continente.pt/produto/bife-de-alcatra-de-borrego-nipa-8200006.html",
+     "packs": [
+      {
+       "amount": 0.27,
+       "price": 26.99,
+       "oldPrice": null,
+       "product": "Bife de Alcatra de Borrego Nipa · Nipa",
+       "loose": false
+      }
+     ]
     },
     "Beef shin": {
      "unitPrice": 8.39,
@@ -4548,10 +4553,10 @@
        "loose": false
       },
       {
-       "amount": 0.387,
-       "price": 2.24,
+       "amount": 0.385,
+       "price": 2.79,
        "oldPrice": null,
-       "product": "Leite Condensado Magro Nestlé · Nestlé",
+       "product": "Leite Condensado Cozido Mimosa · Mimosa",
        "loose": false
       },
       {
@@ -4579,13 +4584,6 @@
      "product": "Leite Evaporado sem Glúten Continente · Continente",
      "url": "https://www.continente.pt/produto/leite-evaporado-sem-gluten-continente-7362989.html",
      "packs": [
-      {
-       "amount": 0.405,
-       "price": 2.14,
-       "oldPrice": null,
-       "product": "Leite Evaporado Bella Holandesa · Bella Holandesa",
-       "loose": false
-      },
       {
        "amount": 0.41,
        "price": 1.49,
@@ -6062,13 +6060,6 @@
        "price": 0.99,
        "oldPrice": null,
        "product": "Massa Fresca para Pizza Continente · Continente",
-       "loose": false
-      },
-      {
-       "amount": 0.4,
-       "price": 2.49,
-       "oldPrice": null,
-       "product": "Massa Fresca para Pizza 100% Farinha de Espelta Continente · Continente",
        "loose": false
       },
       {
@@ -8857,9 +8848,9 @@
      ]
     },
     "Green olives": {
-     "unitPrice": 4.67,
+     "unitPrice": 5.19,
      "unit": "kg",
-     "price": 0.98,
+     "price": 1.09,
      "oldPrice": null,
      "pack": "emb. 210 gr",
      "product": "Azeitona Verde Continente · Continente",
@@ -8874,7 +8865,7 @@
       },
       {
        "amount": 0.21,
-       "price": 0.98,
+       "price": 1.09,
        "oldPrice": null,
        "product": "Azeitona Verde Continente · Continente",
        "loose": false
@@ -10029,17 +10020,17 @@
        "loose": false
       },
       {
-       "amount": 0.113,
-       "price": 2.34,
-       "oldPrice": null,
-       "product": "Fermento em Pó Royal · Royal",
-       "loose": false
-      },
-      {
        "amount": 0.15,
        "price": 1.19,
        "oldPrice": null,
        "product": "Fermento em Pó sem Glúten Continente · Continente",
+       "loose": false
+      },
+      {
+       "amount": 0.226,
+       "price": 4.39,
+       "oldPrice": null,
+       "product": "Fermento em Pó Royal · Royal",
        "loose": false
       }
      ]
@@ -10299,13 +10290,6 @@
        "loose": false
       },
       {
-       "amount": 0.1,
-       "price": 1.69,
-       "oldPrice": null,
-       "product": "Granulado de Chocolate para Bolos Continente · Continente",
-       "loose": false
-      },
-      {
        "amount": 0.15,
        "price": 1.64,
        "oldPrice": null,
@@ -10317,6 +10301,13 @@
        "price": 1.64,
        "oldPrice": null,
        "product": "Granulado Colorido Cimarrom · Cimarrom",
+       "loose": false
+      },
+      {
+       "amount": 0.15,
+       "price": 1.64,
+       "oldPrice": null,
+       "product": "Granulado Chocolate Cimarrom · Cimarrom",
        "loose": false
       }
      ]
@@ -10686,13 +10677,6 @@
      "url": "https://www.continente.pt/produto/ervilhas-cozidas-em-lata-sem-gluten-continente-5692006.html",
      "packs": [
       {
-       "amount": 0.225,
-       "price": 2.74,
-       "oldPrice": null,
-       "product": "Ervilhas em Lata sem Glúten Bonduelle · Bonduelle",
-       "loose": false
-      },
-      {
        "amount": 0.38,
        "price": 3.99,
        "oldPrice": null,
@@ -10709,6 +10693,13 @@
       {
        "amount": 0.42,
        "price": 4.19,
+       "oldPrice": null,
+       "product": "Ervilhas em Lata sem Glúten Bonduelle · Bonduelle",
+       "loose": false
+      },
+      {
+       "amount": 0.481,
+       "price": 2.89,
        "oldPrice": null,
        "product": "Ervilhas em Lata sem Glúten Bonduelle · Bonduelle",
        "loose": false
@@ -10747,13 +10738,6 @@
        "price": 2.69,
        "oldPrice": null,
        "product": "Pêssego em Fatias em Calda Continente · Continente",
-       "loose": false
-      },
-      {
-       "amount": 0.82,
-       "price": 2.2,
-       "oldPrice": null,
-       "product": "Pêssego em Calda Ferbar · Ferbar",
        "loose": false
       },
       {
@@ -11760,45 +11744,6 @@
       }
      ]
     },
-    "Coffee": {
-     "unitPrice": 24.95,
-     "unit": "kg",
-     "price": 4.99,
-     "oldPrice": null,
-     "pack": "emb. 200 gr",
-     "product": "Café Solúvel Clássico Continente · Continente",
-     "url": "https://www.continente.pt/produto/cafe-soluvel-classico-continente-7412236.html",
-     "packs": [
-      {
-       "amount": 0.1,
-       "price": 3.29,
-       "oldPrice": null,
-       "product": "Café Solúvel Gold Continente · Continente",
-       "loose": false
-      },
-      {
-       "amount": 0.1,
-       "price": 3.19,
-       "oldPrice": null,
-       "product": "Café Solúvel Clássico Continente · Continente",
-       "loose": false
-      },
-      {
-       "amount": 0.1,
-       "price": 3.19,
-       "oldPrice": null,
-       "product": "Café Solúvel Descafeinado Continente · Continente",
-       "loose": false
-      },
-      {
-       "amount": 0.2,
-       "price": 4.99,
-       "oldPrice": null,
-       "product": "Café Solúvel Clássico Continente · Continente",
-       "loose": false
-      }
-     ]
-    },
     "Tea": {
      "unitPrice": 21.9,
      "unit": "kg",
@@ -12233,8 +12178,8 @@
        "loose": false
       },
       {
-       "amount": 5,
-       "price": 9.95,
+       "amount": 4.95,
+       "price": 12.43,
        "oldPrice": null,
        "product": "Cerveja com Álcool Sagres · Sagres",
        "loose": false
@@ -13325,6 +13270,45 @@
        "price": 2.99,
        "oldPrice": null,
        "product": "Romã Vermelha · Nossa Fruta e Legumes",
+       "loose": true
+      }
+     ]
+    },
+    "Kiwi": {
+     "unitPrice": 6.98,
+     "unit": "kg",
+     "price": 3.49,
+     "oldPrice": null,
+     "pack": "0.5 Kg",
+     "product": "Kiwi Green Zespri Embalado · Zespri",
+     "url": "https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/frutas/fruta-da-epoca/kiwi-green-zespri-embalado-zespri-847103.html",
+     "packs": [
+      {
+       "amount": 0.11,
+       "price": 4.39,
+       "oldPrice": null,
+       "product": "Kiwi Verde Calibre 27/30 · Nossa Fruta e Legumes",
+       "loose": true
+      },
+      {
+       "amount": 0.5,
+       "price": 3.49,
+       "oldPrice": null,
+       "product": "Kiwi Green Zespri Embalado · Zespri",
+       "loose": true
+      },
+      {
+       "amount": 0.5,
+       "price": 3.99,
+       "oldPrice": null,
+       "product": "Kiwi Sungold Zespri Embalado · Zespri",
+       "loose": true
+      },
+      {
+       "amount": 0.5,
+       "price": 3.49,
+       "oldPrice": null,
+       "product": "Kiwi Amarelo Nacional · Os Nossos Frescos",
        "loose": true
       }
      ]
