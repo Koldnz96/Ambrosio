@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T15:21:53.115Z",
+ "updatedAt": "2026-12-09T17:39:15.253Z",
  "note": "Online prices, a reference only.",
  "shops": {
   "continente": {
@@ -207,6 +207,45 @@
        "price": 1.29,
        "oldPrice": null,
        "product": "Alho Francês Cortado Continente · Continente",
+       "loose": false
+      }
+     ]
+    },
+    "Potato": {
+     "unitPrice": 1.14,
+     "unit": "kg",
+     "price": 5.69,
+     "oldPrice": null,
+     "pack": "emb. 5 kg",
+     "product": "Batata Branca Continente · Continente",
+     "url": "https://www.continente.pt/produto/batata-branca-continente-7577946.html",
+     "packs": [
+      {
+       "amount": 0.75,
+       "price": 1.89,
+       "oldPrice": null,
+       "product": "Batata Wedges Continente · Continente",
+       "loose": false
+      },
+      {
+       "amount": 1,
+       "price": 1.89,
+       "oldPrice": null,
+       "product": "Batata Palitos Continente · Continente",
+       "loose": false
+      },
+      {
+       "amount": 3,
+       "price": 3.99,
+       "oldPrice": null,
+       "product": "Batata Branca Continente · Continente",
+       "loose": false
+      },
+      {
+       "amount": 5,
+       "price": 5.69,
+       "oldPrice": null,
+       "product": "Batata Branca Continente · Continente",
        "loose": false
       }
      ]
@@ -802,6 +841,70 @@
        "price": 3.69,
        "oldPrice": null,
        "product": "Espargos Brancos Extra Grosso Continente · Continente",
+       "loose": false
+      }
+     ]
+    },
+    "Peas": {
+     "unitPrice": 1.59,
+     "unit": "kg",
+     "price": 1.59,
+     "oldPrice": null,
+     "pack": "emb. 1 kg",
+     "product": "Ervilhas Continente · Continente",
+     "url": "https://www.continente.pt/produto/ervilhas-continente-6881807.html",
+     "packs": [
+      {
+       "amount": 0.4,
+       "price": 0.99,
+       "oldPrice": null,
+       "product": "Ervilhas Continente · Continente",
+       "loose": false
+      },
+      {
+       "amount": 0.4,
+       "price": 1.29,
+       "oldPrice": null,
+       "product": "Ervilhas Petit Pois Continente · Continente",
+       "loose": false
+      },
+      {
+       "amount": 1,
+       "price": 1.59,
+       "oldPrice": null,
+       "product": "Ervilhas Continente · Continente",
+       "loose": false
+      },
+      {
+       "amount": 1.125,
+       "price": 6.65,
+       "oldPrice": null,
+       "product": "Ervilhas Iglo · Iglo",
+       "loose": false
+      }
+     ]
+    },
+    "Fresh broad beans": {
+     "unitPrice": 1.99,
+     "unit": "kg",
+     "price": 1.99,
+     "oldPrice": null,
+     "pack": "emb. 1 kg",
+     "product": "Favas Continente · Continente",
+     "url": "https://www.continente.pt/produto/favas-continente-8857512.html",
+     "packs": [
+      {
+       "amount": 0.7,
+       "price": 3.99,
+       "oldPrice": null,
+       "product": "Favas Iglo · Iglo",
+       "loose": false
+      },
+      {
+       "amount": 1,
+       "price": 1.99,
+       "oldPrice": null,
+       "product": "Favas Continente · Continente",
        "loose": false
       }
      ]
@@ -2655,9 +2758,9 @@
      ]
     },
     "Bacon": {
-     "unitPrice": 10.33,
+     "unitPrice": 11.27,
      "unit": "kg",
-     "price": 1.55,
+     "price": 1.69,
      "oldPrice": null,
      "pack": "emb. 150 gr",
      "product": "Bacon Fumado Tiras Continente · Continente",
@@ -2665,7 +2768,7 @@
      "packs": [
       {
        "amount": 0.15,
-       "price": 1.55,
+       "price": 1.69,
        "oldPrice": null,
        "product": "Bacon Fumado Tiras Continente · Continente",
        "loose": false
@@ -4030,9 +4133,9 @@
      ]
     },
     "Fresh cheese": {
-     "unitPrice": 5.15,
+     "unitPrice": 5.75,
      "unit": "kg",
-     "price": 1.03,
+     "price": 1.15,
      "oldPrice": null,
      "pack": "emb. 200 gr",
      "product": "Queijo Fresco Meio Gordo Continente · Continente",
@@ -4061,7 +4164,7 @@
       },
       {
        "amount": 0.2,
-       "price": 1.03,
+       "price": 1.15,
        "oldPrice": null,
        "product": "Queijo Fresco Meio Gordo Continente · Continente",
        "loose": false
@@ -4210,7 +4313,7 @@
       },
       {
        "amount": 0.06,
-       "price": 1.89,
+       "price": 2.49,
        "oldPrice": null,
        "product": "Queijo Parmigiano Reggiano Ralado Parmareggio · Parmareggio",
        "loose": false
@@ -4306,9 +4409,9 @@
      "packs": []
     },
     "Gouda": {
-     "unitPrice": 6.95,
+     "unitPrice": 7.45,
      "unit": "kg",
-     "price": 1.39,
+     "price": 1.49,
      "oldPrice": null,
      "pack": "emb. 200 gr",
      "product": "Queijo Gouda Fatiado Continente · Continente",
@@ -4323,7 +4426,7 @@
       },
       {
        "amount": 0.2,
-       "price": 1.39,
+       "price": 1.49,
        "oldPrice": null,
        "product": "Queijo Gouda Fatiado Continente · Continente",
        "loose": false
@@ -4401,7 +4504,7 @@
       },
       {
        "amount": 0.15,
-       "price": 1.99,
+       "price": 2.19,
        "oldPrice": null,
        "product": "Queijo de Cabra Fatiado Continente · Continente",
        "loose": false
@@ -4569,9 +4672,9 @@
      ]
     },
     "Sliced cheese": {
-     "unitPrice": 6.95,
+     "unitPrice": 7.45,
      "unit": "kg",
-     "price": 1.39,
+     "price": 1.49,
      "oldPrice": null,
      "pack": "emb. 200 gr",
      "product": "Queijo Gouda Fatiado Continente · Continente",
@@ -4579,7 +4682,7 @@
      "packs": [
       {
        "amount": 0.15,
-       "price": 1.99,
+       "price": 2.19,
        "oldPrice": null,
        "product": "Queijo de Cabra Fatiado Continente · Continente",
        "loose": false
@@ -4593,7 +4696,7 @@
       },
       {
        "amount": 0.2,
-       "price": 1.39,
+       "price": 1.49,
        "oldPrice": null,
        "product": "Queijo Gouda Fatiado Continente · Continente",
        "loose": false
@@ -6710,9 +6813,9 @@
      "packs": [
       {
        "amount": 0.2,
-       "price": 3.39,
+       "price": 2.99,
        "oldPrice": null,
-       "product": "Tofu Fumado Biológico Taifun · Taifun",
+       "product": "Tofu Fumado Joya · Joya",
        "loose": false
       },
       {
@@ -8715,10 +8818,10 @@
      "url": "https://www.continente.pt/produto/mel-flores-continente-4728172.html",
      "packs": [
       {
-       "amount": 0.3,
-       "price": 3.99,
+       "amount": 0.25,
+       "price": 4.54,
        "oldPrice": null,
-       "product": "Mel de Flores Continente Bio · Continente Bio",
+       "product": "Mel Prisca · Prisca",
        "loose": false
       },
       {
@@ -9494,6 +9597,31 @@
        "price": 10.2,
        "oldPrice": null,
        "product": "Ghee Manteiga Clarificada Khanum · Khanum",
+       "loose": false
+      }
+     ]
+    },
+    "Cooking spray": {
+     "unitPrice": 3.99,
+     "unit": "l",
+     "price": 2.99,
+     "oldPrice": null,
+     "pack": "emb. 750 ml",
+     "product": "Spray Cozinha Power & Shine Cif · Cif",
+     "url": "https://www.continente.pt/produto/spray-cozinha-power-shine-cif-6134117.html",
+     "packs": [
+      {
+       "amount": 0.75,
+       "price": 2.99,
+       "oldPrice": null,
+       "product": "Spray Cozinha Power & Shine Cif · Cif",
+       "loose": false
+      },
+      {
+       "amount": 0.75,
+       "price": 5.99,
+       "oldPrice": null,
+       "product": "Spray Cozinha Desinfetante Desengordurante Sanytol · Sanytol",
        "loose": false
       }
      ]
@@ -10500,7 +10628,7 @@
       },
       {
        "amount": 0.1,
-       "price": 1.31,
+       "price": 1.49,
        "oldPrice": null,
        "product": "Granulado de Chocolate para Bolos Continente · Continente",
        "loose": false
@@ -12659,13 +12787,13 @@
      ]
     },
     "Potato": {
-     "unitPrice": 5.05,
+     "unitPrice": 1.33,
      "unit": "kg",
-     "price": 3.79,
+     "price": 5.99,
      "oldPrice": null,
-     "pack": "0.75 Kg",
-     "product": "Batata Original Crinckle · McCain",
-     "url": "https://www.pingodoce.pt/home/produtos/congelados/refeicoes-e-salgados/batatas-e-pure/batata-original-crinckle-mccain-1003932.html",
+     "pack": "4.5 Kg",
+     "product": "Batata Branca · Nossa Fruta e Legumes",
+     "url": "https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/batatas-cebolas-e-alhos/batata-branca-nossa-fruta-e-legumes-955348.html",
      "packs": [
       {
        "amount": 0.25,
@@ -12689,10 +12817,10 @@
        "loose": true
       },
       {
-       "amount": 0.75,
-       "price": 3.89,
+       "amount": 4.5,
+       "price": 5.99,
        "oldPrice": null,
-       "product": "Batatas Mediterrâneas Congeladas · McCain",
+       "product": "Batata Branca · Nossa Fruta e Legumes",
        "loose": true
       }
      ]
@@ -13515,7 +13643,7 @@
      "packs": [
       {
        "amount": 0.11,
-       "price": 4.39,
+       "price": 3.99,
        "oldPrice": null,
        "product": "Kiwi Verde Calibre 27/30 · Nossa Fruta e Legumes",
        "loose": true
@@ -14088,7 +14216,7 @@
        "amount": 0.5,
        "price": 6.49,
        "oldPrice": null,
-       "product": "Bife/Peito de Frango a granel · Nosso Talho",
+       "product": "Peito de Frango a granel · Nosso Talho",
        "loose": true
       },
       {
@@ -15240,9 +15368,9 @@
      ]
     },
     "Clams": {
-     "unitPrice": 12.99,
+     "unitPrice": 14.29,
      "unit": "kg",
-     "price": 12.99,
+     "price": 14.29,
      "oldPrice": null,
      "pack": "1 Kg",
      "product": "Amêijoa Branca Grande Fresca Embalada · Nossa Peixaria",
@@ -15257,7 +15385,7 @@
       },
       {
        "amount": 1,
-       "price": 12.99,
+       "price": 14.29,
        "oldPrice": null,
        "product": "Amêijoa Branca Grande Fresca Embalada · Nossa Peixaria",
        "loose": true
@@ -16204,9 +16332,9 @@
      ]
     },
     "Brie": {
-     "unitPrice": 8.25,
+     "unitPrice": 8.75,
      "unit": "kg",
-     "price": 1.65,
+     "price": 1.75,
      "oldPrice": null,
      "pack": "0.2 Kg",
      "product": "Queijo Brie · Pingo Doce",
@@ -16221,7 +16349,7 @@
       },
       {
        "amount": 0.2,
-       "price": 1.65,
+       "price": 1.75,
        "oldPrice": null,
        "product": "Queijo Brie · Pingo Doce",
        "loose": true
@@ -19613,13 +19741,13 @@
      ]
     },
     "Gherkins": {
-     "unitPrice": 5.67,
+     "unitPrice": 4.2,
      "unit": "kg",
-     "price": 1.19,
+     "price": 1.89,
      "oldPrice": null,
-     "pack": "0.21 Kg",
-     "product": "Pickles em Frasco · Pingo Doce",
-     "url": "https://www.pingodoce.pt/home/produtos/mercearia/conservas/azeitonas-pickles-e-tremocos/pickles-em-frasco-pingo-doce-357534.html",
+     "pack": "0.45 Kg",
+     "product": "Pepinos em Conserva · Pingo Doce",
+     "url": "https://www.pingodoce.pt/home/produtos/mercearia/conservas/azeitonas-pickles-e-tremocos/pepinos-em-conserva-pingo-doce-753454.html",
      "packs": [
       {
        "amount": 0.18,
@@ -19643,10 +19771,10 @@
        "loose": true
       },
       {
-       "amount": 0.38,
-       "price": 3.39,
+       "amount": 0.45,
+       "price": 1.89,
        "oldPrice": null,
-       "product": "Pickles em Vinagre · Ferbar",
+       "product": "Pepinos em Conserva · Pingo Doce",
        "loose": true
       }
      ]
@@ -21477,8 +21605,8 @@
      "packs": [
       {
        "amount": 0.115,
-       "price": 5.39,
-       "oldPrice": null,
+       "price": 3.99,
+       "oldPrice": 5.39,
        "product": "Nozes Cobertas de Chocolate de Leite · LaCasa",
        "loose": true
       },
@@ -22682,9 +22810,9 @@
      ]
     },
     "Cabbage": {
-     "unitPrice": 3.92,
+     "unitPrice": 3.32,
      "unit": "kg",
-     "price": 3.29,
+     "price": 2.79,
      "oldPrice": null,
      "pack": null,
      "product": "COUVE HRUSTYASHAYA BRANCA POUCO SALGADA 840G · HRUSTYASHAYA",
@@ -22706,7 +22834,7 @@
       },
       {
        "amount": 0.84,
-       "price": 3.29,
+       "price": 2.79,
        "oldPrice": null,
        "product": "COUVE HRUSTYASHAYA BRANCA POUCO SALGADA 840G · HRUSTYASHAYA",
        "loose": false
@@ -22807,9 +22935,9 @@
      ]
     },
     "Peas": {
-     "unitPrice": 3.63,
+     "unitPrice": 2.9,
      "unit": "kg",
-     "price": 1.49,
+     "price": 1.19,
      "oldPrice": null,
      "pack": null,
      "product": "ERVILHAS COMPAL DA HORTA 410G · COMPAL",
@@ -22831,14 +22959,14 @@
       },
       {
        "amount": 0.41,
-       "price": 1.49,
+       "price": 1.19,
        "oldPrice": null,
        "product": "ERVILHAS COMPAL DA HORTA 410G · COMPAL",
        "loose": false
       },
       {
        "amount": 0.41,
-       "price": 1.99,
+       "price": 1.59,
        "oldPrice": null,
        "product": "ERVILHAS COM CENOURA COMPAL 410G · COMPAL",
        "loose": false
@@ -22846,9 +22974,9 @@
      ]
     },
     "Fresh broad beans": {
-     "unitPrice": 4.85,
+     "unitPrice": 3.88,
      "unit": "kg",
-     "price": 1.99,
+     "price": 1.59,
      "oldPrice": null,
      "pack": null,
      "product": "FAVAS COMPAL HORTA 410G · COMPAL",
@@ -22856,7 +22984,7 @@
      "packs": [
       {
        "amount": 0.41,
-       "price": 1.99,
+       "price": 1.59,
        "oldPrice": null,
        "product": "FAVAS COMPAL HORTA 410G · COMPAL",
        "loose": false
@@ -22967,9 +23095,9 @@
      ]
     },
     "Peach": {
-     "unitPrice": 3.65,
+     "unitPrice": 2.55,
      "unit": "kg",
-     "price": 3.14,
+     "price": 2.19,
      "oldPrice": null,
      "pack": null,
      "product": "PÊSSEGO FERBAR METADES 810 A 860G · FERBAR",
@@ -22977,7 +23105,7 @@
      "packs": [
       {
        "amount": 0.86,
-       "price": 3.14,
+       "price": 2.19,
        "oldPrice": null,
        "product": "PÊSSEGO FERBAR METADES 810 A 860G · FERBAR",
        "loose": false
@@ -24315,9 +24443,9 @@
      ]
     },
     "Tagliatelle": {
-     "unitPrice": 3.22,
+     "unitPrice": 1.98,
      "unit": "kg",
-     "price": 1.61,
+     "price": 0.99,
      "oldPrice": null,
      "pack": null,
      "product": "TAGLIATELLE DELVERDE SELECTION LONGO 500G · DELVERDE",
@@ -24332,7 +24460,7 @@
       },
       {
        "amount": 0.5,
-       "price": 1.61,
+       "price": 0.99,
        "oldPrice": null,
        "product": "TAGLIATELLE DELVERDE SELECTION LONGO 500G · DELVERDE",
        "loose": false
@@ -24804,45 +24932,6 @@
       }
      ]
     },
-    "Muesli": {
-     "unitPrice": 5.77,
-     "unit": "kg",
-     "price": 2.02,
-     "oldPrice": null,
-     "pack": null,
-     "product": "MUESLI SALUTEM 350G · SALUTEM",
-     "url": "https://www.auchan.pt/pt/alimentacao/mercearia/cereais-e-barras/corn-flakes-e-muesli/muesli-salutem-350g/3773938.html",
-     "packs": [
-      {
-       "amount": 0.2,
-       "price": 4.04,
-       "oldPrice": null,
-       "product": "MUESLI BIO HOLLE FR VERMELHOS 200G · HOLLE",
-       "loose": false
-      },
-      {
-       "amount": 0.35,
-       "price": 2.02,
-       "oldPrice": null,
-       "product": "MUESLI SALUTEM 350G · SALUTEM",
-       "loose": false
-      },
-      {
-       "amount": 0.375,
-       "price": 3.69,
-       "oldPrice": null,
-       "product": "MUESLI SEM GLÚTEN AUCHAN FRUTOS SECOS 375 G · AUCHAN",
-       "loose": false
-      },
-      {
-       "amount": 0.4,
-       "price": 5.39,
-       "oldPrice": null,
-       "product": "MUESLI SERRAMEL 400 G · SERRAMEL",
-       "loose": false
-      }
-     ]
-    },
     "Barley": {
      "unitPrice": 4.18,
      "unit": "kg",
@@ -25088,7 +25177,7 @@
       },
       {
        "amount": 0.45,
-       "price": 2.49,
+       "price": 1.99,
        "oldPrice": null,
        "product": "PAO BIMBO INTEGRAL SEM CÔDEA 450G · BIMBO",
        "loose": false
@@ -25280,7 +25369,7 @@
      "packs": [
       {
        "amount": 0.41,
-       "price": 1.49,
+       "price": 1.19,
        "oldPrice": null,
        "product": "FEIJÃO ENCARNADO COMPAL DA HORTA 410G · COMPAL",
        "loose": false
@@ -25454,7 +25543,7 @@
      "packs": [
       {
        "amount": 0.41,
-       "price": 1.49,
+       "price": 1.19,
        "oldPrice": null,
        "product": "FEIJÃO COMPAL DA HORTA FRADE 410G · COMPAL",
        "loose": false
@@ -25518,7 +25607,7 @@
      "packs": [
       {
        "amount": 0.41,
-       "price": 1.99,
+       "price": 1.59,
        "oldPrice": null,
        "product": "LENTILHAS COMPAL HORTA 410GR · COMPAL",
        "loose": false
@@ -25796,9 +25885,9 @@
      ]
     },
     "Dill": {
-     "unitPrice": 79.8,
+     "unitPrice": 65.8,
      "unit": "kg",
-     "price": 3.99,
+     "price": 3.29,
      "oldPrice": null,
      "pack": null,
      "product": "ENDRO SECO HOSYAUSHKA 50G · HOSYAUSHKA",
@@ -25813,7 +25902,7 @@
       },
       {
        "amount": 0.05,
-       "price": 3.99,
+       "price": 3.29,
        "oldPrice": null,
        "product": "ENDRO SECO HOSYAUSHKA 50G · HOSYAUSHKA",
        "loose": false
@@ -26789,7 +26878,7 @@
       },
       {
        "amount": 1,
-       "price": 13.39,
+       "price": 8.7,
        "oldPrice": null,
        "product": "MOLHO KIKKOMAN SOJA 1L · KIKKOMAN",
        "loose": false
@@ -27293,7 +27382,7 @@
       },
       {
        "amount": 0.25,
-       "price": 2.99,
+       "price": 1.94,
        "oldPrice": null,
        "product": "VINAGRE BALSÂMICO PONTI 250ML · PONTI",
        "loose": false
@@ -27716,7 +27805,7 @@
      "packs": [
       {
        "amount": 0.4,
-       "price": 2.34,
+       "price": 1.74,
        "oldPrice": null,
        "product": "MARMELADA FERBAR 400G · FERBAR",
        "loose": false
@@ -27783,42 +27872,10 @@
       }
      ]
     },
-    "Gherkins": {
-     "unitPrice": 9.3,
-     "unit": "kg",
-     "price": 2.79,
-     "oldPrice": null,
-     "pack": null,
-     "product": "PICKLES SWAD MANGA & LIMA 300G · SWAD",
-     "url": "https://www.auchan.pt/pt/alimentacao/sabores-do-mundo/cozinha-indiana/pickles-swad-manga-e-lima-300g/3942364.html",
-     "packs": [
-      {
-       "amount": 0.3,
-       "price": 2.99,
-       "oldPrice": null,
-       "product": "PICKLES SWAD LIMA 300G · SWAD",
-       "loose": false
-      },
-      {
-       "amount": 0.3,
-       "price": 2.79,
-       "oldPrice": null,
-       "product": "PICKLES SWAD MANGA & LIMA 300G · SWAD",
-       "loose": false
-      },
-      {
-       "amount": 0.3,
-       "price": 2.85,
-       "oldPrice": null,
-       "product": "PICKLES SWAD MANGA PICANTE 300G · SWAD",
-       "loose": false
-      }
-     ]
-    },
     "Capers": {
-     "unitPrice": 11.94,
+     "unitPrice": 8.77,
      "unit": "kg",
-     "price": 1.85,
+     "price": 1.36,
      "oldPrice": null,
      "pack": null,
      "product": "ALCAPARRAS SECAS PONTI EM SAL 155G · PONTI",
@@ -27826,7 +27883,7 @@
      "packs": [
       {
        "amount": 0.155,
-       "price": 1.85,
+       "price": 1.36,
        "oldPrice": null,
        "product": "ALCAPARRAS SECAS PONTI EM SAL 155G · PONTI",
        "loose": false
@@ -28307,17 +28364,17 @@
      ]
     },
     "Sesame oil": {
-     "unitPrice": 22.17,
+     "unitPrice": 21.76,
      "unit": "l",
-     "price": 4.59,
+     "price": 2.72,
      "oldPrice": null,
      "pack": null,
-     "product": "ÓLEO LEE KUM KEE SÉSAMO PURO 207ML · LEE KUM KEE",
-     "url": "https://www.auchan.pt/pt/alimentacao/sabores-do-mundo/cozinha-asiatica/azeite-oleo-e-vinagre/oleo-lee-kum-kee-sesamo-puro-207ml/3803731.html",
+     "product": "ÓLEO SÉSAMO KIKKOMAN TOSTADO 125ML · KIKKOMAN",
+     "url": "https://www.auchan.pt/pt/alimentacao/sabores-do-mundo/cozinha-asiatica/azeite-oleo-e-vinagre/oleo-sesamo-kikkoman-tostado-125ml/3553080.html",
      "packs": [
       {
        "amount": 0.125,
-       "price": 4.19,
+       "price": 2.72,
        "oldPrice": null,
        "product": "ÓLEO SÉSAMO KIKKOMAN TOSTADO 125ML · KIKKOMAN",
        "loose": false
@@ -28958,9 +29015,9 @@
      ]
     },
     "Dry yeast": {
-     "unitPrice": 40.68,
+     "unitPrice": 30.45,
      "unit": "kg",
-     "price": 1.79,
+     "price": 1.34,
      "oldPrice": null,
      "pack": null,
      "product": "FERMENTO CONDI DE PADEIRO 4X11G · CONDI",
@@ -28982,7 +29039,7 @@
       },
       {
        "amount": 0.044,
-       "price": 1.79,
+       "price": 1.34,
        "oldPrice": null,
        "product": "FERMENTO CONDI DE PADEIRO 4X11G · CONDI",
        "loose": false
@@ -29000,7 +29057,7 @@
      "packs": [
       {
        "amount": 0.025,
-       "price": 1.64,
+       "price": 1.23,
        "oldPrice": null,
        "product": "AROMA LIQUIDO CONDI BAUNILHA 25 ML · CONDI",
        "loose": false
@@ -29507,9 +29564,9 @@
      ]
     },
     "Sun-dried tomatoes": {
-     "unitPrice": 13.18,
+     "unitPrice": 8.54,
      "unit": "kg",
-     "price": 3.69,
+     "price": 2.39,
      "oldPrice": null,
      "pack": null,
      "product": "TOMATE SECO PONTI 280G · PONTI",
@@ -29517,7 +29574,7 @@
      "packs": [
       {
        "amount": 0.1,
-       "price": 3.99,
+       "price": 2.59,
        "oldPrice": null,
        "product": "TOMATE SECO PONTI SACO 100G · PONTI",
        "loose": false
@@ -29538,7 +29595,7 @@
       },
       {
        "amount": 0.28,
-       "price": 3.69,
+       "price": 2.39,
        "oldPrice": null,
        "product": "TOMATE SECO PONTI 280G · PONTI",
        "loose": false
@@ -29731,17 +29788,17 @@
      ]
     },
     "Hot chocolate mix": {
-     "unitPrice": 11.18,
+     "unitPrice": 9.9,
      "unit": "kg",
-     "price": 5.59,
+     "price": 0.99,
      "oldPrice": null,
      "pack": null,
-     "product": "CHOCOLATE AUCHAN EM PÓ BIO 500G · AUCHAN BIO",
-     "url": "https://www.auchan.pt/pt/alimentacao/mercearia/chocolates-e-achocolatados/achocolatados-instantaneos/chocolate-auchan-em-po-bio-500g/3166541.html",
+     "product": "CHOCOLATE CONDI EM PÓ 100G · CONDI",
+     "url": "https://www.auchan.pt/pt/alimentacao/mercearia/chocolates-e-achocolatados/chocolate-culinaria/chocolate-condi-em-po-100g/3870259.html",
      "packs": [
       {
        "amount": 0.1,
-       "price": 1.39,
+       "price": 0.99,
        "oldPrice": null,
        "product": "CHOCOLATE CONDI EM PÓ 100G · CONDI",
        "loose": false
