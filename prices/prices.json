@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T17:39:15.253Z",
+ "updatedAt": "2026-12-10T19:08:07.972Z",
  "note": "Online prices, a reference only.",
  "shops": {
   "continente": {
@@ -3639,6 +3639,24 @@
       }
      ]
     },
+    "Whole milk": {
+     "unitPrice": 2.25,
+     "unit": "l",
+     "price": 1.8,
+     "oldPrice": null,
+     "pack": "emb. 4 x 200 ml",
+     "product": "Leite UHT Gordo Mimosa · Mimosa",
+     "url": "https://www.continente.pt/produto/leite-uht-gordo-mimosa-8596969.html",
+     "packs": [
+      {
+       "amount": 0.8,
+       "price": 1.8,
+       "oldPrice": null,
+       "product": "Leite UHT Gordo Mimosa · Mimosa",
+       "loose": false
+      }
+     ]
+    },
     "Semi-skimmed milk": {
      "unitPrice": 0.82,
      "unit": "l",
@@ -4055,9 +4073,9 @@
      ]
     },
     "Cream cheese": {
-     "unitPrice": 5.95,
+     "unitPrice": 5.35,
      "unit": "kg",
-     "price": 1.19,
+     "price": 1.07,
      "oldPrice": null,
      "pack": "emb. 200 gr",
      "product": "Queijo Fresco para Barrar Original Continente · Continente",
@@ -4072,21 +4090,21 @@
       },
       {
        "amount": 0.2,
-       "price": 1.19,
+       "price": 1.07,
        "oldPrice": null,
        "product": "Queijo Fresco para Barrar Original Continente · Continente",
        "loose": false
       },
       {
        "amount": 0.2,
-       "price": 1.39,
+       "price": 1.25,
        "oldPrice": null,
        "product": "Queijo Fresco para Barrar -30% Gordura Continente · Continente",
        "loose": false
       },
       {
        "amount": 0.2,
-       "price": 1.29,
+       "price": 1.16,
        "oldPrice": null,
        "product": "Queijo Fresco para Barrar com Alho e Ervas Continente · Continente",
        "loose": false
@@ -4299,7 +4317,7 @@
      "packs": [
       {
        "amount": 0.06,
-       "price": 1.99,
+       "price": 1.79,
        "oldPrice": null,
        "product": "Queijo Parmigiano Reggiano DOP Ralado Continente Seleção · Continente Seleção",
        "loose": false
@@ -4328,9 +4346,9 @@
      ]
     },
     "Cheddar": {
-     "unitPrice": 10.6,
+     "unitPrice": 9.93,
      "unit": "kg",
-     "price": 1.59,
+     "price": 1.49,
      "oldPrice": null,
      "pack": "emb. 150 gr",
      "product": "Queijo Cheddar Fatiado Continente · Continente",
@@ -4338,7 +4356,7 @@
      "packs": [
       {
        "amount": 0.15,
-       "price": 1.59,
+       "price": 1.49,
        "oldPrice": null,
        "product": "Queijo Cheddar Fatiado Continente · Continente",
        "loose": false
@@ -4409,9 +4427,9 @@
      "packs": []
     },
     "Gouda": {
-     "unitPrice": 7.45,
+     "unitPrice": 6.95,
      "unit": "kg",
-     "price": 1.49,
+     "price": 1.39,
      "oldPrice": null,
      "pack": "emb. 200 gr",
      "product": "Queijo Gouda Fatiado Continente · Continente",
@@ -4426,7 +4444,7 @@
       },
       {
        "amount": 0.2,
-       "price": 1.49,
+       "price": 1.39,
        "oldPrice": null,
        "product": "Queijo Gouda Fatiado Continente · Continente",
        "loose": false
@@ -4672,9 +4690,9 @@
      ]
     },
     "Sliced cheese": {
-     "unitPrice": 7.45,
+     "unitPrice": 6.95,
      "unit": "kg",
-     "price": 1.49,
+     "price": 1.39,
      "oldPrice": null,
      "pack": "emb. 200 gr",
      "product": "Queijo Gouda Fatiado Continente · Continente",
@@ -4696,7 +4714,7 @@
       },
       {
        "amount": 0.2,
-       "price": 1.49,
+       "price": 1.39,
        "oldPrice": null,
        "product": "Queijo Gouda Fatiado Continente · Continente",
        "loose": false
@@ -5933,9 +5951,9 @@
      ]
     },
     "Wholemeal bread": {
-     "unitPrice": 2.76,
+     "unitPrice": 2.08,
      "unit": "kg",
-     "price": 1.31,
+     "price": 0.99,
      "oldPrice": null,
      "pack": "emb. 475 gr",
      "product": "Pão de Forma Integral com Côdea Continente · Continente",
@@ -5957,7 +5975,7 @@
       },
       {
        "amount": 0.475,
-       "price": 1.31,
+       "price": 0.99,
        "oldPrice": null,
        "product": "Pão de Forma Integral com Côdea Continente · Continente",
        "loose": false
@@ -9346,13 +9364,13 @@
      ]
     },
     "Olive oil": {
-     "unitPrice": 4.12,
+     "unitPrice": 4,
      "unit": "l",
-     "price": 3.09,
+     "price": 11.99,
      "oldPrice": null,
-     "pack": "emb. 75 cl",
+     "pack": "emb. 3 lt",
      "product": "Azeite Continente · Continente",
-     "url": "https://www.continente.pt/produto/azeite-continente-7082533.html",
+     "url": "https://www.continente.pt/produto/azeite-continente-7431299.html",
      "packs": [
       {
        "amount": 0.75,
@@ -9370,14 +9388,14 @@
       },
       {
        "amount": 1,
-       "price": 4.35,
+       "price": 4.09,
        "oldPrice": null,
        "product": "Azeite Poupança Continente · Continente",
        "loose": false
       },
       {
        "amount": 3,
-       "price": 12.99,
+       "price": 11.99,
        "oldPrice": null,
        "product": "Azeite Continente · Continente",
        "loose": false
@@ -9619,7 +9637,7 @@
       },
       {
        "amount": 0.75,
-       "price": 5.99,
+       "price": 2.99,
        "oldPrice": null,
        "product": "Spray Cozinha Desinfetante Desengordurante Sanytol · Sanytol",
        "loose": false
@@ -9896,7 +9914,7 @@
       },
       {
        "amount": 0.5,
-       "price": 2.42,
+       "price": 1.59,
        "oldPrice": null,
        "product": "Farinha Amido de Milho Espiga · Espiga",
        "loose": false
@@ -10489,6 +10507,45 @@
       }
      ]
     },
+    "Milk chocolate": {
+     "unitPrice": 62.44,
+     "unit": "kg",
+     "price": 9.99,
+     "oldPrice": null,
+     "pack": "emb. 160 gr",
+     "product": "Chocolates de Leite Sortido Arcádia · Arcádia",
+     "url": "https://www.continente.pt/produto/chocolates-de-leite-sortido-arcadia-8105779.html",
+     "packs": [
+      {
+       "amount": 0.035,
+       "price": 1.99,
+       "oldPrice": null,
+       "product": "Chocolate de Leite e Avelã Stick Lindt · Lindt",
+       "loose": false
+      },
+      {
+       "amount": 0.038,
+       "price": 1.99,
+       "oldPrice": null,
+       "product": "Chocolate de Leite Lindor Stick Lindt · Lindt",
+       "loose": false
+      },
+      {
+       "amount": 0.076,
+       "price": 3.49,
+       "oldPrice": null,
+       "product": "Chocolate de Leite Casita Mix Kinder · Kinder",
+       "loose": false
+      },
+      {
+       "amount": 0.16,
+       "price": 9.99,
+       "oldPrice": null,
+       "product": "Chocolates de Leite Sortido Arcádia · Arcádia",
+       "loose": false
+      }
+     ]
+    },
     "White chocolate": {
      "unitPrice": 34.04,
      "unit": "kg",
@@ -10922,13 +10979,6 @@
        "price": 1.98,
        "oldPrice": null,
        "product": "Cavala em Tomate Picante Manná · Manná",
-       "loose": false
-      },
-      {
-       "amount": 0.12,
-       "price": 4.15,
-       "oldPrice": null,
-       "product": "Filetes de Cavala em Azeite Biológico Manná · Manná",
        "loose": false
       },
       {
@@ -20875,6 +20925,24 @@
       }
      ]
     },
+    "Milk chocolate": {
+     "unitPrice": 43.26,
+     "unit": "kg",
+     "price": 1.99,
+     "oldPrice": null,
+     "pack": "0.046 Kg",
+     "product": "Chocolate de Leite Stick · Lindt",
+     "url": "https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/chocolates-e-guloseimas/snacks-de-chocolate/chocolate-de-leite-stick-lindt-959547.html",
+     "packs": [
+      {
+       "amount": 0.046,
+       "price": 1.99,
+       "oldPrice": null,
+       "product": "Chocolate de Leite Stick · Lindt",
+       "loose": true
+      }
+     ]
+    },
     "Chocolate chips": {
      "unitPrice": 18.9,
      "unit": "kg",
@@ -22777,7 +22845,7 @@
      "packs": [
       {
        "amount": 0.035,
-       "price": 4.58,
+       "price": 5.25,
        "oldPrice": null,
        "product": "MALAGUETA ESSENTIA 35G · ESSENTIA",
        "loose": false
@@ -22917,9 +22985,9 @@
      ]
     },
     "Green beans": {
-     "unitPrice": 7.53,
+     "unitPrice": 4.87,
      "unit": "kg",
-     "price": 3.99,
+     "price": 2.58,
      "oldPrice": null,
      "pack": null,
      "product": "FEIJÃO-VERDE BONDUELLE BIO 530G · BONDUELLE",
@@ -22927,7 +22995,7 @@
      "packs": [
       {
        "amount": 0.53,
-       "price": 3.99,
+       "price": 2.58,
        "oldPrice": null,
        "product": "FEIJÃO-VERDE BONDUELLE BIO 530G · BONDUELLE",
        "loose": false
@@ -22945,7 +23013,7 @@
      "packs": [
       {
        "amount": 0.3,
-       "price": 3.99,
+       "price": 2.58,
        "oldPrice": null,
        "product": "ERVILHAS BONDUELLE BIO 2X150G · BONDUELLE",
        "loose": false
@@ -23435,9 +23503,9 @@
      ]
     },
     "Whole milk": {
-     "unitPrice": 1.08,
+     "unitPrice": 1.19,
      "unit": "l",
-     "price": 1.08,
+     "price": 1.19,
      "oldPrice": null,
      "pack": null,
      "product": "LEITE VIGOR PASTEURIZADO ESPECIAL GORDO 1L · VIGOR",
@@ -23452,7 +23520,7 @@
       },
       {
        "amount": 1,
-       "price": 1.08,
+       "price": 1.19,
        "oldPrice": null,
        "product": "LEITE VIGOR PASTEURIZADO ESPECIAL GORDO 1L · VIGOR",
        "loose": false
@@ -23580,7 +23648,7 @@
      "packs": [
       {
        "amount": 0.125,
-       "price": 1.39,
+       "price": 1.59,
        "oldPrice": null,
        "product": "MANTEIGA MIMOSA COM SAL 125G · MIMOSA",
        "loose": false
@@ -23601,7 +23669,7 @@
       },
       {
        "amount": 0.25,
-       "price": 2.09,
+       "price": 2.44,
        "oldPrice": null,
        "product": "MANTEIGA MIMOSA COM SAL 250G · MIMOSA",
        "loose": false
@@ -23665,7 +23733,7 @@
       },
       {
        "amount": 0.2,
-       "price": 0.85,
+       "price": 0.79,
        "oldPrice": null,
        "product": "NATA UHT AUCHAN PARA CULINÁRIA SEM LACTOSE 200ML · AUCHAN",
        "loose": false
@@ -23874,31 +23942,6 @@
       }
      ]
     },
-    "Cream cheese": {
-     "unitPrice": 9.27,
-     "unit": "kg",
-     "price": 1.39,
-     "oldPrice": null,
-     "pack": null,
-     "product": "QUEIJO SANTIAGO BARRAR LIGHT 150G · SANTIAGO",
-     "url": "https://www.auchan.pt/pt/alimentacao/produtos-lacteos/queijaria/queijo-frescomagrorequeijaomozzarella/queijo-santiago-barrar-light-150g/3199949.html",
-     "packs": [
-      {
-       "amount": 0.1,
-       "price": 1.84,
-       "oldPrice": null,
-       "product": "QUEIJO FUNDIDO QUERU PARA BARRAR LIGHT 100G · ERU",
-       "loose": false
-      },
-      {
-       "amount": 0.15,
-       "price": 1.39,
-       "oldPrice": null,
-       "product": "QUEIJO SANTIAGO BARRAR LIGHT 150G · SANTIAGO",
-       "loose": false
-      }
-     ]
-    },
     "Cottage cheese": {
      "unitPrice": 6.45,
      "unit": "kg",
@@ -23935,7 +23978,7 @@
       },
       {
        "amount": 0.32,
-       "price": 2.16,
+       "price": 1.79,
        "oldPrice": null,
        "product": "QUEIJO FRESCO AUCHAN MAGRO 4X80G · AUCHAN",
        "loose": false
@@ -24478,7 +24521,7 @@
      "packs": [
       {
        "amount": 0.25,
-       "price": 1.84,
+       "price": 2.49,
        "oldPrice": null,
        "product": "MASSA LASANHA BARILLA 250G · BARILLA",
        "loose": false
@@ -24602,7 +24645,7 @@
       },
       {
        "amount": 0.25,
-       "price": 3.89,
+       "price": 3.09,
        "oldPrice": null,
        "product": "NOODLES SIMPLES BLUE DRAGON NOODLES DE OVO 250G · BLUE DRAGON",
        "loose": false
@@ -24642,9 +24685,9 @@
      ]
     },
     "Soba noodles": {
-     "unitPrice": 13.42,
+     "unitPrice": 16.58,
      "unit": "kg",
-     "price": 1.49,
+     "price": 1.84,
      "oldPrice": null,
      "pack": null,
      "product": "SOBA NISSIN NOODLES CHILI 111G · NISSIN",
@@ -24652,28 +24695,28 @@
      "packs": [
       {
        "amount": 0.09,
-       "price": 1.99,
+       "price": 2.55,
        "oldPrice": null,
        "product": "SOBA NISSIN CUP CLÁSSICO 90G · NISSIN",
        "loose": false
       },
       {
        "amount": 0.09,
-       "price": 1.99,
+       "price": 2.55,
        "oldPrice": null,
        "product": "SOBA NISSIN CUP TERIYAKI 90G · NISSIN",
        "loose": false
       },
       {
        "amount": 0.092,
-       "price": 1.99,
+       "price": 2.55,
        "oldPrice": null,
        "product": "SOBA CUP NISSIN CHILLI 92G · NISSIN",
        "loose": false
       },
       {
        "amount": 0.111,
-       "price": 1.49,
+       "price": 1.84,
        "oldPrice": null,
        "product": "SOBA NISSIN NOODLES CHILI 111G · NISSIN",
        "loose": false
@@ -24681,13 +24724,13 @@
      ]
     },
     "Gnocchi": {
-     "unitPrice": 3.28,
+     "unitPrice": 3.5,
      "unit": "kg",
-     "price": 1.64,
+     "price": 1.75,
      "oldPrice": null,
      "pack": null,
-     "product": "GNOCCHI BARILLA GNOCCHI 500GR · BARILLA",
-     "url": "https://www.auchan.pt/pt/alimentacao/mercearia/arroz-e-massa/massas-especialidades/gnocchi-barilla-gnocchi-500gr/3830232.html",
+     "product": "GNOCCHI DELVERDE BATATA 500 G · DELVERDE",
+     "url": "https://www.auchan.pt/pt/alimentacao/mercearia/arroz-e-massa/massa-pre-preparada/gnocchi-delverde-batata-500-g/4000111.html",
      "packs": [
       {
        "amount": 0.5,
@@ -24698,7 +24741,7 @@
       },
       {
        "amount": 0.5,
-       "price": 1.64,
+       "price": 2.39,
        "oldPrice": null,
        "product": "GNOCCHI BARILLA GNOCCHI 500GR · BARILLA",
        "loose": false
@@ -25053,7 +25096,7 @@
      "packs": [
       {
        "amount": 0.2,
-       "price": 1.11,
+       "price": 1.49,
        "oldPrice": null,
        "product": "TAPIOCA GRANULADA FERBAR 200G · FERBAR",
        "loose": false
@@ -25184,7 +25227,7 @@
       },
       {
        "amount": 0.5,
-       "price": 1.89,
+       "price": 2.39,
        "oldPrice": null,
        "product": "PÃO BIMBO INTEGRAL 500G · BIMBO",
        "loose": false
@@ -25735,14 +25778,14 @@
       },
       {
        "amount": 0.215,
-       "price": 2.74,
+       "price": 3.69,
        "oldPrice": null,
        "product": "HÚMUS MÉZETE C/ ERVAS 215G · MÉZETE",
        "loose": false
       },
       {
        "amount": 0.215,
-       "price": 2.74,
+       "price": 3.69,
        "oldPrice": null,
        "product": "HÚMUS MÉZETE CLÁSSICO 215G · MÉZETE",
        "loose": false
@@ -26896,7 +26939,7 @@
      "packs": [
       {
        "amount": 0.12,
-       "price": 1.89,
+       "price": 1.2,
        "oldPrice": null,
        "product": "MOLHO SAVORA INGLÊS 120ML · SAVORA",
        "loose": false
@@ -27248,13 +27291,13 @@
      ]
     },
     "Wholegrain mustard": {
-     "unitPrice": 9.9,
+     "unitPrice": 12.05,
      "unit": "kg",
-     "price": 0.99,
+     "price": 2.29,
      "oldPrice": null,
      "pack": null,
-     "product": "MOSTARDA LEKHA PRETA GRÃO 100G · LEKHA",
-     "url": "https://www.auchan.pt/pt/alimentacao/sabores-do-mundo/cozinha-indiana/mostarda-lekha-preta-grao-100g/2114295.html",
+     "product": "MOSTARDA SAVORA EM GRÃO 190G · SAVORA",
+     "url": "https://www.auchan.pt/pt/alimentacao/mercearia/maionese-ketchup-mostarda-e-especialidades/maionese-ketchup-e-mostarda/mostarda-savora-em-grao-190g/476106.html",
      "packs": [
       {
        "amount": 0.048,
@@ -27264,15 +27307,8 @@
        "loose": false
       },
       {
-       "amount": 0.1,
-       "price": 0.99,
-       "oldPrice": null,
-       "product": "MOSTARDA LEKHA PRETA GRÃO 100G · LEKHA",
-       "loose": false
-      },
-      {
        "amount": 0.19,
-       "price": 2.69,
+       "price": 2.29,
        "oldPrice": null,
        "product": "MOSTARDA SAVORA EM GRÃO 190G · SAVORA",
        "loose": false
@@ -27329,7 +27365,7 @@
      "packs": [
       {
        "amount": 0.25,
-       "price": 1.69,
+       "price": 1.29,
        "oldPrice": null,
        "product": "VINAGRE GALLO DE VINHO TINTO 250ML · GALLO",
        "loose": false
@@ -27691,7 +27727,7 @@
       },
       {
        "amount": 1,
-       "price": 8.74,
+       "price": 5.69,
        "oldPrice": null,
        "product": "MANTEIGA CALVÉ AMENDOIM 1KG · CALVÉ",
        "loose": false
@@ -28790,7 +28826,7 @@
       },
       {
        "amount": 0.5,
-       "price": 1.99,
+       "price": 2.69,
        "oldPrice": null,
        "product": "FARINHA FERBAR MANDIOCA 500G · FERBAR",
        "loose": false
@@ -28837,9 +28873,9 @@
      ]
     },
     "Brown sugar": {
-     "unitPrice": 1.59,
+     "unitPrice": 1.35,
      "unit": "kg",
-     "price": 1.59,
+     "price": 1.35,
      "oldPrice": null,
      "pack": null,
      "product": "AÇÚCAR SIDUL AMARELO 1KG · SIDUL",
@@ -28861,7 +28897,7 @@
       },
       {
        "amount": 1,
-       "price": 1.59,
+       "price": 1.35,
        "oldPrice": null,
        "product": "AÇÚCAR SIDUL AMARELO 1KG · SIDUL",
        "loose": false
@@ -28869,9 +28905,9 @@
      ]
     },
     "Icing sugar": {
-     "unitPrice": 3.34,
+     "unitPrice": 2.84,
      "unit": "kg",
-     "price": 1.67,
+     "price": 1.42,
      "oldPrice": null,
      "pack": null,
      "product": "AÇÚCAR SIDUL PÓ 500G · SIDUL",
@@ -28900,7 +28936,7 @@
       },
       {
        "amount": 0.5,
-       "price": 1.67,
+       "price": 1.42,
        "oldPrice": null,
        "product": "AÇÚCAR SIDUL PÓ 500G · SIDUL",
        "loose": false
@@ -28936,7 +28972,7 @@
      "packs": [
       {
        "amount": 0.02,
-       "price": 0.46,
+       "price": 0.51,
        "oldPrice": null,
        "product": "AÇÚCAR CIMARROM BAUNILHADO 20G · CIMARROM",
        "loose": false
@@ -29032,7 +29068,7 @@
       },
       {
        "amount": 0.028,
-       "price": 2.49,
+       "price": 1.74,
        "oldPrice": null,
        "product": "FERMENTO ROYAL PADEIRO 27.5G · ROYAL",
        "loose": false
@@ -29152,45 +29188,6 @@
        "price": 3.59,
        "oldPrice": null,
        "product": "CHOCOLATE AUCHAN NEGRO BIO CULINÁRIA 52% CULTIVAMOS O BOM 200G · AUCHAN BIO",
-       "loose": false
-      }
-     ]
-    },
-    "Milk chocolate": {
-     "unitPrice": 14.94,
-     "unit": "kg",
-     "price": 2.69,
-     "oldPrice": null,
-     "pack": null,
-     "product": "CHOCOLATE LEITE AUCHAN COM AVELÃS INTEIRAS 180G · AUCHAN",
-     "url": "https://www.auchan.pt/pt/alimentacao/mercearia/chocolates-e-achocolatados/tablete-de-chocolate/chocolate-leite-auchan-com-avelas-inteiras-180g/3114886.html",
-     "packs": [
-      {
-       "amount": 0.1,
-       "price": 1.99,
-       "oldPrice": null,
-       "product": "CHOCOLATE AUCHAN DE LEITE BIO 100G · AUCHAN BIO",
-       "loose": false
-      },
-      {
-       "amount": 0.1,
-       "price": 2.59,
-       "oldPrice": null,
-       "product": "CHOCOLATE DE LEITE AUCHAN CARAMELO E SAL 100G · AUCHAN",
-       "loose": false
-      },
-      {
-       "amount": 0.18,
-       "price": 2.89,
-       "oldPrice": null,
-       "product": "CHOCOLATE DE LEITE AUCHAN PIPOCAS E SAL 180 G · AUCHAN",
-       "loose": false
-      },
-      {
-       "amount": 0.18,
-       "price": 2.69,
-       "oldPrice": null,
-       "product": "CHOCOLATE LEITE AUCHAN COM AVELÃS INTEIRAS 180G · AUCHAN",
        "loose": false
       }
      ]
@@ -29395,14 +29392,14 @@
      "packs": [
       {
        "amount": 0.054,
-       "price": 0.86,
+       "price": 0.95,
        "oldPrice": null,
        "product": "SARDINHAS EM TOMATE PESCADOR 54GR · PESCADOR",
        "loose": false
       },
       {
        "amount": 0.12,
-       "price": 2.49,
+       "price": 1.74,
        "oldPrice": null,
        "product": "SARDINHA TOMATE E AZ GALLO 120 GR · GALLO",
        "loose": false
@@ -29812,7 +29809,7 @@
       },
       {
        "amount": 0.125,
-       "price": 1.69,
+       "price": 1.99,
        "oldPrice": null,
        "product": "CHOCOLATE PANTAGRUEL EM PÓ 125G · PANTAGRUEL",
        "loose": false
@@ -29822,6 +29819,31 @@
        "price": 5.59,
        "oldPrice": null,
        "product": "CHOCOLATE AUCHAN EM PÓ BIO 500G · AUCHAN BIO",
+       "loose": false
+      }
+     ]
+    },
+    "Oat milk": {
+     "unitPrice": 1.89,
+     "unit": "l",
+     "price": 1.89,
+     "oldPrice": null,
+     "pack": null,
+     "product": "BEBIDA VEGETAL PLENO AVEIA 1L · PLENO",
+     "url": "https://www.auchan.pt/pt/alimentacao/produtos-lacteos/bebidas-vegetais/aveia/bebida-vegetal-pleno-aveia-1l/3617490.html",
+     "packs": [
+      {
+       "amount": 1,
+       "price": 1.89,
+       "oldPrice": null,
+       "product": "BEBIDA VEGETAL PLENO AVEIA 1L · PLENO",
+       "loose": false
+      },
+      {
+       "amount": 1,
+       "price": 2.55,
+       "oldPrice": null,
+       "product": "BEBIDA VEGETAL PROVIDA AVEIA BIO SEM GLÚTEN 1L · PROVIDA",
        "loose": false
       }
      ]
