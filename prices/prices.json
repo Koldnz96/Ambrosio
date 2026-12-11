@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T19:08:07.972Z",
+ "updatedAt": "2026-12-11T20:29:06.228Z",
  "note": "Online prices, a reference only.",
  "shops": {
   "continente": {
@@ -45,9 +45,9 @@
      ]
     },
     "Onion": {
-     "unitPrice": 2.65,
+     "unitPrice": 2.52,
      "unit": "kg",
-     "price": 1.99,
+     "price": 1.89,
      "oldPrice": null,
      "pack": "emb. 750 gr",
      "product": "Cebola Biológica Continente Bio · Continente Bio",
@@ -69,7 +69,7 @@
       },
       {
        "amount": 0.75,
-       "price": 1.99,
+       "price": 1.89,
        "oldPrice": null,
        "product": "Cebola Biológica Continente Bio · Continente Bio",
        "loose": false
@@ -350,7 +350,7 @@
      "packs": []
     },
     "Turnip": {
-     "unitPrice": 0.53,
+     "unitPrice": 0.7,
      "unit": "un",
      "price": 2.19,
      "oldPrice": null,
@@ -495,7 +495,7 @@
      "packs": []
     },
     "Green pepper": {
-     "unitPrice": 0.72,
+     "unitPrice": 0.87,
      "unit": "un",
      "price": 2.89,
      "oldPrice": null,
@@ -604,11 +604,11 @@
      "packs": []
     },
     "Galician kale": {
-     "unitPrice": 3.36,
+     "unitPrice": 2.06,
      "unit": "kg",
      "price": 2.59,
      "oldPrice": null,
-     "pack": "emb. 770 g",
+     "pack": "emb. 1,26 kg",
      "product": "Couve Portuguesa Biológica Continente Bio · Continente Bio",
      "url": "https://www.continente.pt/produto/couve-portuguesa-biologica-continente-bio-2087617.html",
      "packs": [
@@ -620,7 +620,7 @@
        "loose": false
       },
       {
-       "amount": 0.77,
+       "amount": 1.26,
        "price": 2.59,
        "oldPrice": null,
        "product": "Couve Portuguesa Biológica Continente Bio · Continente Bio",
@@ -959,7 +959,7 @@
      "packs": [
       {
        "amount": 0.6,
-       "price": 2.99,
+       "price": 2.59,
        "oldPrice": null,
        "product": "Abóbora Cubos Continente · Continente",
        "loose": false
@@ -974,13 +974,13 @@
      ]
     },
     "Butternut squash": {
-     "unitPrice": 1.7,
+     "unitPrice": 1.93,
      "unit": "un",
-     "price": 2.39,
+     "price": 1.99,
      "oldPrice": null,
      "pack": null,
-     "product": "Abóbora Butternut Biológica Continente Bio · Continente Bio",
-     "url": "https://www.continente.pt/produto/abobora-butternut-biologica-continente-bio-5593661.html",
+     "product": "Abóbora Butternut Sem Resíduos de Pesticidas Continente · Continente",
+     "url": "https://www.continente.pt/produto/abobora-butternut-sem-residuos-de-pesticidas-continente-7809223.html",
      "packs": []
     },
     "Shiitake mushroom": {
@@ -1296,7 +1296,7 @@
      ]
     },
     "Grapefruit": {
-     "unitPrice": 0.5,
+     "unitPrice": 0.58,
      "unit": "un",
      "price": 1.99,
      "oldPrice": null,
@@ -1316,7 +1316,7 @@
      "packs": [
       {
        "amount": 0.2,
-       "price": 3.29,
+       "price": 3.99,
        "oldPrice": null,
        "product": "Mirtilo Continente · Continente",
        "loose": false
@@ -1362,14 +1362,14 @@
       },
       {
        "amount": 0.125,
-       "price": 2.79,
+       "price": 2.99,
        "oldPrice": null,
        "product": "Framboesa Driscoll's · Driscoll's",
        "loose": false
       },
       {
        "amount": 0.2,
-       "price": 3.49,
+       "price": 3.99,
        "oldPrice": null,
        "product": "Framboesa Continente · Continente",
        "loose": false
@@ -1384,9 +1384,9 @@
      ]
     },
     "Blackberry": {
-     "unitPrice": 17.45,
+     "unitPrice": 19.95,
      "unit": "kg",
-     "price": 3.49,
+     "price": 3.99,
      "oldPrice": null,
      "pack": "emb. 200 gr",
      "product": "Amora Continente · Continente",
@@ -1394,7 +1394,7 @@
      "packs": [
       {
        "amount": 0.08,
-       "price": 1.99,
+       "price": 2.49,
        "oldPrice": null,
        "product": "Amora Beirabaga · Beirabaga",
        "loose": false
@@ -1408,7 +1408,7 @@
       },
       {
        "amount": 0.2,
-       "price": 3.49,
+       "price": 3.99,
        "oldPrice": null,
        "product": "Amora Continente · Continente",
        "loose": false
@@ -1498,22 +1498,14 @@
      ]
     },
     "Nectarine": {
-     "unitPrice": 49.5,
-     "unit": "kg",
-     "price": 0.99,
+     "unitPrice": 0.95,
+     "unit": "un",
+     "price": 4.99,
      "oldPrice": null,
-     "pack": "emb. 20 gr",
-     "product": "Nectarina Desidratada Continente · Continente",
-     "url": "https://www.continente.pt/produto/nectarina-desidratada-continente-8020202.html",
-     "packs": [
-      {
-       "amount": 0.02,
-       "price": 0.99,
-       "oldPrice": null,
-       "product": "Nectarina Desidratada Continente · Continente",
-       "loose": false
-      }
-     ]
+     "pack": null,
+     "product": "Nectarina Continente · Continente",
+     "url": "https://www.continente.pt/produto/nectarina-continente-7414366.html",
+     "packs": []
     },
     "Apricot": {
      "unitPrice": 14.96,
@@ -1596,9 +1588,9 @@
      "packs": []
     },
     "Melon": {
-     "unitPrice": 5.8,
+     "unitPrice": 6.07,
      "unit": "un",
-     "price": 2.19,
+     "price": 2.29,
      "oldPrice": null,
      "pack": null,
      "product": "Melão Amarelo Continente · Continente",
@@ -1616,9 +1608,9 @@
      "packs": []
     },
     "Avocado": {
-     "unitPrice": 5.38,
+     "unitPrice": 3.98,
      "unit": "kg",
-     "price": 2.69,
+     "price": 1.99,
      "oldPrice": null,
      "pack": "emb. 500 gr",
      "product": "Abacate Hass Continente · Continente",
@@ -1640,7 +1632,7 @@
       },
       {
        "amount": 0.5,
-       "price": 2.69,
+       "price": 1.99,
        "oldPrice": null,
        "product": "Abacate Hass Continente · Continente",
        "loose": false
@@ -1648,9 +1640,9 @@
      ]
     },
     "Quince": {
-     "unitPrice": 0.72,
+     "unitPrice": 0.87,
      "unit": "un",
-     "price": 2.49,
+     "price": 2.99,
      "oldPrice": null,
      "pack": null,
      "product": "Marmelo Continente · Continente",
@@ -1980,14 +1972,14 @@
      "price": 26.99,
      "oldPrice": null,
      "pack": "emb. 270 g (aprox.)",
-     "product": "Bife de Alcatra de Borrego Nipa · Nipa",
-     "url": "https://www.continente.pt/produto/bife-de-alcatra-de-borrego-nipa-8200006.html",
+     "product": "Bife de Alcatra de Borrego",
+     "url": "https://www.continente.pt/produto/bife-de-alcatra-de-borrego-8200006.html",
      "packs": [
       {
        "amount": 0.27,
        "price": 26.99,
        "oldPrice": null,
-       "product": "Bife de Alcatra de Borrego Nipa · Nipa",
+       "product": "Bife de Alcatra de Borrego",
        "loose": false
       }
      ]
@@ -2094,38 +2086,6 @@
        "price": 2.99,
        "oldPrice": null,
        "product": "Dobrada com Feijão Branco Nobre · Nobre",
-       "loose": false
-      }
-     ]
-    },
-    "Pork loin": {
-     "unitPrice": 2.8,
-     "unit": "kg",
-     "price": 5.29,
-     "oldPrice": null,
-     "pack": "emb. 1,89 kg (aprox.)",
-     "product": "Lombo de Porco sem Osso para Assar Continente · Continente",
-     "url": "https://www.continente.pt/produto/lombo-de-porco-sem-osso-para-assar-continente-2525325.html",
-     "packs": [
-      {
-       "amount": 1.1,
-       "price": 9.49,
-       "oldPrice": null,
-       "product": "Lombo de Porco Selecta · Selecta",
-       "loose": false
-      },
-      {
-       "amount": 1.2,
-       "price": 6.49,
-       "oldPrice": null,
-       "product": "Lombo de Porco Duroc para Assar Continente Seleção · Continente Seleção",
-       "loose": false
-      },
-      {
-       "amount": 1.89,
-       "price": 5.29,
-       "oldPrice": null,
-       "product": "Lombo de Porco sem Osso para Assar Continente · Continente",
        "loose": false
       }
      ]
@@ -3230,9 +3190,9 @@
      ]
     },
     "Surimi": {
-     "unitPrice": 5.16,
+     "unitPrice": 3.96,
      "unit": "kg",
-     "price": 1.29,
+     "price": 0.99,
      "oldPrice": null,
      "pack": "emb. 250 gr",
      "product": "Delícias do Mar Ultracongeladas Continente · Continente",
@@ -3240,7 +3200,7 @@
      "packs": [
       {
        "amount": 0.25,
-       "price": 1.29,
+       "price": 0.99,
        "oldPrice": null,
        "product": "Delícias do Mar Ultracongeladas Continente · Continente",
        "loose": false
@@ -4938,7 +4898,7 @@
      "packs": [
       {
        "amount": 1,
-       "price": 0.99,
+       "price": 1.05,
        "oldPrice": null,
        "product": "Arroz Carolino Continente · Continente",
        "loose": false
@@ -5289,7 +5249,7 @@
       },
       {
        "amount": 0.5,
-       "price": 2.66,
+       "price": 1.98,
        "oldPrice": null,
        "product": "Massa Lasanha com Ovo Milaneza · Milaneza",
        "loose": false
@@ -6226,10 +6186,10 @@
        "loose": false
       },
       {
-       "amount": 0.28,
-       "price": 3.29,
+       "amount": 0.23,
+       "price": 2.09,
        "oldPrice": null,
-       "product": "Massa Folhada sem Glúten Pasta do Dia · Pasta do Dia",
+       "product": "Massa Folhada Pasta do Dia · Pasta do Dia",
        "loose": false
       },
       {
@@ -6255,6 +6215,13 @@
        "price": 0.99,
        "oldPrice": null,
        "product": "Massa Quebrada Continente · Continente",
+       "loose": false
+      },
+      {
+       "amount": 0.23,
+       "price": 2.09,
+       "oldPrice": null,
+       "product": "Massa Quebrada Pasta do Dia · Pasta do Dia",
        "loose": false
       },
       {
@@ -6293,6 +6260,13 @@
      "product": "Massa Fresca para Pizza Continente · Continente",
      "url": "https://www.continente.pt/produto/massa-fresca-para-pizza-continente-4297267.html",
      "packs": [
+      {
+       "amount": 0.23,
+       "price": 2.39,
+       "oldPrice": null,
+       "product": "Massa Fresca para Pizza Pasta do Dia · Pasta do Dia",
+       "loose": false
+      },
       {
        "amount": 0.28,
        "price": 0.99,
@@ -9708,7 +9682,7 @@
       },
       {
        "amount": 1,
-       "price": 1.59,
+       "price": 0.99,
        "oldPrice": null,
        "product": "Farinha de Trigo para Bolos com Fermento Nacional · Nacional",
        "loose": false
@@ -9914,7 +9888,7 @@
       },
       {
        "amount": 0.5,
-       "price": 1.59,
+       "price": 2.42,
        "oldPrice": null,
        "product": "Farinha Amido de Milho Espiga · Espiga",
        "loose": false
@@ -10920,9 +10894,9 @@
      ]
     },
     "Canned sardines": {
-     "unitPrice": 9.92,
+     "unitPrice": 11.58,
      "unit": "kg",
-     "price": 1.19,
+     "price": 1.39,
      "oldPrice": null,
      "pack": "emb. 120 gr (peso escorrido 85 gr)",
      "product": "Sardinha em Tomate Continente · Continente",
@@ -10930,28 +10904,28 @@
      "packs": [
       {
        "amount": 0.12,
-       "price": 1.29,
+       "price": 1.49,
        "oldPrice": null,
        "product": "Sardinha em Azeite Continente · Continente",
        "loose": false
       },
       {
        "amount": 0.12,
-       "price": 1.19,
+       "price": 1.39,
        "oldPrice": null,
        "product": "Sardinha em Tomate Continente · Continente",
        "loose": false
       },
       {
        "amount": 0.12,
-       "price": 1.19,
+       "price": 1.39,
        "oldPrice": null,
        "product": "Sardinha em Óleo Vegetal Continente · Continente",
        "loose": false
       },
       {
        "amount": 0.12,
-       "price": 1.19,
+       "price": 1.39,
        "oldPrice": null,
        "product": "Sardinha em Tomate Picante Continente · Continente",
        "loose": false
@@ -12566,8 +12540,8 @@
      "price": 15.09,
      "oldPrice": null,
      "pack": null,
-     "product": "Vinho da Madeira Vintners 5 anos Meio Doce · Madeira Vintners",
-     "url": "https://www.continente.pt/produto/vinho-da-madeira-vintners-5-anos-meio-doce-8034956.html",
+     "product": "Vinho da Madeira Vintners 5 anos Doce · Madeira Vintners",
+     "url": "https://www.continente.pt/produto/vinho-da-madeira-vintners-5-anos-doce-8034961.html",
      "packs": []
     },
     "Sparkling wine": {
@@ -14264,8 +14238,8 @@
      "packs": [
       {
        "amount": 0.5,
-       "price": 6.49,
-       "oldPrice": null,
+       "price": 5.99,
+       "oldPrice": 6.49,
        "product": "Peito de Frango a granel · Nosso Talho",
        "loose": true
       },
@@ -15290,10 +15264,10 @@
      ]
     },
     "Octopus": {
-     "unitPrice": 12.49,
+     "unitPrice": 10.83,
      "unit": "kg",
-     "price": 14.99,
-     "oldPrice": null,
+     "price": 12.99,
+     "oldPrice": 14.99,
      "pack": "1.2 Kg",
      "product": "Polvo Fresco · Nossa Peixaria",
      "url": "https://www.pingodoce.pt/home/produtos/peixaria/polvo-lula-pota-e-choco/fresco/polvo-fresco-nossa-peixaria-570063.html",
@@ -15314,8 +15288,8 @@
       },
       {
        "amount": 1.2,
-       "price": 14.99,
-       "oldPrice": null,
+       "price": 12.99,
+       "oldPrice": 14.99,
        "product": "Polvo Fresco · Nossa Peixaria",
        "loose": true
       }
@@ -15393,10 +15367,10 @@
      ]
     },
     "Mussels": {
-     "unitPrice": 2.69,
+     "unitPrice": 1.99,
      "unit": "kg",
-     "price": 2.69,
-     "oldPrice": null,
+     "price": 1.99,
+     "oldPrice": 2.69,
      "pack": "1 Kg",
      "product": "Mexilhão Fresco · Nossa Peixaria",
      "url": "https://www.pingodoce.pt/home/produtos/peixaria/marisco/marisco-vivo-e-cozido/mexilhao-fresco-nossa-peixaria-53291.html",
@@ -15410,8 +15384,8 @@
       },
       {
        "amount": 1,
-       "price": 2.69,
-       "oldPrice": null,
+       "price": 1.99,
+       "oldPrice": 2.69,
        "product": "Mexilhão Fresco · Nossa Peixaria",
        "loose": true
       }
@@ -15497,10 +15471,10 @@
      ]
     },
     "Prawns": {
-     "unitPrice": 14.99,
+     "unitPrice": 11.99,
      "unit": "kg",
-     "price": 14.99,
-     "oldPrice": null,
+     "price": 11.99,
+     "oldPrice": 14.99,
      "pack": "1 Kg",
      "product": "Camarão Cozido 20/30 Fresco Embalado · Pingo Doce",
      "url": "https://www.pingodoce.pt/home/produtos/peixaria/marisco/marisco-vivo-e-cozido/camarao-cozido-20%2F30-fresco-embalado-pingo-doce-868404.html",
@@ -15514,22 +15488,22 @@
       },
       {
        "amount": 0.4,
-       "price": 12.99,
-       "oldPrice": null,
+       "price": 9.99,
+       "oldPrice": 12.99,
        "product": "Camarão Cozido Fresco 30/50 · Pingo Doce",
        "loose": true
       },
       {
        "amount": 0.5,
-       "price": 14.99,
-       "oldPrice": null,
+       "price": 11.99,
+       "oldPrice": 14.99,
        "product": "Camarão Cozido Fresco 20/30 · Pingo Doce",
        "loose": true
       },
       {
        "amount": 1,
-       "price": 14.99,
-       "oldPrice": null,
+       "price": 11.99,
+       "oldPrice": 14.99,
        "product": "Camarão Cozido 20/30 Fresco Embalado · Pingo Doce",
        "loose": true
       }
@@ -16932,18 +16906,18 @@
       },
       {
        "amount": 0.5,
-       "price": 0.99,
-       "oldPrice": null,
+       "price": 0.79,
+       "oldPrice": 0.99,
        "product": "Massa Esparguete Spaghetti · Pingo Doce",
        "loose": true
       }
      ]
     },
     "Penne": {
-     "unitPrice": 2.18,
+     "unitPrice": 1.74,
      "unit": "kg",
-     "price": 1.09,
-     "oldPrice": null,
+     "price": 0.87,
+     "oldPrice": 1.09,
      "pack": "0.5 Kg",
      "product": "Massa Penne · Pingo Doce",
      "url": "https://www.pingodoce.pt/home/produtos/mercearia/arroz-massa-e-leguminosas/massa/massa-penne-pingo-doce-909278.html",
@@ -16957,8 +16931,8 @@
       },
       {
        "amount": 0.5,
-       "price": 1.09,
-       "oldPrice": null,
+       "price": 0.87,
+       "oldPrice": 1.09,
        "product": "Massa Penne · Pingo Doce",
        "loose": true
       },
@@ -16979,25 +16953,25 @@
      ]
     },
     "Fusilli": {
-     "unitPrice": 2.18,
+     "unitPrice": 1.74,
      "unit": "kg",
-     "price": 1.09,
-     "oldPrice": null,
+     "price": 0.87,
+     "oldPrice": 1.09,
      "pack": "0.5 Kg",
      "product": "Massa Fusilli · Pingo Doce",
      "url": "https://www.pingodoce.pt/home/produtos/mercearia/arroz-massa-e-leguminosas/massa/massa-fusilli-pingo-doce-909277.html",
      "packs": [
       {
        "amount": 0.5,
-       "price": 1.09,
-       "oldPrice": null,
+       "price": 0.87,
+       "oldPrice": 1.09,
        "product": "Massa Fusilli · Pingo Doce",
        "loose": true
       },
       {
        "amount": 0.5,
-       "price": 1.09,
-       "oldPrice": null,
+       "price": 0.87,
+       "oldPrice": 1.09,
        "product": "Massa Fusilli Tricolor · Pingo Doce",
        "loose": true
       },
@@ -17057,10 +17031,10 @@
      ]
     },
     "Tagliatelle": {
-     "unitPrice": 2.78,
+     "unitPrice": 2.22,
      "unit": "kg",
-     "price": 1.39,
-     "oldPrice": null,
+     "price": 1.11,
+     "oldPrice": 1.39,
      "pack": "0.5 Kg",
      "product": "Massa Tagliatelle Nido · Pingo Doce",
      "url": "https://www.pingodoce.pt/home/produtos/mercearia/arroz-massa-e-leguminosas/massa/massa-tagliatelle-nido-pingo-doce-910416.html",
@@ -17074,8 +17048,8 @@
       },
       {
        "amount": 0.5,
-       "price": 1.39,
-       "oldPrice": null,
+       "price": 1.11,
+       "oldPrice": 1.39,
        "product": "Massa Tagliatelle Nido · Pingo Doce",
        "loose": true
       },
@@ -17096,10 +17070,10 @@
      ]
     },
     "Lasagne sheets": {
-     "unitPrice": 2.78,
+     "unitPrice": 2.22,
      "unit": "kg",
-     "price": 1.39,
-     "oldPrice": null,
+     "price": 1.11,
+     "oldPrice": 1.39,
      "pack": "0.5 Kg",
      "product": "Massa Lasanha · Pingo Doce",
      "url": "https://www.pingodoce.pt/home/produtos/mercearia/arroz-massa-e-leguminosas/massa/massa-lasanha-pingo-doce-910415.html",
@@ -17113,8 +17087,8 @@
       },
       {
        "amount": 0.5,
-       "price": 1.39,
-       "oldPrice": null,
+       "price": 1.11,
+       "oldPrice": 1.39,
        "product": "Massa Lasanha · Pingo Doce",
        "loose": true
       },
@@ -17178,18 +17152,18 @@
      ]
     },
     "Farfalle": {
-     "unitPrice": 2.18,
+     "unitPrice": 1.74,
      "unit": "kg",
-     "price": 1.09,
-     "oldPrice": null,
+     "price": 0.87,
+     "oldPrice": 1.09,
      "pack": "0.5 Kg",
      "product": "Massa Farfalle · Pingo Doce",
      "url": "https://www.pingodoce.pt/home/produtos/mercearia/arroz-massa-e-leguminosas/massa/massa-farfalle-pingo-doce-909276.html",
      "packs": [
       {
        "amount": 0.5,
-       "price": 1.09,
-       "oldPrice": null,
+       "price": 0.87,
+       "oldPrice": 1.09,
        "product": "Massa Farfalle · Pingo Doce",
        "loose": true
       },
@@ -17235,10 +17209,10 @@
      ]
     },
     "Couscous": {
-     "unitPrice": 1.79,
+     "unitPrice": 1.43,
      "unit": "kg",
-     "price": 1.79,
-     "oldPrice": null,
+     "price": 1.43,
+     "oldPrice": 1.79,
      "pack": "1 Kg",
      "product": "Massa Couscous · Pingo Doce",
      "url": "https://www.pingodoce.pt/home/produtos/mercearia/arroz-massa-e-leguminosas/massa/massa-couscous-pingo-doce-942140.html",
@@ -17259,8 +17233,8 @@
       },
       {
        "amount": 1,
-       "price": 1.79,
-       "oldPrice": null,
+       "price": 1.43,
+       "oldPrice": 1.79,
        "product": "Massa Couscous · Pingo Doce",
        "loose": true
       },
@@ -17686,13 +17660,13 @@
      ]
     },
     "Rye bread": {
-     "unitPrice": 2.5,
+     "unitPrice": 2.38,
      "unit": "kg",
-     "price": 0.25,
-     "oldPrice": null,
-     "pack": "0.1 Kg",
+     "price": 1.19,
+     "oldPrice": 1.29,
+     "pack": "0.5 Kg",
      "product": "Pão de Mistura Trigo e Centeio · Nossa Padaria",
-     "url": "https://www.pingodoce.pt/home/produtos/padaria-e-pastelaria/pao-da-nossa-padaria/pao-pequeno/pao-de-mistura-trigo-e-centeio-nossa-padaria-254323.html",
+     "url": "https://www.pingodoce.pt/home/produtos/padaria-e-pastelaria/pao-da-nossa-padaria/pao-familiar/pao-de-mistura-trigo-e-centeio-nossa-padaria-752242.html",
      "packs": [
       {
        "amount": 0.1,
@@ -17710,8 +17684,8 @@
       },
       {
        "amount": 0.5,
-       "price": 1.29,
-       "oldPrice": null,
+       "price": 1.19,
+       "oldPrice": 1.29,
        "product": "Pão de Mistura Trigo e Centeio · Nossa Padaria",
        "loose": true
       },
@@ -20122,10 +20096,10 @@
      ]
     },
     "Sunflower oil": {
-     "unitPrice": 2.14,
+     "unitPrice": 1.99,
      "unit": "l",
-     "price": 2.14,
-     "oldPrice": null,
+     "price": 1.99,
+     "oldPrice": 2.14,
      "pack": "1 L",
      "product": "Óleo de Girassol · Fula",
      "url": "https://www.pingodoce.pt/home/produtos/mercearia/azeite-oleo-e-vinagre/oleo/oleo-de-girassol-fula-767814.html",
@@ -20146,8 +20120,8 @@
       },
       {
        "amount": 1,
-       "price": 2.14,
-       "oldPrice": null,
+       "price": 1.99,
+       "oldPrice": 2.14,
        "product": "Óleo de Girassol · Fula",
        "loose": false
       }
@@ -20171,8 +20145,8 @@
       },
       {
        "amount": 1,
-       "price": 2.19,
-       "oldPrice": null,
+       "price": 1.99,
+       "oldPrice": 2.19,
        "product": "Óleo Alimentar · Fula",
        "loose": false
       },
@@ -20185,8 +20159,8 @@
       },
       {
        "amount": 3,
-       "price": 6.39,
-       "oldPrice": null,
+       "price": 5.99,
+       "oldPrice": 6.39,
        "product": "Óleo Alimentar · Fula",
        "loose": false
       }
@@ -22909,7 +22883,7 @@
       },
       {
        "amount": 0.9,
-       "price": 4.39,
+       "price": 5.19,
        "oldPrice": null,
        "product": "COUVE COM CENOURA MOYA SEMYA 900G · MOYA SEMYA",
        "loose": false
@@ -23583,17 +23557,17 @@
        "loose": false
       },
       {
-       "amount": 1,
-       "price": 0.87,
+       "amount": 6,
+       "price": 5.1,
        "oldPrice": null,
-       "product": "LEITE MAGRO AUCHAN À MESA EM PORTUGAL AÇORES 1L · AUCHAN",
+       "product": "LEITE UHT AUCHAN MAGRO 6X1L · AUCHAN",
        "loose": false
       },
       {
        "amount": 6,
        "price": 5.1,
        "oldPrice": null,
-       "product": "LEITE UHT AUCHAN MAGRO 6X1L · AUCHAN",
+       "product": "LEITE UHT MAGRO AUCHAN 6X1L · AUCHAN",
        "loose": false
       }
      ]
@@ -23786,7 +23760,7 @@
       },
       {
        "amount": 0.2,
-       "price": 2.39,
+       "price": 2.49,
        "oldPrice": null,
        "product": "NATAS LONGA VIDA PARA BATER PASTEURIZADAS 200ML · LONGA VIDA",
        "loose": false
@@ -24929,7 +24903,7 @@
       },
       {
        "amount": 0.5,
-       "price": 1.59,
+       "price": 2.24,
        "oldPrice": null,
        "product": "FUBÁ YOKI MIMOSO 500G · YOKI",
        "loose": false
@@ -25117,7 +25091,7 @@
       },
       {
        "amount": 0.5,
-       "price": 3.59,
+       "price": 4.85,
        "oldPrice": null,
        "product": "TAPIOCA YOKI 500G · YOKI",
        "loose": false
@@ -25348,14 +25322,14 @@
       },
       {
        "amount": 0.125,
-       "price": 0.69,
+       "price": 0.99,
        "oldPrice": null,
        "product": "BOLACHA VIEIRA AGUA E SAL 125 G · VIEIRA",
        "loose": false
       },
       {
        "amount": 0.168,
-       "price": 2,
+       "price": 2.87,
        "oldPrice": null,
        "product": "BOLACHA VIEIRA ÁGUA E SAL 168 G · VIEIRA",
        "loose": false
@@ -25451,7 +25425,7 @@
      "packs": [
       {
        "amount": 0.38,
-       "price": 0.99,
+       "price": 1.59,
        "oldPrice": null,
        "product": "FEIJÃO PRETO FERBAR TETRA 380G · FERBAR",
        "loose": false
@@ -26960,7 +26934,7 @@
       },
       {
        "amount": 0.2,
-       "price": 1.23,
+       "price": 1.69,
        "oldPrice": null,
        "product": "MOLHO INGLÊS PALADIN 200ML · PALADIN",
        "loose": false
@@ -27017,7 +26991,7 @@
       },
       {
        "amount": 0.15,
-       "price": 4.49,
+       "price": 3.59,
        "oldPrice": null,
        "product": "MOLHO BLUE DRAGON DE OSTRA 150ML · BLUE DRAGON",
        "loose": false
@@ -27042,7 +27016,7 @@
      "packs": [
       {
        "amount": 0.27,
-       "price": 2.14,
+       "price": 3.29,
        "oldPrice": null,
        "product": "MOLHO DE MEL SACANA PICANTE 270G · SACANA",
        "loose": false
@@ -27102,7 +27076,7 @@
       },
       {
        "amount": 0.195,
-       "price": 0.9,
+       "price": 1.29,
        "oldPrice": null,
        "product": "MOLHO FERBAR PIRI-PIRI HOT 195ML · FERBAR",
        "loose": false
@@ -27262,7 +27236,7 @@
      "packs": [
       {
        "amount": 0.15,
-       "price": 2.69,
+       "price": 3.59,
        "oldPrice": null,
        "product": "MOSTARDA BORNIER DIJON COPO 150G · BORNIER",
        "loose": false
@@ -27276,7 +27250,7 @@
       },
       {
        "amount": 0.21,
-       "price": 3.52,
+       "price": 4.69,
        "oldPrice": null,
        "product": "MOSTARDA BORNIER FORTE DIJON 210G · BORNIER",
        "loose": false
@@ -27326,7 +27300,7 @@
      "packs": [
       {
        "amount": 0.25,
-       "price": 1.69,
+       "price": 1.29,
        "oldPrice": null,
        "product": "VINAGRE GALLO VINHO BRANCO 250ML · GALLO",
        "loose": false
@@ -27340,7 +27314,7 @@
       },
       {
        "amount": 0.5,
-       "price": 1.18,
+       "price": 1.69,
        "oldPrice": null,
        "product": "VINAGRE VINHO BRANCO MORENO 500ML · MORENO",
        "loose": false
@@ -27510,10 +27484,49 @@
       }
      ]
     },
+    "Rice vinegar": {
+     "unitPrice": 7.96,
+     "unit": "l",
+     "price": 1.99,
+     "oldPrice": null,
+     "pack": null,
+     "product": "VINAGRE DE ARROZ MORENO 250ML · MORENO",
+     "url": "https://www.auchan.pt/pt/alimentacao/mercearia/azeite-oleo-e-vinagre/vinagre/vinagre-de-arroz-moreno-250ml/3946290.html",
+     "packs": [
+      {
+       "amount": 0.15,
+       "price": 1.89,
+       "oldPrice": null,
+       "product": "VINAGRE MIYATA ARROZ 150ML · MIYATA",
+       "loose": false
+      },
+      {
+       "amount": 0.15,
+       "price": 2.99,
+       "oldPrice": null,
+       "product": "VINAGRE DE ARROZ SAITAKU 150ML · SAITAKU",
+       "loose": false
+      },
+      {
+       "amount": 0.25,
+       "price": 1.99,
+       "oldPrice": null,
+       "product": "VINAGRE DE ARROZ MORENO 250ML · MORENO",
+       "loose": false
+      },
+      {
+       "amount": 0.25,
+       "price": 2.99,
+       "oldPrice": null,
+       "product": "VINAGRE DE ARROZ CRISTAL GOURMET 250ML · CRISTAL",
+       "loose": false
+      }
+     ]
+    },
     "Tomato paste": {
-     "unitPrice": 7.07,
+     "unitPrice": 9.21,
      "unit": "kg",
-     "price": 0.99,
+     "price": 1.29,
      "oldPrice": null,
      "pack": null,
      "product": "TOMATE COMPAL DA HORTA CONCENTRADO BISNAGA 140G · COMPAL",
@@ -27528,7 +27541,7 @@
       },
       {
        "amount": 0.14,
-       "price": 0.99,
+       "price": 1.29,
        "oldPrice": null,
        "product": "TOMATE COMPAL DA HORTA CONCENTRADO BISNAGA 140G · COMPAL",
        "loose": false
@@ -27639,13 +27652,13 @@
      ]
     },
     "Teriyaki sauce": {
-     "unitPrice": 5.96,
+     "unitPrice": 7.45,
      "unit": "l",
      "price": 1.49,
      "oldPrice": null,
      "pack": null,
-     "product": "MOLHOS TERIYAKI PALADIN 250ML · PALADIN",
-     "url": "https://www.auchan.pt/pt/alimentacao/mercearia/maionese-ketchup-mostarda-e-especialidades/molhos-e-cocktails/molhos-teriyaki-paladin-250ml/3509582.html",
+     "product": "MOLHO TERIYAKI AUCHAN 200ML · AUCHAN",
+     "url": "https://www.auchan.pt/pt/alimentacao/sabores-do-mundo/cozinha-asiatica/molhos-e-temperos/molho-teriyaki-auchan-200ml/4046323.html",
      "packs": [
       {
        "amount": 0.2,
@@ -27656,7 +27669,7 @@
       },
       {
        "amount": 0.25,
-       "price": 1.49,
+       "price": 2.29,
        "oldPrice": null,
        "product": "MOLHOS TERIYAKI PALADIN 250ML · PALADIN",
        "loose": false
@@ -27706,7 +27719,7 @@
      "packs": [
       {
        "amount": 0.35,
-       "price": 3.79,
+       "price": 2.45,
        "oldPrice": null,
        "product": "MANTEIGA CALVÉ AMENDOIM 350G · CALVÉ",
        "loose": false
@@ -28154,7 +28167,7 @@
       },
       {
        "amount": 0.283,
-       "price": 6.49,
+       "price": 4.79,
        "oldPrice": null,
        "product": "PASTA PATAKS CARIL 283G · PATAKS",
        "loose": false
@@ -28179,7 +28192,7 @@
      "packs": [
       {
        "amount": 0.34,
-       "price": 5.99,
+       "price": 4.79,
        "oldPrice": null,
        "product": "CHUTNEY PATAKS DE MANGA 340G · PATAKS",
        "loose": false
@@ -28833,14 +28846,14 @@
       },
       {
        "amount": 0.5,
-       "price": 2.94,
+       "price": 3.99,
        "oldPrice": null,
        "product": "FARINHA YOKI MANDIOCA CRUA 500G · YOKI",
        "loose": false
       },
       {
        "amount": 0.5,
-       "price": 2.81,
+       "price": 3.39,
        "oldPrice": null,
        "product": "FARINHA DA TERRINHA MANDIOCA CRUA 500G · DA TERRINHA",
        "loose": false
@@ -29633,7 +29646,7 @@
        "amount": 0.25,
        "price": 2.49,
        "oldPrice": null,
-       "product": "AMENDOIM AUCHAN COM CHOCOLATE PRETO 250 G · AUCHAN",
+       "product": "AMENDOIM AUCHAN COBERTOS COM CHOCOLATE PRETO 250 G · AUCHAN",
        "loose": false
       }
      ]
@@ -29809,7 +29822,7 @@
       },
       {
        "amount": 0.125,
-       "price": 1.99,
+       "price": 1.49,
        "oldPrice": null,
        "product": "CHOCOLATE PANTAGRUEL EM PÓ 125G · PANTAGRUEL",
        "loose": false
