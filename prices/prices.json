@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T19:08:27.770Z",
+ "updatedAt": "2026-12-13T18:40:10.894Z",
  "note": "Online prices, a reference only.",
  "shops": {
   "continente": {
@@ -11341,7 +11341,7 @@
       },
       {
        "amount": 0.5,
-       "price": 3.79,
+       "price": 3.99,
        "oldPrice": null,
        "product": "Noz com Casca Biológica Continente Bio · Continente Bio",
        "loose": false
@@ -13015,6 +13015,13 @@
      "product": "Pepino · Nossa Fruta e Legumes",
      "url": "https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/tomates-pepinos-e-pimentos/pepino-nossa-fruta-e-legumes-42854.html",
      "packs": [
+      {
+       "amount": 0.18,
+       "price": 2.39,
+       "oldPrice": null,
+       "product": "Pepinos em Vinagre Conversa · Ferbar",
+       "loose": true
+      },
       {
        "amount": 0.3,
        "price": 1.89,
