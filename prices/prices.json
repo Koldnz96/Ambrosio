@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T18:40:10.894Z",
+ "updatedAt": "2026-12-14T20:12:13.175Z",
  "note": "Online prices, a reference only.",
  "shops": {
   "continente": {
@@ -807,13 +807,13 @@
      ]
     },
     "Asparagus": {
-     "unitPrice": 6.94,
+     "unitPrice": 6.96,
      "unit": "kg",
-     "price": 2.29,
+     "price": 3.69,
      "oldPrice": null,
-     "pack": "emb. 330 gr (peso escorrido 205 gr)",
-     "product": "Espargos Brancos Continente · Continente",
-     "url": "https://www.continente.pt/produto/espargos-brancos-continente-7522798.html",
+     "pack": "emb. 530 gr (peso escorrido 320 gr)",
+     "product": "Espargos Brancos Extra Grosso Continente · Continente",
+     "url": "https://www.continente.pt/produto/espargos-brancos-extra-grosso-continente-7522799.html",
      "packs": [
       {
        "amount": 0.25,
@@ -831,9 +831,9 @@
       },
       {
        "amount": 0.33,
-       "price": 2.29,
+       "price": 3.58,
        "oldPrice": null,
-       "product": "Espargos Brancos Continente · Continente",
+       "product": "Espargos Brancos Cimarrom · Cimarrom",
        "loose": false
       },
       {
@@ -1315,6 +1315,13 @@
      "url": "https://www.continente.pt/produto/mirtilos-continente-8440878.html",
      "packs": [
       {
+       "amount": 0.125,
+       "price": 2.99,
+       "oldPrice": null,
+       "product": "Mirtilo Biológico Continente Bio · Continente Bio",
+       "loose": false
+      },
+      {
        "amount": 0.2,
        "price": 3.99,
        "oldPrice": null,
@@ -1333,13 +1340,6 @@
        "price": 3.49,
        "oldPrice": null,
        "product": "Mirtilos Continente · Continente",
-       "loose": false
-      },
-      {
-       "amount": 0.75,
-       "price": 12.99,
-       "oldPrice": null,
-       "product": "Mirtilo Continente · Continente",
        "loose": false
       }
      ]
@@ -2371,24 +2371,6 @@
        "price": 2.49,
        "oldPrice": null,
        "product": "Frango Inteiro com Miúdos Continente · Continente",
-       "loose": false
-      }
-     ]
-    },
-    "Chicken liver": {
-     "unitPrice": 3.56,
-     "unit": "kg",
-     "price": 2.49,
-     "oldPrice": null,
-     "pack": "emb. 700 gr (aprox.)",
-     "product": "Fígado de Frango Continente · Continente",
-     "url": "https://www.continente.pt/produto/figado-de-frango-continente-7069758.html",
-     "packs": [
-      {
-       "amount": 0.7,
-       "price": 2.49,
-       "oldPrice": null,
-       "product": "Fígado de Frango Continente · Continente",
        "loose": false
       }
      ]
@@ -3705,17 +3687,17 @@
      "url": "https://www.continente.pt/produto/leite-uht-magro-sem-lactose-continente-8696663.html",
      "packs": [
       {
+       "amount": 0.6,
+       "price": 1.29,
+       "oldPrice": null,
+       "product": "Leite UHT Meio Gordo sem Lactose Continente · Continente",
+       "loose": false
+      },
+      {
        "amount": 0.75,
        "price": 2.79,
        "oldPrice": null,
        "product": "Leite +Proteína Café sem Lactose Continente · Continente",
-       "loose": false
-      },
-      {
-       "amount": 1,
-       "price": 1.49,
-       "oldPrice": null,
-       "product": "Leite Magro Proteína sem Lactose Continente · Continente",
        "loose": false
       },
       {
@@ -10956,6 +10938,13 @@
        "loose": false
       },
       {
+       "amount": 0.12,
+       "price": 4.15,
+       "oldPrice": null,
+       "product": "Filetes de Cavala em Azeite Biológico Manná · Manná",
+       "loose": false
+      },
+      {
        "amount": 0.5,
        "price": 4.99,
        "oldPrice": null,
@@ -12571,6 +12560,13 @@
        "loose": false
       },
       {
+       "amount": 0.33,
+       "price": 1.69,
+       "oldPrice": null,
+       "product": "Cerveja com Álcool Stella · Stella",
+       "loose": false
+      },
+      {
        "amount": 1,
        "price": 1.89,
        "oldPrice": null,
@@ -12582,13 +12578,6 @@
        "price": 6.39,
        "oldPrice": null,
        "product": "Cerveja com Álcool Coral · Coral",
-       "loose": false
-      },
-      {
-       "amount": 4.95,
-       "price": 12.44,
-       "oldPrice": null,
-       "product": "Cerveja com Álcool Sagres · Sagres",
        "loose": false
       }
      ]
