@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T10:29:22.994Z",
+ "updatedAt": "2026-12-19T10:06:09.447Z",
  "note": "Online prices, a reference only.",
  "shops": {
   "continente": {
@@ -1399,7 +1399,7 @@
      "packs": [
       {
        "amount": 0.2,
-       "price": 4.49,
+       "price": 4.24,
        "oldPrice": null,
        "product": "Cereja Cristalizada Continente · Continente",
        "loose": false
@@ -2914,7 +2914,7 @@
       },
       {
        "amount": 0.2,
-       "price": 0.99,
+       "price": 0.89,
        "oldPrice": null,
        "product": "Mortadela de Porco com Azeitonas Fatias Finas Continente · Continente",
        "loose": false
@@ -3013,6 +3013,24 @@
        "price": 13.49,
        "oldPrice": null,
        "product": "Salmão Fumado da Noruega Continente Seleção · Continente Seleção",
+       "loose": false
+      }
+     ]
+    },
+    "Fresh tuna": {
+     "unitPrice": 22.45,
+     "unit": "kg",
+     "price": 4.49,
+     "oldPrice": null,
+     "pack": "emb. 200 gr",
+     "product": "Bife de Atum Fresco Continente · Continente",
+     "url": "https://www.continente.pt/produto/bife-de-atum-fresco-continente-7629112.html",
+     "packs": [
+      {
+       "amount": 0.2,
+       "price": 4.49,
+       "oldPrice": null,
+       "product": "Bife de Atum Fresco Continente · Continente",
        "loose": false
       }
      ]
@@ -9655,7 +9673,7 @@
       },
       {
        "amount": 1,
-       "price": 1.03,
+       "price": 0.89,
        "oldPrice": null,
        "product": "Farinha de Trigo para Bolos com Fermento Nacional · Nacional",
        "loose": false
@@ -10494,9 +10512,9 @@
      ]
     },
     "White chocolate": {
-     "unitPrice": 34.04,
+     "unitPrice": 22.63,
      "unit": "kg",
-     "price": 1.94,
+     "price": 1.29,
      "oldPrice": null,
      "pack": "emb. 57 gr",
      "product": "Chocolate Branco Figuras Festivas Milkybar · Milkybar",
@@ -10511,7 +10529,7 @@
       },
       {
        "amount": 0.057,
-       "price": 1.94,
+       "price": 1.29,
        "oldPrice": null,
        "product": "Chocolate Branco Figuras Festivas Milkybar · Milkybar",
        "loose": false
@@ -11154,7 +11172,7 @@
       },
       {
        "amount": 0.25,
-       "price": 1.99,
+       "price": 1.39,
        "oldPrice": null,
        "product": "Leite de Coco Koala · Koala",
        "loose": false
@@ -14022,21 +14040,14 @@
      ]
     },
     "Tripe": {
-     "unitPrice": 10.65,
+     "unitPrice": 10.7,
      "unit": "kg",
-     "price": 6.39,
+     "price": 7.49,
      "oldPrice": null,
-     "pack": "0.6 Kg",
-     "product": "Dobrada de Vitelão aos Cubos · Nosso Talho",
-     "url": "https://www.pingodoce.pt/home/produtos/talho/vitela-vitelao-e-bovino/vitela-e-vitelao%E2%80%8B/dobrada-de-vitelao-aos-cubos-nosso-talho-953677.html",
+     "pack": "0.7 Kg",
+     "product": "Tripas à Moda do Porto Familiar · Comida Fresca",
+     "url": "https://www.pingodoce.pt/home/produtos/take-away/prato-principal-e-acompanhamento/tripas-a-moda-do-porto-familiar-comida-fresca-904742.html",
      "packs": [
-      {
-       "amount": 0.6,
-       "price": 6.39,
-       "oldPrice": null,
-       "product": "Dobrada de Vitelão aos Cubos · Nosso Talho",
-       "loose": true
-      },
       {
        "amount": 0.7,
        "price": 7.49,
@@ -14550,6 +14561,31 @@
       }
      ]
     },
+    "Kid goat": {
+     "unitPrice": 1.42,
+     "unit": "kg",
+     "price": 16.99,
+     "oldPrice": null,
+     "pack": "12 Kg",
+     "product": "Cabrito a Granel · Nosso Talho ",
+     "url": "https://www.pingodoce.pt/home/produtos/talho/borrego-cabrito-e-coelho%E2%80%8B/cabrito-a-granel-nosso-talho--1012344.html",
+     "packs": [
+      {
+       "amount": 2,
+       "price": 16.99,
+       "oldPrice": null,
+       "product": "Cabrito a Granel · Nosso Talho",
+       "loose": true
+      },
+      {
+       "amount": 12,
+       "price": 16.99,
+       "oldPrice": null,
+       "product": "Cabrito a Granel · Nosso Talho ",
+       "loose": true
+      }
+     ]
+    },
     "Chouriço": {
      "unitPrice": 11.2,
      "unit": "kg",
@@ -15050,24 +15086,6 @@
        "price": 5.99,
        "oldPrice": 6.49,
        "product": "Salmão Fumado Fatiado Noruega · Pingo Doce",
-       "loose": true
-      }
-     ]
-    },
-    "Fresh tuna": {
-     "unitPrice": 89.16,
-     "unit": "kg",
-     "price": 22.29,
-     "oldPrice": null,
-     "pack": "0.25 Kg",
-     "product": "Bifes de Atum Fresco Embalados · Nossa Peixaria",
-     "url": "https://www.pingodoce.pt/home/produtos/peixaria/peixe/atum-e-salmao%E2%80%8B/bifes-de-atum-fresco-embalados-nossa-peixaria-980028.html",
-     "packs": [
-      {
-       "amount": 0.25,
-       "price": 22.29,
-       "oldPrice": null,
-       "product": "Bifes de Atum Fresco Embalados · Nossa Peixaria",
        "loose": true
       }
      ]
@@ -15824,18 +15842,18 @@
      ]
     },
     "Whipping cream": {
-     "unitPrice": 4.15,
+     "unitPrice": 3.9,
      "unit": "l",
-     "price": 0.83,
-     "oldPrice": null,
+     "price": 0.78,
+     "oldPrice": 0.83,
      "pack": "0.2 L",
      "product": "Natas UHT para Bater · Pingo Doce",
      "url": "https://www.pingodoce.pt/home/produtos/manteiga-margarina-e-natas/natas-bechamel-e-chantilly/natas-uht-para-bater-pingo-doce-876196.html",
      "packs": [
       {
        "amount": 0.2,
-       "price": 0.83,
-       "oldPrice": null,
+       "price": 0.78,
+       "oldPrice": 0.83,
        "product": "Natas UHT para Bater · Pingo Doce",
        "loose": false
       },
@@ -20666,13 +20684,6 @@
        "price": 1.19,
        "oldPrice": null,
        "product": "Fermento em Pó · Pingo Doce",
-       "loose": true
-      },
-      {
-       "amount": 0.226,
-       "price": 4.39,
-       "oldPrice": null,
-       "product": "Fermento em Pó · Royal",
        "loose": true
       }
      ]
@@ -28813,6 +28824,13 @@
        "oldPrice": null,
        "product": "AÇÚCAR AUCHAN BRANCO GRANULADO 1KG · AUCHAN",
        "loose": false
+      },
+      {
+       "amount": 1,
+       "price": 0.89,
+       "oldPrice": null,
+       "product": "AÇÚCAR AUCHAN BRANCO GRANULADO 1KG · AUCHAN",
+       "loose": false
       }
      ]
     },
@@ -29132,6 +29150,45 @@
        "price": 3.59,
        "oldPrice": null,
        "product": "CHOCOLATE AUCHAN NEGRO BIO CULINÁRIA 52% CULTIVAMOS O BOM 200G · AUCHAN BIO",
+       "loose": false
+      }
+     ]
+    },
+    "White chocolate": {
+     "unitPrice": 11.5,
+     "unit": "kg",
+     "price": 1.15,
+     "oldPrice": null,
+     "pack": null,
+     "product": "CHOCOLATE AUCHAN BRANCO MILKY &FUN 100G · AUCHAN",
+     "url": "https://www.auchan.pt/pt/alimentacao/mercearia/chocolates-e-achocolatados/tablete-de-chocolate/chocolate-auchan-branco-milky-efun-100g/3290991.html",
+     "packs": [
+      {
+       "amount": 0.09,
+       "price": 2.49,
+       "oldPrice": null,
+       "product": "CHOCOLATE MILKA BRANCO 90 G · MILKA",
+       "loose": false
+      },
+      {
+       "amount": 0.1,
+       "price": 1.15,
+       "oldPrice": null,
+       "product": "CHOCOLATE AUCHAN BRANCO MILKY &FUN 100G · AUCHAN",
+       "loose": false
+      },
+      {
+       "amount": 0.18,
+       "price": 2.69,
+       "oldPrice": null,
+       "product": "CHOCOLATE AUCHAN BRANCO CULINÁRIA 180G · AUCHAN",
+       "loose": false
+      },
+      {
+       "amount": 0.18,
+       "price": 2.89,
+       "oldPrice": null,
+       "product": "CHOCOLATE BRANCO AUCHAN AVELÃS INTEIRAS 180 G · AUCHAN",
        "loose": false
       }
      ]
