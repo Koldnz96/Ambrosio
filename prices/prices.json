@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T10:06:09.447Z",
+ "updatedAt": "2026-12-20T10:15:20.530Z",
  "note": "Online prices, a reference only.",
  "shops": {
   "continente": {
@@ -18112,6 +18112,13 @@
        "price": 0.95,
        "oldPrice": null,
        "product": "Feijão Branco Seco · Pingo Doce",
+       "loose": true
+      },
+      {
+       "amount": 0.52,
+       "price": 1.15,
+       "oldPrice": null,
+       "product": "Feijão Branco Lata · Pingo Doce",
        "loose": true
       }
      ]
