@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T10:15:20.530Z",
+ "updatedAt": "2026-12-22T11:07:31.733Z",
  "note": "Online prices, a reference only.",
  "shops": {
   "continente": {
@@ -45,9 +45,9 @@
      ]
     },
     "Onion": {
-     "unitPrice": 2.65,
+     "unitPrice": 2.52,
      "unit": "kg",
-     "price": 1.99,
+     "price": 1.89,
      "oldPrice": null,
      "pack": "emb. 750 gr",
      "product": "Cebola Biológica Continente Bio · Continente Bio",
@@ -69,7 +69,7 @@
       },
       {
        "amount": 0.75,
-       "price": 1.99,
+       "price": 1.89,
        "oldPrice": null,
        "product": "Cebola Biológica Continente Bio · Continente Bio",
        "loose": false
@@ -359,6 +359,45 @@
      "url": "https://www.continente.pt/produto/nabo-sem-rama-continente-2076812.html",
      "packs": []
     },
+    "Turnip greens": {
+     "unitPrice": 2.64,
+     "unit": "kg",
+     "price": 1.85,
+     "oldPrice": null,
+     "pack": "emb. 700 gr",
+     "product": "Grelos de Couve Continente · Continente",
+     "url": "https://www.continente.pt/produto/grelos-de-couve-continente-6383772.html",
+     "packs": [
+      {
+       "amount": 0.7,
+       "price": 2.99,
+       "oldPrice": null,
+       "product": "Nabiça Continente · Continente",
+       "loose": false
+      },
+      {
+       "amount": 0.7,
+       "price": 2.29,
+       "oldPrice": null,
+       "product": "Grelos de Nabo Continente · Continente",
+       "loose": false
+      },
+      {
+       "amount": 0.7,
+       "price": 1.85,
+       "oldPrice": null,
+       "product": "Grelos de Couve Continente · Continente",
+       "loose": false
+      },
+      {
+       "amount": 0.75,
+       "price": 1.99,
+       "oldPrice": null,
+       "product": "Grelos em Folha Continente · Continente",
+       "loose": false
+      }
+     ]
+    },
     "Beetroot": {
      "unitPrice": 4.06,
      "unit": "kg",
@@ -420,7 +459,7 @@
       },
       {
        "amount": 0.25,
-       "price": 1.99,
+       "price": 2.19,
        "oldPrice": null,
        "product": "Pepino Continente Bio · Continente Bio",
        "loose": false
@@ -764,9 +803,9 @@
      ]
     },
     "Chard": {
-     "unitPrice": 6.54,
+     "unitPrice": 6.83,
      "unit": "kg",
-     "price": 2.29,
+     "price": 2.39,
      "oldPrice": null,
      "pack": "emb. 350 gr",
      "product": "Acelga Biológica Continente Bio · Continente Bio",
@@ -781,7 +820,7 @@
       },
       {
        "amount": 0.35,
-       "price": 2.29,
+       "price": 2.39,
        "oldPrice": null,
        "product": "Acelga Biológica Continente Bio · Continente Bio",
        "loose": false
@@ -859,13 +898,6 @@
        "price": 4.99,
        "oldPrice": null,
        "product": "Espargos Verdes Continente · Continente",
-       "loose": false
-      },
-      {
-       "amount": 0.25,
-       "price": 3.99,
-       "oldPrice": null,
-       "product": "Espargos Biológicos Continente Bio · Continente Bio",
        "loose": false
       },
       {
@@ -1210,6 +1242,13 @@
        "loose": false
       },
       {
+       "amount": 1.5,
+       "price": 3.39,
+       "oldPrice": null,
+       "product": "Laranja Sanguinelli · Sanguinelli",
+       "loose": false
+      },
+      {
        "amount": 2,
        "price": 3.38,
        "oldPrice": null,
@@ -1453,14 +1492,22 @@
      ]
     },
     "Peach": {
-     "unitPrice": 1,
-     "unit": "un",
-     "price": 4.99,
+     "unitPrice": 3.98,
+     "unit": "kg",
+     "price": 1.99,
      "oldPrice": null,
-     "pack": null,
-     "product": "Pêssego Continente · Continente",
-     "url": "https://www.continente.pt/produto/pessego-continente-7414222.html",
-     "packs": []
+     "pack": "emb. 500 gr",
+     "product": "Pêssego Vermelho Royal Continente · Continente",
+     "url": "https://www.continente.pt/produto/pessego-vermelho-royal-continente-7755511.html",
+     "packs": [
+      {
+       "amount": 0.5,
+       "price": 1.99,
+       "oldPrice": null,
+       "product": "Pêssego Vermelho Royal Continente · Continente",
+       "loose": false
+      }
+     ]
     },
     "Nectarine": {
      "unitPrice": 0.95,
@@ -2032,9 +2079,9 @@
      ]
     },
     "Pork loin": {
-     "unitPrice": 2.38,
+     "unitPrice": 2.8,
      "unit": "kg",
-     "price": 4.49,
+     "price": 5.29,
      "oldPrice": null,
      "pack": "emb. 1,89 kg (aprox.)",
      "product": "Lombo de Porco sem Osso para Assar Continente · Continente",
@@ -2056,7 +2103,7 @@
       },
       {
        "amount": 1.89,
-       "price": 4.49,
+       "price": 5.29,
        "oldPrice": null,
        "product": "Lombo de Porco sem Osso para Assar Continente · Continente",
        "loose": false
@@ -3036,9 +3083,9 @@
      ]
     },
     "Sea bass": {
-     "unitPrice": 4.5,
+     "unitPrice": 3.75,
      "unit": "un",
-     "price": 8.99,
+     "price": 7.49,
      "oldPrice": null,
      "pack": null,
      "product": "Robalo Médio Fresco",
@@ -3155,7 +3202,7 @@
      "packs": []
     },
     "Monkfish": {
-     "unitPrice": 24.7,
+     "unitPrice": 17.87,
      "unit": "un",
      "price": 11.99,
      "oldPrice": null,
@@ -3165,9 +3212,9 @@
      "packs": []
     },
     "Sole": {
-     "unitPrice": 3.06,
+     "unitPrice": 3.4,
      "unit": "un",
-     "price": 8.99,
+     "price": 9.99,
      "oldPrice": null,
      "pack": null,
      "product": "Linguado da Guiné Fresco",
@@ -3185,9 +3232,9 @@
      "packs": []
     },
     "Red mullet": {
-     "unitPrice": 4.8,
+     "unitPrice": 4.08,
      "unit": "un",
-     "price": 19.99,
+     "price": 16.99,
      "oldPrice": null,
      "pack": null,
      "product": "Salmonete Fresco",
@@ -3269,7 +3316,7 @@
      "packs": [
       {
        "amount": 0.75,
-       "price": 12.99,
+       "price": 14.99,
        "oldPrice": null,
        "product": "Polvo Fresco (750 gr a 2 kg)",
        "loose": false
@@ -3323,31 +3370,31 @@
      ]
     },
     "Cuttlefish": {
-     "unitPrice": 9.98,
+     "unitPrice": 12.49,
      "unit": "kg",
-     "price": 5.99,
+     "price": 9.99,
      "oldPrice": null,
-     "pack": "emb. 600 gr",
-     "product": "Chocos Limpos Ultracongelados Continente · Continente",
-     "url": "https://www.continente.pt/produto/chocos-limpos-ultracongelados-continente-3634498.html",
+     "pack": "emb. 800 gr",
+     "product": "Chocos Limpos Ultracongelados Pescanova · Pescanova",
+     "url": "https://www.continente.pt/produto/chocos-limpos-ultracongelados-pescanova-8530679.html",
      "packs": [
       {
-       "amount": 0.25,
-       "price": 4.49,
+       "amount": 0.5,
+       "price": 6.99,
        "oldPrice": null,
-       "product": "Chocos Limpos Boreal Artik · Boreal Artik",
+       "product": "Chocos Limpos Ultracongelados Pescanova · Pescanova",
        "loose": false
       },
       {
        "amount": 0.6,
-       "price": 5.99,
+       "price": 8.99,
        "oldPrice": null,
        "product": "Chocos Limpos Ultracongelados Continente · Continente",
        "loose": false
       },
       {
        "amount": 0.8,
-       "price": 8.69,
+       "price": 9.99,
        "oldPrice": null,
        "product": "Chocos Limpos Ultracongelados Pescanova · Pescanova",
        "loose": false
@@ -3735,17 +3782,17 @@
      "url": "https://www.continente.pt/produto/leite-uht-magro-sem-lactose-continente-8696663.html",
      "packs": [
       {
-       "amount": 0.6,
-       "price": 1.29,
+       "amount": 0.75,
+       "price": 2.79,
        "oldPrice": null,
-       "product": "Leite UHT Meio Gordo sem Lactose Continente · Continente",
+       "product": "Leite +Proteína Café sem Lactose Continente · Continente",
        "loose": false
       },
       {
        "amount": 0.75,
        "price": 2.79,
        "oldPrice": null,
-       "product": "Leite +Proteína Café sem Lactose Continente · Continente",
+       "product": "Leite +Proteína Cacau sem Lactose Continente · Continente",
        "loose": false
       },
       {
@@ -4375,11 +4422,11 @@
      ]
     },
     "Edam": {
-     "unitPrice": 5.22,
+     "unitPrice": 5.94,
      "unit": "kg",
      "price": 6.89,
      "oldPrice": null,
-     "pack": "emb. 1,32 kg (aprox.)",
+     "pack": "emb. 1,16 kg (aprox.)",
      "product": "Queijo Flamengo Barra Continente · Continente",
      "url": "https://www.continente.pt/produto/queijo-flamengo-barra-continente-7841466.html",
      "packs": [
@@ -4398,7 +4445,7 @@
        "loose": false
       },
       {
-       "amount": 1.32,
+       "amount": 1.16,
        "price": 6.89,
        "oldPrice": null,
        "product": "Queijo Flamengo Barra Continente · Continente",
@@ -4760,11 +4807,11 @@
     "Condensed milk": {
      "unitPrice": 3.65,
      "unit": "kg",
-     "price": 1.45,
+     "price": 1.35,
      "oldPrice": null,
-     "pack": "emb. 397 gr",
-     "product": "Leite Condensado Continente · Continente",
-     "url": "https://www.continente.pt/produto/leite-condensado-continente-4312757.html",
+     "pack": "emb. 370 gr",
+     "product": "Leite Condensado Benestare · Benestare",
+     "url": "https://www.continente.pt/produto/leite-condensado-benestare-9039058.html",
      "packs": [
       {
        "amount": 0.37,
@@ -4781,10 +4828,10 @@
        "loose": false
       },
       {
-       "amount": 0.397,
-       "price": 1.45,
+       "amount": 0.387,
+       "price": 2.24,
        "oldPrice": null,
-       "product": "Leite Condensado Continente · Continente",
+       "product": "Leite Condensado Magro Nestlé · Nestlé",
        "loose": false
       },
       {
@@ -5058,17 +5105,17 @@
        "loose": false
       },
       {
-       "amount": 1,
-       "price": 1.99,
+       "amount": 0.5,
+       "price": 1.59,
        "oldPrice": null,
-       "product": "Arroz Risotto Cigala · Cigala",
+       "product": "Arroz Risotto Arbório Scotti · Scotti",
        "loose": false
       },
       {
        "amount": 1,
-       "price": 2.29,
+       "price": 1.99,
        "oldPrice": null,
-       "product": "Arroz Risotto Bom Sucesso · Bom Sucesso",
+       "product": "Arroz Risotto Cigala · Cigala",
        "loose": false
       }
      ]
@@ -5318,7 +5365,7 @@
       },
       {
        "amount": 0.5,
-       "price": 1.23,
+       "price": 1.66,
        "oldPrice": null,
        "product": "Massa Aletria Nacional · Nacional",
        "loose": false
@@ -5614,13 +5661,13 @@
      ]
     },
     "Rolled oats": {
-     "unitPrice": 1.98,
+     "unitPrice": 1.59,
      "unit": "kg",
-     "price": 0.79,
+     "price": 1.59,
      "oldPrice": null,
-     "pack": "emb. 400 gr",
-     "product": "Flocos de Aveia Integral Grossos Continente Equilíbrio · Continente Equilíbrio",
-     "url": "https://www.continente.pt/produto/flocos-de-aveia-integral-grossos-continente-equilibrio-8070073.html",
+     "pack": "emb. 1 kg",
+     "product": "Flocos de Aveia Finos Continente Equilíbrio · Continente Equilíbrio",
+     "url": "https://www.continente.pt/produto/flocos-de-aveia-finos-continente-equilibrio-9001945.html",
      "packs": [
       {
        "amount": 0.4,
@@ -5637,17 +5684,17 @@
        "loose": false
       },
       {
-       "amount": 0.4,
-       "price": 0.79,
-       "oldPrice": null,
-       "product": "Flocos de Aveia Integral Grossos Continente Equilíbrio · Continente Equilíbrio",
-       "loose": false
-      },
-      {
        "amount": 0.5,
        "price": 1.99,
        "oldPrice": null,
        "product": "Aveia Instantânea sem Glúten Continente Equilíbrio · Continente Equilíbrio",
+       "loose": false
+      },
+      {
+       "amount": 1,
+       "price": 1.59,
+       "oldPrice": null,
+       "product": "Flocos de Aveia Finos Continente Equilíbrio · Continente Equilíbrio",
        "loose": false
       }
      ]
@@ -7066,38 +7113,6 @@
       }
      ]
     },
-    "Rosemary": {
-     "unitPrice": 34.35,
-     "unit": "kg",
-     "price": 0.79,
-     "oldPrice": null,
-     "pack": "emb. 23 gr",
-     "product": "Alecrim Folha em Frasco Continente · Continente",
-     "url": "https://www.continente.pt/produto/alecrim-folha-em-frasco-continente-6628170.html",
-     "packs": [
-      {
-       "amount": 0.02,
-       "price": 1.79,
-       "oldPrice": null,
-       "product": "Alecrim Fresco Continente · Continente",
-       "loose": false
-      },
-      {
-       "amount": 0.023,
-       "price": 0.79,
-       "oldPrice": null,
-       "product": "Alecrim Folha em Frasco Continente · Continente",
-       "loose": false
-      },
-      {
-       "amount": 0.023,
-       "price": 1.94,
-       "oldPrice": null,
-       "product": "Alecrim Folha em Frasco Margão · Margão",
-       "loose": false
-      }
-     ]
-    },
     "Thyme": {
      "unitPrice": 39.67,
      "unit": "kg",
@@ -7332,45 +7347,6 @@
        "price": 1.09,
        "oldPrice": null,
        "product": "Pimenta Branca Moída em Saqueta Continente · Continente",
-       "loose": false
-      }
-     ]
-    },
-    "Paprika": {
-     "unitPrice": 11.8,
-     "unit": "kg",
-     "price": 0.59,
-     "oldPrice": null,
-     "pack": "emb. 50 gr",
-     "product": "Pimentão Doce em Saqueta Continente · Continente",
-     "url": "https://www.continente.pt/produto/pimentao-doce-em-saqueta-continente-6046677.html",
-     "packs": [
-      {
-       "amount": 0.04,
-       "price": 1.34,
-       "oldPrice": null,
-       "product": "Pimentão Doce em Frasco Margão · Margão",
-       "loose": false
-      },
-      {
-       "amount": 0.044,
-       "price": 2.99,
-       "oldPrice": null,
-       "product": "Pimentão Doce Margão · Margão",
-       "loose": false
-      },
-      {
-       "amount": 0.045,
-       "price": 0.65,
-       "oldPrice": null,
-       "product": "Pimentão Doce em Frasco Continente · Continente",
-       "loose": false
-      },
-      {
-       "amount": 0.05,
-       "price": 0.59,
-       "oldPrice": null,
-       "product": "Pimentão Doce em Saqueta Continente · Continente",
        "loose": false
       }
      ]
@@ -8211,10 +8187,10 @@
      "url": "https://www.continente.pt/produto/mostarda-continente-2904655.html",
      "packs": [
       {
-       "amount": 0.24,
-       "price": 1.99,
+       "amount": 0.21,
+       "price": 1.79,
        "oldPrice": null,
-       "product": "Mostarda Top Down Heinz · Heinz",
+       "product": "Mostarda Picante Continente · Continente",
        "loose": false
       },
       {
@@ -8233,7 +8209,7 @@
       },
       {
        "amount": 0.257,
-       "price": 1.68,
+       "price": 2.59,
        "oldPrice": null,
        "product": "Mostarda Top Down Calvé · Calvé",
        "loose": false
@@ -8958,7 +8934,7 @@
      "packs": [
       {
        "amount": 0.251,
-       "price": 1.94,
+       "price": 2.99,
        "oldPrice": null,
        "product": "Molho Pickles Calvé · Calvé",
        "loose": false
@@ -9074,17 +9050,17 @@
        "loose": false
       },
       {
+       "amount": 0.2,
+       "price": 1.45,
+       "oldPrice": null,
+       "product": "Azeitona Verde com Pimento Continente · Continente",
+       "loose": false
+      },
+      {
        "amount": 0.21,
        "price": 1.09,
        "oldPrice": null,
        "product": "Azeitona Verde Continente · Continente",
-       "loose": false
-      },
-      {
-       "amount": 0.5,
-       "price": 3.39,
-       "oldPrice": null,
-       "product": "Azeitona Verde Chupadedos Continente · Continente",
        "loose": false
       },
       {
@@ -9680,7 +9656,7 @@
       },
       {
        "amount": 1,
-       "price": 0.89,
+       "price": 1.39,
        "oldPrice": null,
        "product": "Farinha de Trigo Fina com Fermento Branca de Neve · Branca de Neve",
        "loose": false
@@ -9850,45 +9826,6 @@
        "price": 2.79,
        "oldPrice": null,
        "product": "Farinha de Aveia Salutem · Salutem",
-       "loose": false
-      }
-     ]
-    },
-    "Cornflour": {
-     "unitPrice": 2.97,
-     "unit": "kg",
-     "price": 1.19,
-     "oldPrice": null,
-     "pack": "emb. 400 gr",
-     "product": "Farinha Amido de Milho sem Glúten Continente · Continente",
-     "url": "https://www.continente.pt/produto/farinha-amido-de-milho-sem-gluten-continente-6507031.html",
-     "packs": [
-      {
-       "amount": 0.4,
-       "price": 1.19,
-       "oldPrice": null,
-       "product": "Farinha Amido de Milho sem Glúten Continente · Continente",
-       "loose": false
-      },
-      {
-       "amount": 0.4,
-       "price": 2.6,
-       "oldPrice": null,
-       "product": "Farinha Amido de Milho sem Glúten Maizena · Maizena",
-       "loose": false
-      },
-      {
-       "amount": 0.5,
-       "price": 2.42,
-       "oldPrice": null,
-       "product": "Farinha Amido de Milho Espiga · Espiga",
-       "loose": false
-      },
-      {
-       "amount": 0.7,
-       "price": 4.49,
-       "oldPrice": null,
-       "product": "Farinha Amido de Milho sem Glúten Maizena · Maizena",
        "loose": false
       }
      ]
@@ -10340,13 +10277,6 @@
        "loose": false
       },
       {
-       "amount": 0.018,
-       "price": 2.39,
-       "oldPrice": null,
-       "product": "Fermento de Padeiro Vahiné · Vahiné",
-       "loose": false
-      },
-      {
        "amount": 0.028,
        "price": 2.49,
        "oldPrice": null,
@@ -10358,6 +10288,13 @@
        "price": 0.99,
        "oldPrice": null,
        "product": "Fermento de Padeiro Continente · Continente",
+       "loose": false
+      },
+      {
+       "amount": 0.044,
+       "price": 1.59,
+       "oldPrice": null,
+       "product": "Fermento de Padeiro Fermipan · Fermipan",
        "loose": false
       }
      ]
@@ -10411,17 +10348,17 @@
        "loose": false
       },
       {
-       "amount": 0.1,
-       "price": 4.49,
-       "oldPrice": null,
-       "product": "Cacau Cru em Pó Origens Bio · Origens Bio",
-       "loose": false
-      },
-      {
        "amount": 0.125,
        "price": 1.99,
        "oldPrice": null,
        "product": "Cacau Magro em Pó Continente Equilíbrio · Continente Equilíbrio",
+       "loose": false
+      },
+      {
+       "amount": 0.125,
+       "price": 9.99,
+       "oldPrice": null,
+       "product": "Cacau em Pó Corial · Corial",
        "loose": false
       },
       {
@@ -10473,13 +10410,13 @@
      ]
     },
     "Milk chocolate": {
-     "unitPrice": 40.27,
+     "unitPrice": 45.54,
      "unit": "kg",
-     "price": 1.49,
+     "price": 2.55,
      "oldPrice": null,
-     "pack": "emb. 37 gr",
-     "product": "Chocolate de Leite Fantasia Love Kinder · Kinder",
-     "url": "https://www.continente.pt/produto/chocolate-de-leite-fantasia-love-kinder-7094269.html",
+     "pack": "emb. 56 gr",
+     "product": "Chocolate de Leite com Caramelo Stick Daim · Daim",
+     "url": "https://www.continente.pt/produto/chocolate-de-leite-com-caramelo-stick-daim-7637088.html",
      "packs": [
       {
        "amount": 0.035,
@@ -10489,17 +10426,17 @@
        "loose": false
       },
       {
-       "amount": 0.037,
-       "price": 1.49,
-       "oldPrice": null,
-       "product": "Chocolate de Leite Fantasia Love Kinder · Kinder",
-       "loose": false
-      },
-      {
        "amount": 0.038,
        "price": 1.99,
        "oldPrice": null,
        "product": "Chocolate de Leite Lindor Stick Lindt · Lindt",
+       "loose": false
+      },
+      {
+       "amount": 0.056,
+       "price": 2.55,
+       "oldPrice": null,
+       "product": "Chocolate de Leite com Caramelo Stick Daim · Daim",
        "loose": false
       },
       {
@@ -11425,9 +11362,9 @@
      ]
     },
     "Pistachios": {
-     "unitPrice": 14.45,
+     "unitPrice": 19.95,
      "unit": "kg",
-     "price": 2.89,
+     "price": 3.99,
      "oldPrice": null,
      "pack": "emb. 200 gr",
      "product": "Pistácio Torrado sem Sal Continente · Continente",
@@ -11442,14 +11379,14 @@
       },
       {
        "amount": 0.2,
-       "price": 2.89,
+       "price": 3.99,
        "oldPrice": null,
        "product": "Pistácio Torrado sem Sal Continente · Continente",
        "loose": false
       },
       {
        "amount": 0.2,
-       "price": 2.99,
+       "price": 3.99,
        "oldPrice": null,
        "product": "Pistácio Torrado com Casca e Sal Continente · Continente",
        "loose": false
@@ -12301,10 +12238,10 @@
        "loose": false
       },
       {
-       "amount": 0.33,
-       "price": 4.19,
+       "amount": 0.125,
+       "price": 1.49,
        "oldPrice": null,
-       "product": "Bebida de Chocolate em Pó Nescau · Nescau",
+       "product": "Chocolate em Pó sem Glúten Pantagruel · Pantagruel",
        "loose": false
       }
      ]
@@ -12538,8 +12475,8 @@
      "price": 15.09,
      "oldPrice": null,
      "pack": null,
-     "product": "Vinho da Madeira Vintners 5 anos Doce · Madeira Vintners",
-     "url": "https://www.continente.pt/produto/vinho-da-madeira-vintners-5-anos-doce-8034961.html",
+     "product": "Vinho da Madeira Vintners 5 anos Meio Doce · Madeira Vintners",
+     "url": "https://www.continente.pt/produto/vinho-da-madeira-vintners-5-anos-meio-doce-8034956.html",
      "packs": []
     },
     "Sparkling wine": {
@@ -12649,6 +12586,24 @@
      "product": "Rum Zacapa Reserva Limitada · Zacapa",
      "url": "https://www.continente.pt/produto/rum-zacapa-reserva-limitada-8012484.html",
      "packs": []
+    },
+    "Whisky": {
+     "unitPrice": 11.96,
+     "unit": "l",
+     "price": 2.99,
+     "oldPrice": null,
+     "pack": "emb. 250 ml",
+     "product": "Molho Whisky Cocktail Calvé · Calvé",
+     "url": "https://www.continente.pt/produto/molho-whisky-cocktail-calve-2002232.html",
+     "packs": [
+      {
+       "amount": 0.25,
+       "price": 2.99,
+       "oldPrice": null,
+       "product": "Molho Whisky Cocktail Calvé · Calvé",
+       "loose": false
+      }
+     ]
     }
    }
   },
@@ -12728,13 +12683,6 @@
      "product": "Cebolinha Biológica · Nossa Fruta e Legumes",
      "url": "https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/batatas-cebolas-e-alhos/cebolinha-biologica-nossa-fruta-e-legumes-932542.html",
      "packs": [
-      {
-       "amount": 0.008,
-       "price": 0.89,
-       "oldPrice": null,
-       "product": "Cebolinho em Folha · Dani",
-       "loose": true
-      },
       {
        "amount": 0.02,
        "price": 1.79,
@@ -12943,24 +12891,6 @@
       }
      ]
     },
-    "Turnip greens": {
-     "unitPrice": 11.65,
-     "unit": "kg",
-     "price": 6.99,
-     "oldPrice": null,
-     "pack": "0.6 Kg",
-     "product": "Grelos Salteados Familiar · Comida Fresca",
-     "url": "https://www.pingodoce.pt/home/produtos/take-away/prato-principal-e-acompanhamento/grelos-salteados-familiar-comida-fresca-957104.html",
-     "packs": [
-      {
-       "amount": 0.6,
-       "price": 6.99,
-       "oldPrice": null,
-       "product": "Grelos Salteados Familiar · Comida Fresca",
-       "loose": true
-      }
-     ]
-    },
     "Beetroot": {
      "unitPrice": 4.83,
      "unit": "kg",
@@ -13066,13 +12996,13 @@
      ]
     },
     "Chilli pepper": {
-     "unitPrice": 14.39,
+     "unitPrice": 13.9,
      "unit": "kg",
-     "price": 0.59,
+     "price": 1.39,
      "oldPrice": null,
-     "pack": "0.041 Kg",
-     "product": "Piri-piri Moído · Dani",
-     "url": "https://www.pingodoce.pt/home/produtos/mercearia/temperos-e-molhos/especiarias-e-ervas-aromaticas/piri-piri-moido-dani-997257.html",
+     "pack": "0.1 Kg",
+     "product": "Malagueta Vermelha · Nossa Fruta e Legumes",
+     "url": "https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/outros-vegetais/malagueta-vermelha-nossa-fruta-e-legumes-1002409.html",
      "packs": [
       {
        "amount": 0.01,
@@ -13089,10 +13019,10 @@
        "loose": true
       },
       {
-       "amount": 0.041,
-       "price": 0.59,
+       "amount": 0.1,
+       "price": 1.39,
        "oldPrice": null,
-       "product": "Piri-piri Moído · Dani",
+       "product": "Malagueta Vermelha · Nossa Fruta e Legumes",
        "loose": true
       }
      ]
@@ -13129,24 +13059,6 @@
        "price": 2.49,
        "oldPrice": null,
        "product": "Couve-Flor · Nossa Fruta e Legumes",
-       "loose": true
-      }
-     ]
-    },
-    "Galician kale": {
-     "unitPrice": 1.34,
-     "unit": "kg",
-     "price": 0.99,
-     "oldPrice": 1.49,
-     "pack": "0.74 Kg",
-     "product": "Couve Portuguesa · Nossa Fruta e Legumes",
-     "url": "https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/cenouras-couves-e-brocolos/couve-portuguesa-nossa-fruta-e-legumes-56575.html",
-     "packs": [
-      {
-       "amount": 0.74,
-       "price": 0.99,
-       "oldPrice": 1.49,
-       "product": "Couve Portuguesa · Nossa Fruta e Legumes",
        "loose": true
       }
      ]
@@ -13383,13 +13295,6 @@
        "price": 1.54,
        "oldPrice": null,
        "product": "Gengibre Moído Saqueta · Margão",
-       "loose": true
-      },
-      {
-       "amount": 0.026,
-       "price": 0.99,
-       "oldPrice": null,
-       "product": "Gengibre Moído · Dani",
        "loose": true
       },
       {
@@ -14035,24 +13940,6 @@
        "price": 14.99,
        "oldPrice": 16.99,
        "product": "Bife da Vazia Europa · Nosso Talho",
-       "loose": true
-      }
-     ]
-    },
-    "Tripe": {
-     "unitPrice": 10.7,
-     "unit": "kg",
-     "price": 7.49,
-     "oldPrice": null,
-     "pack": "0.7 Kg",
-     "product": "Tripas à Moda do Porto Familiar · Comida Fresca",
-     "url": "https://www.pingodoce.pt/home/produtos/take-away/prato-principal-e-acompanhamento/tripas-a-moda-do-porto-familiar-comida-fresca-904742.html",
-     "packs": [
-      {
-       "amount": 0.7,
-       "price": 7.49,
-       "oldPrice": null,
-       "product": "Tripas à Moda do Porto Familiar · Comida Fresca",
        "loose": true
       }
      ]
@@ -18429,13 +18316,6 @@
        "loose": true
       },
       {
-       "amount": 0.013,
-       "price": 0.49,
-       "oldPrice": null,
-       "product": "Salsa em Folha · Dani",
-       "loose": true
-      },
-      {
        "amount": 0.05,
        "price": 0.99,
        "oldPrice": null,
@@ -18453,13 +18333,6 @@
      "product": "Coentros Embalados · Pingo Doce",
      "url": "https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/ervas-aromaticas-frescas/coentros-embalados-pingo-doce-953132.html",
      "packs": [
-      {
-       "amount": 0.007,
-       "price": 0.69,
-       "oldPrice": null,
-       "product": "Coentros em Folha · Dani",
-       "loose": true
-      },
       {
        "amount": 0.05,
        "price": 0.99,
@@ -18495,26 +18368,19 @@
      ]
     },
     "Rosemary": {
-     "unitPrice": 43.04,
+     "unitPrice": 89.5,
      "unit": "kg",
-     "price": 0.99,
+     "price": 1.79,
      "oldPrice": null,
-     "pack": "0.023 Kg",
-     "product": "Alecrim em Folha · Dani",
-     "url": "https://www.pingodoce.pt/home/produtos/mercearia/temperos-e-molhos/especiarias-e-ervas-aromaticas/alecrim-em-folha-dani-999328.html",
+     "pack": "0.02 Kg",
+     "product": "Alecrim · Nossa Fruta e Legumes",
+     "url": "https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/ervas-aromaticas-frescas/alecrim-nossa-fruta-e-legumes-320044.html",
      "packs": [
       {
        "amount": 0.02,
        "price": 1.79,
        "oldPrice": null,
        "product": "Alecrim · Nossa Fruta e Legumes",
-       "loose": true
-      },
-      {
-       "amount": 0.023,
-       "price": 0.99,
-       "oldPrice": null,
-       "product": "Alecrim em Folha · Dani",
        "loose": true
       }
      ]
@@ -18533,13 +18399,6 @@
        "price": 1.79,
        "oldPrice": null,
        "product": "Tomilho Fresco · Pingo Doce",
-       "loose": true
-      },
-      {
-       "amount": 0.02,
-       "price": 0.89,
-       "oldPrice": null,
-       "product": "Tomilho em Folha · Dani",
        "loose": true
       },
       {
@@ -18654,64 +18513,14 @@
       }
      ]
     },
-    "Black pepper": {
-     "unitPrice": 18.54,
-     "unit": "kg",
-     "price": 0.89,
-     "oldPrice": null,
-     "pack": "0.048 Kg",
-     "product": "Pimenta Preta Moída · Dani",
-     "url": "https://www.pingodoce.pt/home/produtos/mercearia/temperos-e-molhos/especiarias-e-ervas-aromaticas/pimenta-preta-moida-dani-997255.html",
-     "packs": [
-      {
-       "amount": 0.035,
-       "price": 1.84,
-       "oldPrice": null,
-       "product": "Pimenta Preta em Grão Saqueta · Margão",
-       "loose": true
-      },
-      {
-       "amount": 0.048,
-       "price": 0.89,
-       "oldPrice": null,
-       "product": "Pimenta Preta Moída · Dani",
-       "loose": true
-      }
-     ]
-    },
-    "White pepper": {
-     "unitPrice": 23.02,
-     "unit": "kg",
-     "price": 0.99,
-     "oldPrice": null,
-     "pack": "0.043 Kg",
-     "product": "Pimenta Branca Moída · Dani",
-     "url": "https://www.pingodoce.pt/home/produtos/mercearia/temperos-e-molhos/especiarias-e-ervas-aromaticas/pimenta-branca-moida-dani-999333.html",
-     "packs": [
-      {
-       "amount": 0.035,
-       "price": 1.84,
-       "oldPrice": null,
-       "product": "Pimenta Branca Moída Saqueta · Margão",
-       "loose": true
-      },
-      {
-       "amount": 0.043,
-       "price": 0.99,
-       "oldPrice": null,
-       "product": "Pimenta Branca Moída · Dani",
-       "loose": true
-      }
-     ]
-    },
     "Paprika": {
-     "unitPrice": 14.22,
+     "unitPrice": 30.67,
      "unit": "kg",
-     "price": 0.64,
+     "price": 1.84,
      "oldPrice": null,
-     "pack": "0.045 Kg",
-     "product": "Pimentão Doce · Dani",
-     "url": "https://www.pingodoce.pt/home/produtos/mercearia/temperos-e-molhos/especiarias-e-ervas-aromaticas/pimentao-doce-dani-997242.html",
+     "pack": "0.06 Kg",
+     "product": "Pimentão Doce Saqueta · Margão",
+     "url": "https://www.pingodoce.pt/home/produtos/mercearia/temperos-e-molhos/especiarias-e-ervas-aromaticas/pimentao-doce-saqueta-margao-943581.html",
      "packs": [
       {
        "amount": 0.035,
@@ -18728,13 +18537,6 @@
        "loose": true
       },
       {
-       "amount": 0.045,
-       "price": 0.64,
-       "oldPrice": null,
-       "product": "Pimentão Doce · Dani",
-       "loose": true
-      },
-      {
        "amount": 0.06,
        "price": 1.84,
        "oldPrice": null,
@@ -18744,21 +18546,14 @@
      ]
     },
     "Cumin seeds": {
-     "unitPrice": 19.78,
+     "unitPrice": 36.8,
      "unit": "kg",
-     "price": 0.89,
+     "price": 1.84,
      "oldPrice": null,
-     "pack": "0.045 Kg",
-     "product": "Cominhos Moídos · Dani",
-     "url": "https://www.pingodoce.pt/home/produtos/mercearia/temperos-e-molhos/especiarias-e-ervas-aromaticas/cominhos-moidos-dani-997243.html",
+     "pack": "0.05 Kg",
+     "product": "Cominhos Moídos Saqueta · Margão",
+     "url": "https://www.pingodoce.pt/home/produtos/mercearia/temperos-e-molhos/especiarias-e-ervas-aromaticas/cominhos-moidos-saqueta-margao-951941.html",
      "packs": [
-      {
-       "amount": 0.045,
-       "price": 0.89,
-       "oldPrice": null,
-       "product": "Cominhos Moídos · Dani",
-       "loose": true
-      },
       {
        "amount": 0.05,
        "price": 1.84,
@@ -18769,26 +18564,19 @@
      ]
     },
     "Turmeric": {
-     "unitPrice": 15.33,
+     "unitPrice": 35.43,
      "unit": "kg",
-     "price": 0.69,
+     "price": 1.24,
      "oldPrice": null,
-     "pack": "0.045 Kg",
-     "product": "Açafrão-da-índia · Dani",
-     "url": "https://www.pingodoce.pt/home/produtos/mercearia/temperos-e-molhos/especiarias-e-ervas-aromaticas/acafrao-da-india-dani-997246.html",
+     "pack": "0.035 Kg",
+     "product": "Açafrão das Índias Saqueta · Margão",
+     "url": "https://www.pingodoce.pt/home/produtos/mercearia/temperos-e-molhos/especiarias-e-ervas-aromaticas/acafrao-das-indias-saqueta-margao-944897.html",
      "packs": [
       {
        "amount": 0.035,
        "price": 1.24,
        "oldPrice": null,
        "product": "Açafrão das Índias Saqueta · Margão",
-       "loose": true
-      },
-      {
-       "amount": 0.045,
-       "price": 0.69,
-       "oldPrice": null,
-       "product": "Açafrão-da-índia · Dani",
        "loose": true
       },
       {
@@ -18832,77 +18620,20 @@
       }
      ]
     },
-    "Ground cinnamon": {
-     "unitPrice": 14.75,
-     "unit": "kg",
-     "price": 0.59,
-     "oldPrice": null,
-     "pack": "0.04 Kg",
-     "product": "Canela Moída · Dani",
-     "url": "https://www.pingodoce.pt/home/produtos/mercearia/temperos-e-molhos/especiarias-e-ervas-aromaticas/canela-moida-dani-997248.html",
-     "packs": [
-      {
-       "amount": 0.04,
-       "price": 0.59,
-       "oldPrice": null,
-       "product": "Canela Moída · Dani",
-       "loose": true
-      },
-      {
-       "amount": 0.06,
-       "price": 1.99,
-       "oldPrice": null,
-       "product": "Canela Moída Saqueta · Margão",
-       "loose": true
-      }
-     ]
-    },
-    "Nutmeg": {
-     "unitPrice": 25.56,
-     "unit": "kg",
-     "price": 1.15,
-     "oldPrice": null,
-     "pack": "0.045 Kg",
-     "product": "Noz-moscada Moída · Dani",
-     "url": "https://www.pingodoce.pt/home/produtos/mercearia/temperos-e-molhos/especiarias-e-ervas-aromaticas/noz-moscada-moida-dani-997260.html",
-     "packs": [
-      {
-       "amount": 0.032,
-       "price": 2.79,
-       "oldPrice": null,
-       "product": "Noz Moscada Moída em Frasco · Margão",
-       "loose": true
-      },
-      {
-       "amount": 0.045,
-       "price": 1.15,
-       "oldPrice": null,
-       "product": "Noz-moscada Moída · Dani",
-       "loose": true
-      }
-     ]
-    },
     "Cloves": {
-     "unitPrice": 38,
+     "unitPrice": 83.64,
      "unit": "kg",
-     "price": 1.14,
+     "price": 1.84,
      "oldPrice": null,
-     "pack": "0.03 Kg",
-     "product": "Cravinho em Grão · Dani",
-     "url": "https://www.pingodoce.pt/home/produtos/mercearia/temperos-e-molhos/especiarias-e-ervas-aromaticas/cravinho-em-grao-dani-999332.html",
+     "pack": "0.022 Kg",
+     "product": "Cravinho Grão Saqueta · Margão",
+     "url": "https://www.pingodoce.pt/home/produtos/mercearia/temperos-e-molhos/especiarias-e-ervas-aromaticas/cravinho-grao-saqueta-margao-942139.html",
      "packs": [
       {
        "amount": 0.022,
        "price": 1.84,
        "oldPrice": null,
        "product": "Cravinho Grão Saqueta · Margão",
-       "loose": true
-      },
-      {
-       "amount": 0.03,
-       "price": 1.14,
-       "oldPrice": null,
-       "product": "Cravinho em Grão · Dani",
        "loose": true
       }
      ]
@@ -19050,13 +18781,6 @@
        "price": 1.54,
        "oldPrice": null,
        "product": "Caril em Pó Saqueta · Margão",
-       "loose": true
-      },
-      {
-       "amount": 0.045,
-       "price": 0.69,
-       "oldPrice": null,
-       "product": "Caril · Dani",
        "loose": true
       },
       {
@@ -22640,9 +22364,9 @@
    "name": "Auchan",
    "items": {
     "Tomato": {
-     "unitPrice": 3.97,
+     "unitPrice": 3.28,
      "unit": "kg",
-     "price": 3.49,
+     "price": 2.89,
      "oldPrice": null,
      "pack": null,
      "product": "TOMATE MONOLITH COM ENDRO 880G · MONOLITH",
@@ -22671,7 +22395,7 @@
       },
       {
        "amount": 0.88,
-       "price": 3.49,
+       "price": 2.89,
        "oldPrice": null,
        "product": "TOMATE MONOLITH COM ENDRO 880G · MONOLITH",
        "loose": false
@@ -22729,13 +22453,13 @@
      ]
     },
     "Cucumber": {
-     "unitPrice": 4.17,
+     "unitPrice": 3.59,
      "unit": "kg",
-     "price": 3.59,
+     "price": 3.09,
      "oldPrice": null,
      "pack": null,
-     "product": "PEPINO PETROVSKIYE 860G · PETROVSKIYE",
-     "url": "https://www.auchan.pt/pt/alimentacao/sabores-do-mundo/cozinha-europa-do-leste/pepino-petrovskiye-860g/2170665.html",
+     "product": "PEPINO MONOLITH DE BARRIL 860G · MONOLITH",
+     "url": "https://www.auchan.pt/pt/alimentacao/sabores-do-mundo/cozinha-europa-do-leste/pepino-monolith-de-barril-860g/2170668.html",
      "packs": [
       {
        "amount": 0.86,
@@ -22746,7 +22470,7 @@
       },
       {
        "amount": 0.86,
-       "price": 3.69,
+       "price": 3.09,
        "oldPrice": null,
        "product": "PEPINO MONOLITH DE BARRIL 860G · MONOLITH",
        "loose": false
@@ -23142,6 +22866,24 @@
       }
      ]
     },
+    "Peach": {
+     "unitPrice": 2.55,
+     "unit": "kg",
+     "price": 2.19,
+     "oldPrice": null,
+     "pack": null,
+     "product": "PÊSSEGO FERBAR METADES 810 A 860G · FERBAR",
+     "url": "https://www.auchan.pt/pt/alimentacao/mercearia/conservas/fruta-em-conserva/pessego-ferbar-metades-810-a-860g/5637.html",
+     "packs": [
+      {
+       "amount": 0.86,
+       "price": 2.19,
+       "oldPrice": null,
+       "product": "PÊSSEGO FERBAR METADES 810 A 860G · FERBAR",
+       "loose": false
+      }
+     ]
+    },
     "Fig": {
      "unitPrice": 21.95,
      "unit": "kg",
@@ -23253,6 +22995,31 @@
        "price": 4.49,
        "oldPrice": null,
        "product": "LINGUIÇA MABIJU CALABRESA 300G · MABIJU",
+       "loose": false
+      }
+     ]
+    },
+    "Mortadella": {
+     "unitPrice": 9.78,
+     "unit": "kg",
+     "price": 4.89,
+     "oldPrice": null,
+     "pack": null,
+     "product": "MORTADELA TRI POROSENKA DOKTORSKAYA 500G · TRI POROSENKA",
+     "url": "https://www.auchan.pt/pt/alimentacao/sabores-do-mundo/cozinha-europa-do-leste/mortadela-tri-porosenka-doktorskaya-500g/3359416.html",
+     "packs": [
+      {
+       "amount": 0.5,
+       "price": 4.89,
+       "oldPrice": null,
+       "product": "MORTADELA TRI POROSENKA DOKTORSKAYA 500G · TRI POROSENKA",
+       "loose": false
+      },
+      {
+       "amount": 0.6,
+       "price": 5.99,
+       "oldPrice": null,
+       "product": "MORTADELA ROMGOOSTA PARIZER 600G · ROMGOOSTA",
        "loose": false
       }
      ]
@@ -24238,7 +24005,7 @@
       },
       {
        "amount": 0.5,
-       "price": 1.7,
+       "price": 1.36,
        "oldPrice": null,
        "product": "ARROZ RISOTTO CAÇAROLA 500G · CAÇAROLA",
        "loose": false
@@ -24277,7 +24044,7 @@
       },
       {
        "amount": 0.5,
-       "price": 4.74,
+       "price": 3.45,
        "oldPrice": null,
        "product": "ARROZ SELVAGEM CAÇAROLA 500G · CAÇAROLA",
        "loose": false
@@ -24348,7 +24115,7 @@
       },
       {
        "amount": 0.5,
-       "price": 1.09,
+       "price": 1.15,
        "oldPrice": null,
        "product": "MASSA PENNE RIGATE AUCHAN INTEGRAL 500G · AUCHAN",
        "loose": false
@@ -24827,7 +24594,7 @@
       },
       {
        "amount": 1,
-       "price": 7.19,
+       "price": 7.69,
        "oldPrice": null,
        "product": "QUINOA SALUTEM 1KG · SALUTEM",
        "loose": false
@@ -25197,13 +24964,13 @@
      ]
     },
     "Rye bread": {
-     "unitPrice": 4.35,
+     "unitPrice": 3.72,
      "unit": "kg",
-     "price": 2.39,
+     "price": 1.49,
      "oldPrice": null,
      "pack": null,
-     "product": "PÃO OROWEAT BIMBO CENTEIO 550G · BIMBO",
-     "url": "https://www.auchan.pt/pt/alimentacao/mercearia/tostas-e-pao-embalado/pao-embalado/pao-oroweat-bimbo-centeio-550g/4013083.html",
+     "product": "PÃO PANRICO FORMA 100% CENTEIO 400G · PANRICO",
+     "url": "https://www.auchan.pt/pt/alimentacao/mercearia/tostas-e-pao-embalado/tostas-mini-tostas-e-gressinos/pao-panrico-forma-100-centeio-400g/3236330.html",
      "packs": [
       {
        "amount": 0.275,
@@ -25214,7 +24981,7 @@
       },
       {
        "amount": 0.4,
-       "price": 2.59,
+       "price": 1.49,
        "oldPrice": null,
        "product": "PÃO PANRICO FORMA 100% CENTEIO 400G · PANRICO",
        "loose": false
@@ -25318,13 +25085,13 @@
      ]
     },
     "Chickpeas (dried)": {
-     "unitPrice": 2.1,
+     "unitPrice": 1.96,
      "unit": "kg",
-     "price": 1.05,
+     "price": 0.98,
      "oldPrice": null,
      "pack": null,
-     "product": "GRÃO DE BICO SECO AUCHAN 500G · AUCHAN",
-     "url": "https://www.auchan.pt/pt/alimentacao/mercearia/conservas/vegetais-secos/grao-de-bico-seco-auchan-500g/4042208.html",
+     "product": "GRÃO CAÇAROLA BICO 500G · CAÇAROLA",
+     "url": "https://www.auchan.pt/pt/alimentacao/mercearia/conservas/vegetais-secos/grao-cacarola-bico-500g/10943.html",
      "packs": [
       {
        "amount": 0.44,
@@ -25342,7 +25109,7 @@
       },
       {
        "amount": 0.5,
-       "price": 1.23,
+       "price": 0.98,
        "oldPrice": null,
        "product": "GRÃO CAÇAROLA BICO 500G · CAÇAROLA",
        "loose": false
@@ -25388,7 +25155,7 @@
       },
       {
        "amount": 0.5,
-       "price": 1.63,
+       "price": 1.3,
        "oldPrice": null,
        "product": "FEIJÃO CAÇAROLA ENCARNADO 500G · CAÇAROLA",
        "loose": false
@@ -25509,7 +25276,7 @@
       },
       {
        "amount": 0.5,
-       "price": 1.65,
+       "price": 1.32,
        "oldPrice": null,
        "product": "FEIJÃO CAÇAROLA CATARINO 500G · CAÇAROLA",
        "loose": false
@@ -25562,7 +25329,7 @@
       },
       {
        "amount": 0.5,
-       "price": 1.51,
+       "price": 1.21,
        "oldPrice": null,
        "product": "FEIJÃO CAÇAROLA FRADE 500G · CAÇAROLA",
        "loose": false
@@ -25980,9 +25747,9 @@
      ]
     },
     "Salt": {
-     "unitPrice": 0.45,
+     "unitPrice": 0.55,
      "unit": "kg",
-     "price": 0.45,
+     "price": 0.55,
      "oldPrice": null,
      "pack": null,
      "product": "SAL MARINHO AUCHAN IODADO 1 KG · AUCHAN",
@@ -25997,7 +25764,7 @@
       },
       {
        "amount": 1,
-       "price": 0.45,
+       "price": 0.55,
        "oldPrice": null,
        "product": "SAL MARINHO AUCHAN IODADO 1 KG · AUCHAN",
        "loose": false
@@ -26029,7 +25796,7 @@
      "packs": [
       {
        "amount": 0.5,
-       "price": 1.39,
+       "price": 1.43,
        "oldPrice": null,
        "product": "SAL ORIGENS ROSA HIMALAIAS GROSSO 500G · ORIGENS",
        "loose": false
@@ -26170,6 +25937,45 @@
        "price": 2.15,
        "oldPrice": null,
        "product": "PIMENTA AUCHAN BRANCA MOÍDA 100G · AUCHAN",
+       "loose": false
+      }
+     ]
+    },
+    "Paprika": {
+     "unitPrice": 30.67,
+     "unit": "kg",
+     "price": 1.84,
+     "oldPrice": null,
+     "pack": null,
+     "product": "PIMENTÃO DOCE MARGÃO 60GR · MARGÃO",
+     "url": "https://www.auchan.pt/pt/alimentacao/mercearia/sal-ervas-e-temperos/caril-acafrao-e-pimentao-doce/pimentao-doce-margao-60gr/3513074.html",
+     "packs": [
+      {
+       "amount": 0.035,
+       "price": 1.24,
+       "oldPrice": null,
+       "product": "PIMENTÃO DOCE MARGÃO 35G · MARGÃO",
+       "loose": false
+      },
+      {
+       "amount": 0.04,
+       "price": 1.34,
+       "oldPrice": null,
+       "product": "PIMENTÃO MARGÃO DOCE COLORAU 40G · MARGÃO",
+       "loose": false
+      },
+      {
+       "amount": 0.06,
+       "price": 1.84,
+       "oldPrice": null,
+       "product": "PIMENTÃO DOCE MARGÃO 60GR · MARGÃO",
+       "loose": false
+      },
+      {
+       "amount": 0.075,
+       "price": 2.75,
+       "oldPrice": null,
+       "product": "PIMENTÃO CARMENCITA DOCE 75G · CARMENCITA",
        "loose": false
       }
      ]
@@ -27153,7 +26959,7 @@
      "packs": [
       {
        "amount": 0.19,
-       "price": 1.09,
+       "price": 1.19,
        "oldPrice": null,
        "product": "MOSTARDA L`ANCIENNE AUCHAN 190G · AUCHAN",
        "loose": false
@@ -27348,7 +27154,7 @@
       },
       {
        "amount": 0.25,
-       "price": 2.49,
+       "price": 1.99,
        "oldPrice": null,
        "product": "VINAGRE GALLO BALSÂMICO ROSÉ 250ML · GALLO",
        "loose": false
@@ -27928,9 +27734,9 @@
      ]
     },
     "Stock cube (beef)": {
-     "unitPrice": 21.21,
+     "unitPrice": 13.75,
      "unit": "kg",
-     "price": 5.09,
+     "price": 3.3,
      "oldPrice": null,
      "pack": null,
      "product": "CALDO KNORR CARNE 24 CUBOS 240G · KNORR",
@@ -27938,7 +27744,7 @@
      "packs": [
       {
        "amount": 0.08,
-       "price": 2.35,
+       "price": 1.52,
        "oldPrice": null,
        "product": "CALDO KNORR CARNE 8 CUBOS 80G · KNORR",
        "loose": false
@@ -27952,14 +27758,14 @@
       },
       {
        "amount": 0.16,
-       "price": 3.91,
+       "price": 2.54,
        "oldPrice": null,
        "product": "CALDO KNORR CARNE 16 CUBOS 160G · KNORR",
        "loose": false
       },
       {
        "amount": 0.24,
-       "price": 5.09,
+       "price": 3.3,
        "oldPrice": null,
        "product": "CALDO KNORR CARNE 24 CUBOS 240G · KNORR",
        "loose": false
@@ -27967,9 +27773,9 @@
      ]
     },
     "Stock cube (chicken)": {
-     "unitPrice": 21.21,
+     "unitPrice": 13.75,
      "unit": "kg",
-     "price": 5.09,
+     "price": 3.3,
      "oldPrice": null,
      "pack": null,
      "product": "CALDO KNORR GALINHA 24 CUBOS 240G · KNORR",
@@ -27977,7 +27783,7 @@
      "packs": [
       {
        "amount": 0.08,
-       "price": 2.35,
+       "price": 1.52,
        "oldPrice": null,
        "product": "CALDO KNORR GALINHA 8 CUBOS 80G · KNORR",
        "loose": false
@@ -27991,14 +27797,14 @@
       },
       {
        "amount": 0.16,
-       "price": 3.91,
+       "price": 2.54,
        "oldPrice": null,
        "product": "CALDO KNORR GALINHA 16 CUBOS 160G · KNORR",
        "loose": false
       },
       {
        "amount": 0.24,
-       "price": 5.09,
+       "price": 3.3,
        "oldPrice": null,
        "product": "CALDO KNORR GALINHA 24 CUBOS 240G · KNORR",
        "loose": false
@@ -28209,13 +28015,13 @@
      ]
     },
     "Extra virgin olive oil": {
-     "unitPrice": 4.92,
+     "unitPrice": 4.53,
      "unit": "l",
-     "price": 3.69,
+     "price": 13.59,
      "oldPrice": null,
      "pack": null,
-     "product": "AZEITE VIRGEM EXTRA AUCHAN 750 ML · AUCHAN",
-     "url": "https://www.auchan.pt/pt/alimentacao/mercearia/azeite-oleo-e-vinagre/azeite-virgem-e-extra-virgem/azeite-virgem-extra-auchan-750-ml/3829993.html",
+     "product": "AZEITE VIRGEM EXTRA AUCHAN 3 L · AUCHAN",
+     "url": "https://www.auchan.pt/pt/alimentacao/mercearia/azeite-oleo-e-vinagre/azeite-virgem-e-extra-virgem/azeite-virgem-extra-auchan-3-l/3829991.html",
      "packs": [
       {
        "amount": 0.2,
@@ -28240,7 +28046,7 @@
       },
       {
        "amount": 3,
-       "price": 14.95,
+       "price": 13.59,
        "oldPrice": null,
        "product": "AZEITE VIRGEM EXTRA AUCHAN 3 L · AUCHAN",
        "loose": false
@@ -28561,9 +28367,9 @@
      ]
     },
     "Rye flour": {
-     "unitPrice": 1.21,
+     "unitPrice": 1.23,
      "unit": "kg",
-     "price": 1.09,
+     "price": 1.11,
      "oldPrice": null,
      "pack": null,
      "product": "FARINHA DE CENTEIO NACIONAL 900G · NACIONAL",
@@ -28592,7 +28398,7 @@
       },
       {
        "amount": 0.9,
-       "price": 1.09,
+       "price": 1.11,
        "oldPrice": null,
        "product": "FARINHA DE CENTEIO NACIONAL 900G · NACIONAL",
        "loose": false
@@ -28664,31 +28470,31 @@
      ]
     },
     "Cornflour": {
-     "unitPrice": 4.97,
+     "unitPrice": 6.41,
      "unit": "kg",
-     "price": 1.99,
+     "price": 4.49,
      "oldPrice": null,
      "pack": null,
-     "product": "FARINHA MAIZENA 400G · MAIZENA",
-     "url": "https://www.auchan.pt/pt/alimentacao/mercearia/farinha/farinha-especialidades/farinha-maizena-400g/2138916.html",
+     "product": "FARINHA MAIZENA 700G · MAIZENA",
+     "url": "https://www.auchan.pt/pt/alimentacao/mercearia/farinha/farinha-especialidades/farinha-maizena-700g/2138903.html",
      "packs": [
       {
        "amount": 0.25,
-       "price": 2.49,
+       "price": 3.19,
        "oldPrice": null,
        "product": "FARINHA MAIZENA 250G · MAIZENA",
        "loose": false
       },
       {
        "amount": 0.4,
-       "price": 1.99,
+       "price": 2.59,
        "oldPrice": null,
        "product": "FARINHA MAIZENA 400G · MAIZENA",
        "loose": false
       },
       {
        "amount": 0.7,
-       "price": 3.59,
+       "price": 4.49,
        "oldPrice": null,
        "product": "FARINHA MAIZENA 700G · MAIZENA",
        "loose": false
